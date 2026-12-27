@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<title>tyaff Terms of Use</title>
+<meta name="description" content="How to use the tyaff app and its server.">
+<link rel="canonical" href="https://tyaff.com/en/legal/terms/">
+<link rel="alternate" hreflang="ru" href="https://tyaff.com/legal/terms/">
+<link rel="alternate" hreflang="en" href="https://tyaff.com/en/legal/terms/">
+<link rel="alternate" hreflang="x-default" href="https://tyaff.com/en/legal/terms/">
+<link rel="icon" type="image/svg+xml" href="../../../img/tyaff-mark.svg">
+<style>
+/* Страницы документов tyaff. Цвета и отступы — как на сайте (css/privacy-v15.css), плюс светлая тема.
+   Шрифт системный: ничего не грузим с чужих серверов. */
+:root{
+  color-scheme:light dark;
+  --bg:#fff; --surface:#F5F5F3; --ink:#141414; --body:#2E2E2C; --muted:#63635F;
+  --hair:rgba(0,0,0,.12); --red:#D61F26; --mark:#FFE58A; --mark-ink:#3A2C00;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#070707; --surface:#151515; --ink:#F4F4F1; --body:#D6D6D2; --muted:#A3A3A0;
+  --hair:rgba(255,255,255,.14); --red:#E8262D; --mark:#5C4700; --mark-ink:#FFE9A6;
+}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--body);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;overflow-wrap:break-word}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+[id]{scroll-margin-top:76px}
+
+.top{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--hair)}
+.top div{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px;min-height:58px;font-size:15px}
+.top a{color:var(--ink);text-decoration:none;padding:8px 0}
+.top .logo{margin-right:auto;padding:4px 0}
+.wm{display:block;height:26px;width:auto;overflow:visible}
+.top .lang{padding:8px 6px;color:var(--muted)}
+.top .lang[aria-current]{color:var(--ink);font-weight:700}
+
+@media (max-width:374px){.top div{gap:9px;padding-inline:14px;font-size:13.5px}.top .lang{padding-inline:2px}.wm{height:22px}}
+
+.doc{max-width:1120px;margin:0 auto;padding:32px 20px 56px}
+h1,h2,h3,h4{color:var(--ink);line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(29px,7vw,44px);line-height:1.12;letter-spacing:-.02em}
+h1 i{font-style:normal;color:var(--red)}
+h2{font-size:23px;letter-spacing:-.01em}
+h3{font-size:19px;margin-top:34px}
+h4{font-size:17px;margin-top:26px}
+p,ul,ol{margin-top:12px}
+ul,ol{padding-left:1.3em}
+li{margin-top:6px}
+li>ul{margin-top:4px}
+li::marker{color:var(--red)}
+strong{color:var(--ink)}
+section{margin-top:40px;padding-top:28px;border-top:1px solid var(--hair)}
+
+.toc{margin-top:26px;background:var(--surface);border-radius:14px;font-size:16px}
+.toc summary{padding:14px 18px;font-weight:700;color:var(--ink);cursor:pointer}
+.toc ul{list-style:none;margin:0;padding:0 18px 12px}
+.toc ul ul{padding:0 0 4px 16px;font-size:15px}
+.toc li{margin:0}
+.toc a{display:block;padding:7px 0;line-height:1.35;text-decoration:none}
+.toc a:hover{color:var(--red)}
+
+table{width:100%;margin-top:18px;border-collapse:collapse;font-size:15.5px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--hair);overflow-wrap:break-word}
+thead th{color:var(--muted);font-weight:600;font-size:14px}
+tbody th{color:var(--ink);font-weight:600}
+.group th{padding-top:26px;font-size:17px;font-weight:700}
+
+/* открытые места: видны сразу, на готовой странице их нет */
+mark{background:var(--mark);color:var(--mark-ink);border-radius:4px;padding:1px 5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.draft{margin-bottom:26px;padding:14px 18px;border:2px dashed var(--red);border-radius:14px;font-size:15px}
+.draft p{margin:0}
+.draft a{display:inline-block;padding:4px 10px 4px 0}
+
+footer{border-top:1px solid var(--hair);background:var(--surface);color:var(--muted);font-size:15px}
+footer>div{max-width:1120px;margin:0 auto;padding:26px 20px 40px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px}
+footer li{margin:0}
+footer a{display:inline-block;padding:7px 0;color:var(--ink);text-decoration:none}
+footer a[aria-current]{color:var(--muted)}
+
+/* телефон: строка таблицы — карточка, заголовки столбцов — подписи внутри неё */
+@media (max-width:699px){
+  table,tbody,tr,td,tbody th{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{padding:12px 0;border-bottom:1px solid var(--hair)}
+  tbody th,td{padding:0;border:0}
+  td{margin-top:4px}
+  td[data-label]::before{content:attr(data-label) ": ";color:var(--muted)}
+  tbody .group{padding-top:26px}
+  .group th{padding:0}
+}
+/* широкий экран: оглавление сбоку и всегда открыто */
+@media (min-width:1000px){
+  .doc{display:grid;grid-template-columns:280px minmax(0,1fr);column-gap:56px;padding-top:48px}
+  .doc>*{grid-column:2}
+  .doc>.toc{grid-column:1;grid-row:1/span 4;align-self:start;position:sticky;top:84px;max-height:calc(100vh - 110px);overflow:auto;margin:0;font-size:15px}
+  .toc ul ul{font-size:14px}
+  @supports selector(::details-content){
+    .toc::details-content{content-visibility:visible;height:auto}
+    .toc summary{list-style:none;pointer-events:none}
+    .toc summary::-webkit-details-marker{display:none}
+    .top .totoc{display:none}
+  }
+}
+@media print{.top,.toc,footer{display:none}body{font-size:12px}section{break-inside:auto}}
+
+/* поддержка: одна страница на двух языках. Скрипт в <head> ставит data-show; без него видны оба языка подряд */
+html[data-show=ru] [data-lang=en],html[data-show=en] [data-lang=ru]{display:none}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language"><div>
+<a class="logo" href="../../../" aria-label="tyaff home page"><svg class="wm" viewBox="-2 -2 507.5 192.01" aria-hidden="true" focusable="false"><path style="fill:var(--red)" fill-rule="evenodd" transform="translate(200 19.88) scale(0.86)" d="M116.75 106.42C113.27 107.59 109.79 108.76 106.55 110.49C104.81 111.42 103.39 112.81 102.04 114.26C100.81 115.6 99.67 116.99 98.95 118.66C98.33 120.08 98.1 121.62 98.13 123.18C98.15 124.64 98.4 126.06 98.95 127.41C99.88 129.7 100.63 132.12 102.4 133.83C103.48 134.85 104.69 135.71 106.14 136.04C107.95 136.45 109.81 136.24 111.63 135.9C115.68 135.15 119.48 133.51 123.26 131.89C124.82 131.22 126.32 130.41 127.47 129.15C128.43 128.1 129.25 126.95 129.7 125.61C130.33 123.73 130.44 121.76 130.57 119.79C130.8 116.43 130.72 113.06 130.37 109.71C130.19 108.03 130.29 106.15 128.99 105.07C127.84 104.11 126.28 104.19 124.79 104.36C122.03 104.68 119.38 105.53 116.75 106.42ZM117.32 116.63C118.46 116.57 119.56 117.1 120.42 117.84C121.12 118.43 121.51 119.38 121.37 120.28C121.15 121.62 120.4 122.84 119.44 123.8C118.51 124.72 117.49 125.66 116.21 125.95C115.05 126.22 113.73 126.08 112.89 125.24C112.03 124.38 111.87 123.04 112.07 121.84C112.31 120.47 113.08 119.23 114.07 118.25C114.95 117.38 116.09 116.69 117.32 116.63ZM144.11 96.45C142.41 96.91 140.85 97.73 139.32 98.61C137.88 99.45 137.16 101.01 136.63 102.59C135.03 107.3 134.42 112.25 134.61 117.22C134.67 119.05 134.69 120.88 135.22 122.64C135.63 123.98 135.98 125.5 137.3 125.99C138.23 126.33 139.21 126.23 140.15 125.89C141.42 125.43 142.45 124.54 143.51 123.69C145.58 122.03 147.11 119.84 147.97 117.33C149.2 113.74 150.22 110.04 150.09 106.25C150.01 103.79 150.1 101.31 149.43 98.94C149.12 97.85 148.53 96.84 147.45 96.46C146.37 96.07 145.22 96.15 144.11 96.45ZM24.82 65.45C23.04 65.83 21.64 67.04 20.3 68.27C14.98 73.14 10.51 78.82 6.67 84.92C3.81 89.47 1.75 94.46 0.75 99.74C-0.06 104.09 -0.34 108.56 0.94 112.79C1.85 115.8 3 118.74 4.55 121.48C5.78 123.66 7.46 125.52 9.16 127.35C12.44 130.85 16.45 133.54 20.86 135.46C23.68 136.69 26.53 137.9 29.49 138.74C33.72 139.93 38.02 140.82 42.38 141.4C51.5 142.62 60.71 142.49 69.86 141.53C73.05 141.2 76.25 140.95 79.33 140.04C81.37 139.43 83.31 138.51 84.86 137.04C85.84 136.11 86.5 134.93 86.96 133.65C87.6 131.9 87.93 130.08 88.06 128.23C88.23 125.86 88.14 123.48 87.6 121.16C87.33 119.98 87.13 118.75 86.31 117.86C84.66 116.07 82.41 115.1 80.08 114.43C72.81 112.36 65.01 112.36 57.89 109.82C53.25 108.16 48.66 106.21 44.7 103.29C41.78 101.14 39.07 98.69 36.74 95.93C34.97 93.84 33.47 91.52 32.33 89.04C31.64 87.52 30.9 85.99 30.59 84.35C29.77 80.08 30.25 75.65 29.63 71.35C29.39 69.65 29.06 67.94 28.09 66.52C27.36 65.48 26.07 65.18 24.82 65.45ZM69.33 0.63C63.7 1.48 58.11 2.61 52.74 4.5C46.52 6.7 40.52 9.45 34.7 12.56C31.2 14.42 27.89 16.6 24.82 19.12C21.64 21.73 19.04 24.92 16.66 28.28C14.75 30.96 13.3 33.92 11.96 36.92C11.61 37.72 10.95 38.36 10.66 39.18C8.98 43.83 7.15 48.54 7.38 53.48C7.49 55.91 7.8 58.34 8.92 60.51C9.53 61.69 10.66 62.44 11.99 62.54C15.23 62.78 18.09 60.8 21.03 59.41C23.27 58.34 25.27 56.87 27.24 55.37C31.04 52.49 34.57 49.29 37.83 45.82C39.82 43.69 41.47 41.28 43.23 38.96C43.83 38.17 44.18 37.18 44.91 36.5C46.66 34.87 48.51 33.31 50.58 32.11C52.22 31.16 53.96 30.28 55.83 30C62.31 29.03 68.98 28.96 75.29 30.74C80.7 32.27 84.72 36.66 89.24 39.98C91.36 41.54 93.85 42.43 96.3 43.4C100.98 45.25 106.22 44.62 111.21 45.29C113.25 45.56 115.54 45.63 116.99 47.1C118.12 48.25 118.98 49.72 119.13 51.33C119.34 53.57 118.77 55.82 118.08 57.96C116.64 62.47 113.36 66.1 109.96 69.41C107.24 72.06 103.95 74.08 100.4 75.45C98.16 76.32 95.64 76.01 93.26 76.34C91.05 76.66 88.97 77.49 86.99 78.53C83.04 80.62 79.22 83.07 76.68 86.74C74.4 90.04 72.44 93.66 72.48 97.67C72.49 99.83 72.74 101.99 73.71 103.93C74.33 105.17 75.5 105.96 76.82 106.39C78.91 107.08 81.12 107.12 83.32 107.07C87.29 106.96 91.23 106.51 95.17 105.99C101.54 105.16 107.7 103.26 113.86 101.43C123.09 98.68 132.12 95.34 140.79 91.15C142.67 90.24 144.52 89.25 146.14 87.94C147.34 86.97 148.56 85.98 149.04 84.52C149.84 82.11 150.06 79.57 149.96 77.03C149.69 69.58 149.14 62.14 147.94 54.78C147.04 49.21 145.55 43.76 143.93 38.35C143.13 35.69 142.06 33.14 140.78 30.67C139.03 27.31 136.83 24.22 134.37 21.34C132.44 19.07 130.16 17.16 127.82 15.31C124.49 12.67 120.77 10.59 117.03 8.57C114.01 6.94 110.87 5.61 107.62 4.5C102.36 2.71 96.9 1.63 91.42 0.67C88.5 0.17 85.54 0.07 82.58 0.07C78.15 0.06 73.71 -0.03 69.33 0.63Z"/><path style="fill:var(--red)" fill-rule="nonzero" d="M315.5 58L317 40C326.97 52.77 331.5 67.17 331.5 92L331.5 140.01C331.5 141.11 330.6 142.01 329.5 142.01L317.5 142.01C316.4 142.01 315.5 141.11 315.5 140.01Z"/><path style="fill:currentColor" fill-rule="evenodd" d="M14 22.01C14 20.91 14.9 20.01 16 20.01L28 20.01C29.1 20.01 30 20.91 30 22.01L30 50.01L54 50.01C55.1 50.01 56 50.91 56 52.01L56 64.01C56 65.11 55.1 66.01 54 66.01L30 66.01L30 96.01C30 112.58 43.43 126.01 60 126.01L64 126.01C65.1 126.01 66 126.91 66 128.01L66 140.01C66 141.11 65.1 142.01 64 142.01L60 142.01C34.59 142.01 14 121.42 14 96.01L14 66.01L2 66.01C0.9 66.01 0 65.11 0 64.01L0 52.01C0 50.91 0.9 50.01 2 50.01L14 50.01L14 22.01ZM80 52.01C80 50.91 80.9 50.01 82 50.01L94 50.01C95.1 50.01 96 50.91 96 52.01L96 96.01C96 112.58 109.43 126.01 126 126.01C142.57 126.01 156 112.58 156 96.01L156 52.01C156 50.91 156.9 50.01 158 50.01L170 50.01C171.1 50.01 172 50.91 172 52.01L172 142.01C172 167.42 151.41 188.01 126 188.01L122 188.01C120.9 188.01 120 187.11 120 186.01L120 174.01C120 172.91 120.9 172.01 122 172.01L126 172.01C142.57 172.01 156 158.58 156 142.01L156 130.88C142.37 142.61 123.16 145.32 106.82 137.82C90.48 130.32 80 113.99 80 96.01L80 52.01ZM367.5 140.01L367.5 66.01L355.5 66.01C354.4 66.01 353.5 65.11 353.5 64.01L353.5 52.01C353.5 50.91 354.4 50.01 355.5 50.01L367.5 50.01L367.5 46.01C367.5 20.6 388.09 0.01 413.5 0.01L417.5 0.01C418.6 0.01 419.5 0.91 419.5 2.01L419.5 14.01C419.5 15.11 418.6 16.01 417.5 16.01L413.5 16.01C396.93 16.01 383.5 29.44 383.5 46.01L383.5 50.01L401.5 50.01C402.6 50.01 403.5 50.91 403.5 52.01L403.5 64.01C403.5 65.11 402.6 66.01 401.5 66.01L383.5 66.01L383.5 140.01C383.5 141.11 382.6 142.01 381.5 142.01L369.5 142.01C368.4 142.01 367.5 141.11 367.5 140.01ZM429.5 140.01L429.5 66.01L417.5 66.01C416.4 66.01 415.5 65.11 415.5 64.01L415.5 52.01C415.5 50.91 416.4 50.01 417.5 50.01L429.5 50.01L429.5 46.01C429.5 20.6 450.09 0.01 475.5 0.01L479.5 0.01C480.6 0.01 481.5 0.91 481.5 2.01L481.5 14.01C481.5 15.11 480.6 16.01 479.5 16.01L475.5 16.01C458.93 16.01 445.5 29.44 445.5 46.01L445.5 50.01L469.5 50.01C470.6 50.01 471.5 50.91 471.5 52.01L471.5 64.01C471.5 65.11 470.6 66.01 469.5 66.01L445.5 66.01L445.5 140.01C445.5 141.11 444.6 142.01 443.5 142.01L431.5 142.01C430.4 142.01 429.5 141.11 429.5 140.01Z"/><circle style="fill:var(--red)" cx="487.5" cy="126.01" r="16"/></svg></a>
+<a class="totoc" href="#toc">Contents</a>
+<a class="lang" href="../../../legal/terms/" lang="ru" hreflang="ru">Русский</a>
+<a class="lang" href="./" lang="en" hreflang="en" aria-current="true">English</a>
+</div></nav>
+<main>
+<article class="doc">
+<header>
+<h1><i>tyaff</i> Terms of Use</h1>
+<p>Last updated: December 27, 2026</p>
+<p>These terms are an agreement between you and GRAVILAT TECH LLC. They explain how to use the tyaff app and its server. Two more documents go with this agreement:</p>
+<ul>
+<li>the <a href="../privacy/">Privacy Policy</a> explains what we do with your data;</li>
+<li>the <a href="../community/">Community Guidelines</a> explain how to behave in Pack. They are part of these terms.</li>
+</ul>
+<p>You accept the terms when you check the box “I accept the terms of use and the privacy policy, and I am 18 or older,” either when you sign up or on the “accept the documents” screen after you sign in. You accept the Community Guidelines separately, when you join Pack. If you don’t agree to the terms, don’t create an account.</p>
+<p>You can also use tyaff without an account. In that case, everything here that isn’t about accounts or the server applies to you: first of all, <a href="#s2">Sections 2</a>, <a href="#s9">9</a>, <a href="#s14">14</a>, and <a href="#s15">15</a>.</p>
+</header>
+<details class="toc" id="toc">
+<summary>Contents</summary>
+<ul>
+<li><a href="#h1">In short</a></li>
+<li><a href="#s1">1. Who we are</a></li>
+<li><a href="#s2">2. What tyaff is</a></li>
+<li><a href="#s3">3. Who can use tyaff</a></li>
+<li><a href="#s4">4. Account and sign-in</a></li>
+<li><a href="#s5">5. What it costs</a></li>
+<li><a href="#s6">6. What you can and can’t do</a>
+<ul>
+<li><a href="#s6-1">6.1. The rules</a></li>
+<li><a href="#s6-2">6.2. How we enforce them</a></li>
+<li><a href="#s6-3">6.3. Meetups</a></li>
+</ul></li>
+<li><a href="#s7">7. Your content</a></li>
+<li><a href="#s8">8. Artificial intelligence in tyaff</a>
+<ul>
+<li><a href="#s8-1">8.1. The Tyaff companion</a></li>
+<li><a href="#s8-2">8.2. Memory</a></li>
+<li><a href="#s8-3">8.3. Documents and photos</a></li>
+<li><a href="#s8-4">8.4. Photo animation</a></li>
+<li><a href="#s8-5">8.5. Reporting an AI answer</a></li>
+<li><a href="#s8-6">8.6. Changes</a></li>
+</ul></li>
+<li><a href="#s9">9. The tyaff tracker</a></li>
+<li><a href="#s10">10. Voice input</a></li>
+<li><a href="#s11">11. Notifications</a></li>
+<li><a href="#s12">12. Deleting your account, moderation, and ending access</a>
+<ul>
+<li><a href="#s12-1">12.1. How to delete your account</a></li>
+<li><a href="#s12-2">12.2. Actions we can take in Pack</a></li>
+<li><a href="#s12-3">12.3. How to appeal a decision</a></li>
+<li><a href="#s12-4">12.4. Access to your whole account</a></li>
+<li><a href="#s12-5">12.5. If we shut down the server or a feature</a></li>
+</ul></li>
+<li><a href="#s13">13. Changes to these terms</a></li>
+<li><a href="#s14">14. Liability</a></li>
+<li><a href="#s15">15. App license and the App Store</a></li>
+<li><a href="#s16">16. Governing law and disputes</a></li>
+<li><a href="#s17">17. Other terms</a></li>
+<li><a href="#s18">18. Contact us</a></li>
+</ul>
+</details>
+<div class="body">
+<section>
+<h2 id="h1">In short</h2>
+<ul>
+<li>tyaff is a dog care diary. It isn’t a veterinary service: the app doesn’t make diagnoses and doesn’t replace a vet.</li>
+<li>tyaff is for people 18 and older.</li>
+<li>tyaff is free. There are no paid features, purchases, or third-party ads. The home screen may show a card about our own tracker.</li>
+<li>AI (artificial intelligence) answers and tracker readings are for reference only. AI can make mistakes.</li>
+<li>Animations of your dog’s photo are made by AI. Only send a photo you have the right to use.</li>
+<li>You keep the rights to your text and photos. You’re responsible for what you show to others.</li>
+<li>The people who come to meetups are adults we haven’t checked. Each owner is responsible for their own dog’s safety.</li>
+<li>We have no tolerance for objectionable content or abusive behavior. You can report content and block people. Reports are reviewed by people.</li>
+<li>You can delete your account in the app itself.</li>
+<li>Questions? Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>.</li>
+</ul>
+</section>
+<section>
+<h2 id="s1">1. Who we are</h2>
+<p>tyaff is published by GRAVILAT TECH LLC (full name: “GRAVILAT TECH” Limited Liability Company), Republic of Armenia, trade name TYAFF. In these terms, “we” means this company.</p>
+<ul>
+<li>Address: 11/5 G. Chaush str., Ajapnyak district, Yerevan 0097, Republic of Armenia.</li>
+<li>Registration number: 999.110.1595129, dated July 9, 2026.</li>
+<li>Tax ID (TIN): 01384211.</li>
+<li>Phone: <a href="tel:+37433480610">+374 33 480 610</a>.</li>
+<li>Email: <a href="mailto:support@tyaff.com">support@tyaff.com</a>.</li>
+<li>Support page: <a href="../../../support/#en">https://tyaff.com/support/</a>.</li>
+</ul>
+</section>
+<section>
+<h2 id="s2">2. What tyaff is</h2>
+<p><strong>Diary and care.</strong> In tyaff, you can log walks, weight, food, and how your dog is feeling, keep a schedule of vaccines and treatments, store documents, and read articles and tips.</p>
+<p><strong>Shared diary.</strong> You can look after a dog together with other people. The diary’s owner invites them.</p>
+<p><strong>The Tyaff companion.</strong> It answers questions about your dog. With your consent, an AI model helps it (<a href="#s8">Section 8</a>).</p>
+<p><strong>Tracker.</strong> You can connect a tyaff tracker on your dog’s collar to the app (<a href="#s9">Section 9</a>).</p>
+<p><strong>Pack.</strong> This is the section for dog owners. It works only with an account and an internet connection. Pack has:</p>
+<ul>
+<li>friends and your pet card. You can add a friend by code, by link, or from a public profile;</li>
+<li>“my area” and “I’m out walking.” Friends see that you’re out walking only if you turn this on yourself. Pack doesn’t show your point on a map. Only friends can see a route, and only in a post about a walk where you turned on “show route to friends”: it’s a line without a map, start, or end;</li>
+<li>area chats and breed club chats. People there see you under the name you choose;</li>
+<li>a feed with posts, comments, and photos. You decide who can see each post;</li>
+<li>public profiles and follows. Your profile is public only if you make it public yourself;</li>
+<li>direct messages with photos, only between friends. They are not end-to-end encrypted;</li>
+<li>stories: a picture or photo with a caption that lasts 24 hours. Your friends see them or, if you choose, anyone who can open your profile;</li>
+<li>meetups: you can invite friends for a walk (<a href="#s6-3">Section 6.3</a>);</li>
+<li>the monthly goal, the neighborhood goal, and weekly tables. Only people who turn them on take part. Your phone sends the server your walk totals for each day and whether there was a care entry, without routes.</li>
+</ul>
+<p>Areas cover only Moscow for now. Without an area, you can’t use an area chat, share “area” posts, set up meetups, or take part in the neighborhood goal or the area table. Everything else in Pack works in any city.</p>
+<p>The Privacy Policy (<a href="../privacy/#s2-5">Sections 2.5</a>, <a href="../privacy/#s2-10">2.10</a>, and <a href="../privacy/#s2-12">2.12</a>–<a href="../privacy/#s2-17">2.17</a>) and the Community Guidelines explain in detail who sees what.</p>
+<p>Some features may not reach everyone at the same time or may be unavailable for a while. If your app doesn’t have a feature, the rules about it don’t apply to you.</p>
+<p><strong>tyaff is not a veterinary service.</strong> The app doesn’t make diagnoses, doesn’t prescribe treatment, and doesn’t replace an exam by a vet. This applies to reference articles, the urgency rating on the “symptoms” screen, charts, AI answers, and tracker readings. Advice from other owners doesn’t replace a vet either. Make decisions about your dog’s health together with a vet. If your dog is unwell, call a vet clinic right away. The app has “emergency help” and a “symptom guide” for this.</p>
+<p><strong>Where data is stored.</strong> Most of your entries are stored on your phone. Data goes to the server when you use an account and the features that need it. The app doesn’t send your dog’s health and weight entries or documents to Pack. The only tracker data that goes there is the length of walks and the number of minutes your dog was walking, and only if you turned on Pack goals and tables (<a href="#s9">Section 9</a>).</p>
+</section>
+<section>
+<h2 id="s3">3. Who can use tyaff</h2>
+<p>tyaff is for people 18 and older. By accepting the terms, you confirm that you are at least 18 and that the law of your country allows you to enter into contracts on your own. We don’t check ID documents.</p>
+<p>If we learn that someone under 18 is using an account, we will delete that account. If you know of such an account, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>.</p>
+</section>
+<section>
+<h2 id="s4">4. Account and sign-in</h2>
+<p>You need an account for the shared diary, AI, photo animation, and Pack. Everything else works without one: the sign-in screen has a “continue as guest” button.</p>
+<p>For an account, you need an email address and a password of 6 to 128 characters. You can also sign in without a password, using a code from an email. When you sign in on a new phone, we may ask for a code from an email. If you forget your password, sign in with a code. To join Pack, you need to confirm your email.</p>
+<p>Please:</p>
+<ul>
+<li>use an email address you have access to, because we send codes to it;</li>
+<li>don’t share your password or the codes from emails with anyone. Neither we nor the moderators ever ask for them;</li>
+<li>don’t give your account to other people. To look after a dog together, invite the person to a shared diary;</li>
+<li>don’t create a new account to get around a restriction, a ban, or a block;</li>
+<li>if someone else has gotten into your account, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> right away from the account’s email address. We’ll sign the account out on all devices.</li>
+</ul>
+</section>
+<section>
+<h2 id="s5">5. What it costs</h2>
+<p>tyaff is free. There are no paid features, subscriptions, in-app purchases, or third-party ads. The home screen may show a card about our own tracker with a link to tyaff.com. You can hide it. The app doesn’t tell anyone that the card was shown or tapped. If we add paid features, we’ll tell you about them in advance. You’ll pay only if you clearly agree to it first.</p>
+<p>Some features have limits: AI answers, document reading, photo animation, messages, posts, invites, and reports. The limits protect the server and people from overload and spam. When you reach a limit, the app will tell you. We may change the limits.</p>
+<p>You pay for internet access under your carrier’s or provider’s plan.</p>
+<p>The tyaff tracker is a separate device. You don’t need it to use the app.</p>
+</section>
+<section>
+<h2 id="s6">6. What you can and can’t do</h2>
+<h3 id="s6-1">6.1. The rules</h3>
+<p>Use tyaff to take care of your dog and to talk with other owners.</p>
+<p><strong>We have no tolerance for objectionable content or abusive users.</strong> You may not:</p>
+<ul>
+<li>bully, harass, insult, or threaten people, or demean them because of their ethnicity or nationality, religion, sex, age, health, or any other characteristic;</li>
+<li>treat animals cruelly, encourage cruelty, or show it;</li>
+<li>run scams or ask for money;</li>
+<li>sell animals, advertise goods or services, or send spam;</li>
+<li>post sexual content, scenes of violence, or anything prohibited by law;</li>
+<li>post other people’s personal data without their consent, or forward other people’s direct messages;</li>
+<li>post photos of children, license plates, or documents in the feed or in stories;</li>
+<li>pretend to be another person, an organization, a moderator, or the tyaff team;</li>
+<li>give dangerous advice about a dog’s health;</li>
+<li>sign in to someone else’s account, guess passwords or codes, or get around limits, checks, or blocks;</li>
+<li>access the server with bots, overload it, or upload malicious files or links.</li>
+</ul>
+<p>The full list is in the <a href="../community/">Community Guidelines</a>. Breaking them means breaking these terms.</p>
+<h3 id="s6-2">6.2. How we enforce them</h3>
+<p><strong>Automatic checks.</strong> The server checks text in Pack. It looks for offensive language, phone numbers, links, addresses, sales of animals, requests for money, and advice about medications. Depending on where you’re writing, the server either won’t accept such text or shows it to a moderator first. With your separate consent, an AI model checks photos in the feed, stories, and direct messages before anyone sees them. You can withdraw this consent in Pack settings. Without it, you can write but can’t add photos. No other member will see explicit photos. If you think a check made a mistake, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>.</p>
+<p><strong>Reporting.</strong> Tap “⋯” → “report.” For a chat message, press and hold the message first. You can report a pet card, a friend request, a profile, a post, a comment, a photo, a message, a story, a meetup, and a person taking part in a meetup. What you report is usually hidden from you right away. If a report is urgent, or if there are several reports, the content may be hidden from everyone until a moderator decides. We don’t tell the author who reported them. In direct messages, they may be able to guess.</p>
+<p><strong>What the moderator sees.</strong> The moderator sees the reported content and a little context. The moderator sees direct messages in only two cases: the other person reported them, or a single message is waiting for review. For details, see the Community Guidelines (<a href="../community/#s7">Section 7</a>).</p>
+<p><strong>Blocking.</strong> Tap “⋯” → “block.” You’ll stop seeing each other in Pack, and your chat in direct messages will close permanently. The person won’t be notified that you blocked them.</p>
+<p><strong>Response times.</strong> Reports are reviewed by people: tyaff moderators. They respond:</p>
+<ul>
+<li>within 12 hours to reports about chat messages, direct messages, and posts, comments, and photos in the feed;</li>
+<li>before the story disappears, to reports about a story;</li>
+<li>within 48 hours to reports about a pet card, a profile, a friend request, or a meetup.</li>
+</ul>
+<p>If a report is about the moderator or someone they know, the decision may take longer.</p>
+<p><strong>By email.</strong> Anyone can tell us about illegal content, even without an account. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> and tell us what the content is, where you saw it, and what is wrong with it.</p>
+<p>If the law requires us to report content to the authorities, we will.</p>
+<p><strong>Shared diary.</strong> Only invited members can see it. The owner can remove a member or delete the diary, and a member can leave.</p>
+<h3 id="s6-3">6.3. Meetups</h3>
+<p>In Pack, you can invite friends for a walk. You can also make it an open walk: then friends of your friends can ask to join. They’ll see the place only after you accept them.</p>
+<p><strong>Meetups are between adults.</strong> We don’t check people’s identity, age, or intentions, or their dogs’ temperament or vaccines. tyaff helps you make plans, but it doesn’t organize or supervise the walk. Whether to go is up to you.</p>
+<p><strong>Each dog is the responsibility of its owner or the person who brought it.</strong> This means:</p>
+<ul>
+<li>watch your dog for the whole meetup, and follow local rules about leashes, muzzles, and where dogs may be walked;</li>
+<li>keep dogs on a leash until you’ve agreed otherwise;</li>
+<li>don’t bring a sick dog. Tell the others if your dog is afraid of other dogs, may bite, or is in heat;</li>
+<li>if a dog causes harm, the person who is responsible for that dog by law is liable.</li>
+</ul>
+<p><strong>Take care of yourself:</strong></p>
+<ul>
+<li>meet in public places with people around, during the day;</li>
+<li>the first time you meet a friend’s friend, go together with your mutual friend;</li>
+<li>tell someone close to you where you’re going;</li>
+<li>don’t write your home address;</li>
+<li>if something feels off, leave. You can report and block anyone taking part;</li>
+<li>if you bring a child, you’re responsible for them.</li>
+</ul>
+<p>In a dangerous situation, call the emergency services in your country. tyaff is not an emergency service.</p>
+</section>
+<section>
+<h2 id="s7">7. Your content</h2>
+<p><strong>What it is.</strong> Your content is everything you put into tyaff: entries, photos, documents, messages, information about your dog and yourself, your pet card, stories, comments, and meetup invites.</p>
+<p><strong>You keep the rights.</strong> You allow us to do only what tyaff needs in order to work with your content:</p>
+<ul>
+<li>store it on the server and make backups;</li>
+<li>make photos smaller and remove hidden information from them, such as where they were taken;</li>
+<li>show it to the people you chose: members of a shared diary, friends, people in a chat or meetup, or neighbors in your area. If you have a public profile, “everyone” posts, or stories for anyone who can open your profile, this may include Pack members you don’t know;</li>
+<li>show it to moderators when there is a report or a check;</li>
+<li>send it to services that a feature can’t work without. We send it to AI only with your consent.</li>
+</ul>
+<p>This permission is free of charge and non-exclusive. It applies in every country where tyaff works, and only while we store the content. The Privacy Policy (<a href="../privacy/#s6">Section 6</a>) says exactly who receives your data.</p>
+<p>We don’t sell your content, use it for ads, publish it outside tyaff, or train AI models on it. Text from Pack isn’t sent to AI.</p>
+<p><strong>You’re responsible for what you post.</strong> Post only what you have the right to post. Post photos and data of other people only with their consent. Friends and other members can take screenshots, so don’t show anything you aren’t ready to see in other people’s hands.</p>
+<p>We don’t check everything people post in advance. We may hide or delete content that breaks the law, these terms, or the Community Guidelines.</p>
+<p><strong>When you delete content or your account,</strong> our permission ends. But some things stay for a while, or stay with other people:</p>
+<ul>
+<li>shared diary entries that have already been downloaded to other members’ phones;</li>
+<li>entries you made in someone else’s shared diary. They stay there without your name, and the diary’s owner can erase them;</li>
+<li>an entry you deleted in a shared diary. Members can’t see it, and it’s erased from the server when the diary is deleted. Reminders and tasks are erased right away;</li>
+<li>after a shared diary is deleted, a mark that the dog belongs to the owner’s account, with no names or entries;</li>
+<li>messages the other person wrote in your chat in direct messages, and other people’s replies in the feed;</li>
+<li>a copy of content that was reported, for as long as we keep the report;</li>
+<li>if you deleted an animation: the record of whose pet it is, for as long as your account exists, and the description of your dog and the finished images and videos at Magnific, for as long as Magnific keeps them;</li>
+<li>server backups, for up to 21 days. Deleted photos and animations stay in them for up to 7 days. Anything erased from Tyaff’s memory usually stays for up to 7 days, or up to 21 days if a backup fails.</li>
+</ul>
+<p>For time periods and details, see the Privacy Policy (<a href="../privacy/#s2-11">Sections 2.11</a>, <a href="../privacy/#s7">7</a>, and <a href="../privacy/#s8">8</a>).</p>
+</section>
+<section>
+<h2 id="s8">8. Artificial intelligence in tyaff</h2>
+<h3 id="s8-1">8.1. The Tyaff companion</h3>
+<p>The companion is called “Tyaff” by default, and you can change the name. An AI model in the Amazon Bedrock service (Stockholm) helps it. This works only if you’ve signed in to your account and given consent for this dog. Before you consent, the app shows what will be sent and where.</p>
+<p>Without consent, or in “local” mode, Tyaff answers on your phone, based on your entries. To withdraw your consent, go to “⋯” → “profile” → “app settings” → “AI companion” → “withdraw.”</p>
+<p><strong>You’re talking to a program, not to a person and not to a vet.</strong> AI answers can be wrong or incomplete. Don’t use them to make decisions about treatment, medications, or doses. If your dog is unwell, call a vet.</p>
+<p>The text of your message goes to the AI exactly as you wrote it. Don’t write anything in the chat that you don’t want to share, such as other people’s names, phone numbers, or addresses.</p>
+<p>Tyaff can add a diary entry based on your message. Simple entries, such as food or a walk, appear right away, and you can undo them. Entries about symptoms, weight, and stool appear only after you confirm them. Check them.</p>
+<h3 id="s8-2">8.2. Memory</h3>
+<p>Tyaff can remember important things about your dog from the chat, such as allergies, fears, and habits. Memory is off until you turn it on separately.</p>
+<p>The server stores short facts, not the conversation. Only you can see the list. You can view and erase facts or turn memory off on the “What Tyaff remembers” screen: “⋯” → “profile” → “app settings.” When you turn memory off, all facts are erased. When you withdraw your consent to AI, the facts about that dog are erased. Erased facts can’t be restored.</p>
+<p>Memory can make mistakes. It may remember something inaccurately, remember something you don’t need, or miss something important. Don’t rely on it as a medical record. Always tell the vet about important things yourself, such as an allergy.</p>
+<h3 id="s8-3">8.3. Documents and photos</h3>
+<p>A photo of a pet passport, a lab result, a vet’s report, or stool is sent to be read only if you chose this and gave your consent. Check the result against the paper document: AI can mix up a date or a name. Before you take the photo, cover anything you don’t want to send, such as your full name, address, or phone number. Keep the original document.</p>
+<h3 id="s8-4">8.4. Photo animation</h3>
+<p>If you ask, tyaff turns a photo of your dog into several short animations for the home screen. This is optional.</p>
+<p><strong>Rights to the photo.</strong> Send your own photo, or a photo you have the author’s permission to use. Choose a picture that shows only your dog. Don’t send photos of children. Send photos that show other people only with their consent.</p>
+<p><strong>Where the photo goes.</strong> When you tap “animate the photo,” you agree to send the photo and allow it to be processed to make the animation. The photo goes to our server, to Amazon Bedrock, and to the Magnific service (Spain), which uses other companies’ models. The Privacy Policy (<a href="../privacy/#s2-11">Section 2.11</a>) says who they are, what they receive, and how long they keep it.</p>
+<p>Your consent covers this dog from then on: if you set a new profile photo for the dog, it will also be sent for animation. You can turn this off in “app settings” or under “profile” → “edit profile”: “Photos for animation” → “Withdraw consent.” Finished animations stay.</p>
+<p><strong>How to delete an animation.</strong> The app doesn’t have a button for this yet. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> from your account’s email address, and we’ll delete the finished animations. Your account stays. The Privacy Policy (<a href="../privacy/#s2-11">Section 2.11</a>) says what is deleted and what isn’t. Deleting an animation doesn’t reset the daily limit.</p>
+<p><strong>The result is made by AI.</strong> It isn’t a video recording. The dog in the animation may look and move differently than in real life. The animation says nothing about the dog’s health or mood. Other people may get a similar result.</p>
+<p><strong>Rights to the result.</strong> We don’t claim any rights to your animations. Use them for yourself and share them with anyone you like, but don’t present them as real footage.</p>
+<p><strong>What we don’t promise.</strong> The service may not accept a photo if it doesn’t see a real dog in it. The animation may not work out. Only a limited number of animations can be made per day, both for one person and for everyone together. If the limit has been reached, the app will tell you.</p>
+<h3 id="s8-5">8.5. Reporting an AI answer</h3>
+<p>There is a “report this answer” button under AI answers. You’ll find it in the chat, on the “ask” screen, and when a pet passport is read. Choose a reason and add a comment if you like. The moderator will see the text of that answer, the reason, and your comment, but not the whole conversation. We keep the report for 30 days.</p>
+<p>Reports help us find AI mistakes. We don’t promise a separate reply to each one. If an answer could have harmed a dog or a person, don’t wait for us: call a vet or a doctor.</p>
+<h3 id="s8-6">8.6. Changes</h3>
+<p>We may replace the AI model or provider. If this changes where your data goes, we’ll update the Privacy Policy and ask for your consent again.</p>
+</section>
+<section>
+<h2 id="s9">9. The tyaff tracker</h2>
+<p>The tracker is a sensor on the collar. It connects to the app over Bluetooth. Its data is stored on your phone. It goes to the server in only two cases, and only if you turned them on: a short tracker summary is sent with your message to the AI, and the length of walks and the number of minutes your dog was walking are sent for Pack goals and tables.</p>
+<p><strong>The tracker is not a medical or veterinary device.</strong> It isn’t intended for diagnosis or treatment. Based on the collar’s movement, it estimates:</p>
+<ul>
+<li>activity and steps;</li>
+<li>rest at night;</li>
+<li>calories. This is an estimate based on weight and activity, not a measurement;</li>
+<li>breathing rate when the dog is lying still.</li>
+</ul>
+<p>The readings may differ from what a vet would measure. Don’t use them to make decisions about treatment, and don’t expect the tracker to alert you in an emergency. If a reading worries you, take your dog to a vet.</p>
+<p>The tracker has no satellite navigation (GPS). It doesn’t know where your dog is and won’t help you find a lost dog. Your phone records the walk route.</p>
+<p>Make sure the collar isn’t too tight and doesn’t rub. If the skin under it is irritated or the tracker is damaged, take it off.</p>
+</section>
+<section>
+<h2 id="s10">10. Voice input</h2>
+<p>On iPhone, you can dictate a message in the chat. Apple turns your speech into text: your iPhone does it itself or, if it can’t recognize the language offline, Apple’s servers do it under Apple’s rules. The audio doesn’t go to the tyaff server. The text appears in the input field, and you send it yourself. Check it before you send it.</p>
+</section>
+<section>
+<h2 id="s11">11. Notifications</h2>
+<p>Your phone itself creates the reminders about vaccines, treatments, and tasks.</p>
+<p>Our server sends Pack notifications through Apple’s service. You get them if you’ve signed in to your account and allowed notifications. They tell you about friend requests, meetups, direct messages, replies in chats and the feed, goals, and moderators’ decisions. The full list and the rules are in the Privacy Policy (<a href="../privacy/#s2-8">Section 2.8</a>).</p>
+<p>You can turn off almost all types of notifications in Pack settings. Notifications about decisions on reports can’t be turned off there. To turn everything off at once, go to your iPhone’s Settings: “Notifications” → tyaff.</p>
+<p>A notification may be late or may not arrive. Don’t rely on it as your only reminder about your dog’s treatment or a meetup. You can see decisions about pet cards, profiles, friend requests, actions against a person, the feed, chats, and direct messages in the app: Pack settings → “my reports and decisions.” Decisions about the feed are visible there only while you’re in Pack. There are no notifications about decisions on the feed, meetups, or stories. The Community Guidelines (<a href="../community/#s7">Section 7</a>) explain how to find out about a decision on a meetup or a story.</p>
+</section>
+<section>
+<h2 id="s12">12. Deleting your account, moderation, and ending access</h2>
+<h3 id="s12-1">12.1. How to delete your account</h3>
+<p>Go to “⋯” → “profile” → “app settings” → “delete account” → “continue” → your password → “delete permanently.” You can use a code from an email instead of the password.</p>
+<p>Your account and the data linked to it will be deleted from the server right away. The app will also erase the data on this phone. You can’t get the account back. Your upcoming meetups will be canceled. <a href="#s7">Section 7</a> and the Privacy Policy (<a href="../privacy/#s8">Section 8</a>) say what stays and for how long.</p>
+<p>If you can’t delete your account in the app, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. Both ways are described at <a href="../delete-account/">https://tyaff.com/en/legal/delete-account/</a>.</p>
+<p>You can also just sign out of your account: your entries will stay on your phone.</p>
+<p>You can also leave only Pack: Pack settings → “leave Pack.” Your pet card, friends, posts, stories, and messages will then be erased, and your meetups will be canceled. Blocks, reports, and actions that are in effect will stay until they expire.</p>
+<h3 id="s12-2">12.2. Actions we can take in Pack</h3>
+<p>If you break the rules, a moderator can:</p>
+<ol>
+<li>hide the content or the text on your pet card;</li>
+<li>give you a warning;</li>
+<li>restrict you in Pack for 7 days;</li>
+<li>close your access to Pack (a ban).</li>
+</ol>
+<p>A moderator can also cancel a meetup, remove a person from a meetup, or close a chat to someone for 24 hours or 7 days. They can’t read that chat or write in it during that time. We usually go step by step and take into account decisions from the last 180 days. For cruelty to animals, scams, and threats of violence, we close access immediately. If the AI model finds an explicit photo that also shows a child, photo uploads from the account are blocked automatically until a moderator decides.</p>
+<p>A ban closes only Pack. The diary and the rest of the app work as usual.</p>
+<p>You’ll see a warning, a restriction, a ban, a closed chat, and hidden pet card text or messages in “my reports and decisions,” together with the rule number. A hidden post, comment, or photo from the feed is there too, but without the rule number. Hidden content stays in your app with the note “hidden by a moderator.”</p>
+<h3 id="s12-3">12.3. How to appeal a decision</h3>
+<p>You can appeal a decision once, within 14 days. Both the person we took action against and the person who made the report can do this.</p>
+<ul>
+<li><strong>In the app:</strong> go to Pack settings → “my reports and decisions” → “appeal.” This is how you appeal decisions about a pet card, a profile, or a friend request, a warning, a restriction, a ban, or a closed chat, and the hiding of your messages, posts, comments, and photos. For messages and a closed chat, an explanation is required. For the feed, the button works only while you’re in Pack. The rest works even if you’re banned or have left Pack.</li>
+<li><strong>By email:</strong> everything that has no “appeal” button: decisions about stories and meetups, a message that wasn’t approved after a check, and a “no violation” answer to a report about the feed, a chat, a direct message, a story, or a meetup. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> with the subject line “Appeal.”</li>
+</ul>
+<p>A moderator will review the decision again and respond within 48 hours. If there is more than one moderator, a different one will do this. While there is only one moderator, they review their own decision.</p>
+<p>If a decision is overturned, what was hidden comes back if we still have it. Stories and meetups don’t last long, so often they can’t be brought back. An action against a person can be lifted even then.</p>
+<p>Within tyaff, the decision on an appeal is final. You can still go to court or to another authority.</p>
+<h3 id="s12-4">12.4. Access to your whole account</h3>
+<p>If you seriously or repeatedly break these terms or the law, we may sign your account out on all devices or delete it. First, we’ll write to the account’s email address, give the reason, and give you 14 days to reply. We’ll consider your reply and only then make a decision. We’ll delete an account without waiting only if the law or the safety of people or animals requires it. Even then, we’ll tell you the reason if the law allows it.</p>
+<p>The data on your phone will stay, and the app will keep working without the server.</p>
+<h3 id="s12-5">12.5. If we shut down the server or a feature</h3>
+<p>We’ll let you know in the app or by email at least 30 days ahead if we’re able to do so in advance. The data on your phone will stay.</p>
+</section>
+<section>
+<h2 id="s13">13. Changes to these terms</h2>
+<p>We may change these terms when we add new features, or when the law or the App Store rules change. The new version will appear at <a href="./">https://tyaff.com/en/legal/terms/</a> with the date at the top.</p>
+<p>After you sign in, the app will show the screen “the documents have been updated” and ask you to accept the new version. It applies from the moment you accept it and doesn’t change anything that happened before. If you don’t agree, you can sign out and use tyaff without an account, or delete your account right from this screen.</p>
+<p>The app will ask you to accept a new version of the Community Guidelines in Pack. Until you accept it, some actions in Pack are unavailable. You can always report, block, appeal a decision, and leave Pack.</p>
+</section>
+<section>
+<h2 id="s14">14. Liability</h2>
+<p>We do our best to keep tyaff running without interruptions, but we can’t guarantee it. The server is sometimes unavailable because of updates, failures, and connection problems.</p>
+<p>Entries that exist only on your phone will be lost if you delete the app, or if you lose your phone and have no backup. Keep the originals of important documents.</p>
+<p>To the extent the law allows, we aren’t liable for:</p>
+<ul>
+<li>decisions about your dog’s health made without a vet, whether based on AI answers, reference articles, tracker readings, or advice from other owners;</li>
+<li>other users’ content, actions, and promises;</li>
+<li>what happens at meetups and on walks, including harm caused by people or dogs;</li>
+<li>services we don’t control: the App Store, iOS, Telegram, and communication networks;</li>
+<li>indirect losses and lost profits.</li>
+</ul>
+<p>These limits don’t apply where the law doesn’t allow them: when we act intentionally or with gross negligence, when we are at fault for harm to someone’s life or health, and in other such cases. You keep all of your mandatory consumer rights.</p>
+</section>
+<section>
+<h2 id="s15">15. App license and the App Store</h2>
+<p>You get the iPhone app from the App Store. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard license agreement</a> (Licensed Application End User License Agreement) gives you the right to use it. These terms add to that agreement: they cover your account, the server, AI, and Pack. If the two differ on the license to the app itself, Apple’s agreement applies.</p>
+<p>Your agreement is with us, not with Apple. Contact us with any questions, complaints, or claims about tyaff.</p>
+<p>If you got tyaff somewhere other than the App Store, we give you a free, non-exclusive right to use the app for yourself for as long as you follow these terms. You may not transfer this right to others, sell the app, change it, or take its code apart, except where the law expressly allows it.</p>
+<p>We keep the rights to the app, its code, its design, and the tyaff name.</p>
+</section>
+<section>
+<h2 id="s16">16. Governing law and disputes</h2>
+<p>If you have a claim, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> first. We’ll reply within 30 days and try to resolve it.</p>
+<p>These terms are governed by the law of the Republic of Armenia. Disputes are heard by the court where the company is located. If you’re a consumer, you can also go to the court where you live, when the law of your country gives you that right.</p>
+<p>These terms don’t take away the protection you have under the mandatory law of the country where you live.</p>
+</section>
+<section>
+<h2 id="s17">17. Other terms</h2>
+<ul>
+<li>If any part of these terms turns out to be invalid, the rest stays in effect.</li>
+<li>These terms are available in Russian and English. The text you accepted in the app is the one that applies.</li>
+<li>We may transfer our rights and obligations under these terms to another company, for example in a reorganization. We’ll tell you in advance, and this won’t reduce your rights.</li>
+</ul>
+</section>
+<section>
+<h2 id="s18">18. Contact us</h2>
+<p>GRAVILAT TECH LLC, 11/5 G. Chaush str., Ajapnyak district, Yerevan 0097, Republic of Armenia.</p>
+<p>Email: <a href="mailto:support@tyaff.com">support@tyaff.com</a>. Phone: <a href="tel:+37433480610">+374 33 480 610</a>. Support: <a href="../../../support/#en">https://tyaff.com/support/</a>.</p>
+<p>For users and public authorities in European Union countries, this is also the single point of contact. Write to us in Russian or English.</p>
+</section>
+</div>
+</article>
+</main>
+<footer>
+<div>
+<nav aria-label="Documents"><ul>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="./" aria-current="page">Terms</a></li>
+<li><a href="../community/">Community guidelines</a></li>
+<li><a href="../delete-account/">Delete your account</a></li>
+<li><a href="../../../support/#en">Support</a></li>
+</ul></nav>
+<p>GRAVILAT TECH LLC, Republic of Armenia</p>
+</div>
+</footer>
+</body>
+</html>

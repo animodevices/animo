@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<title>tyaff Privacy Policy</title>
+<meta name="description" content="What data the tyaff app receives, why, how long it is kept, and how you control it.">
+<link rel="canonical" href="https://tyaff.com/en/legal/privacy/">
+<link rel="alternate" hreflang="ru" href="https://tyaff.com/legal/privacy/">
+<link rel="alternate" hreflang="en" href="https://tyaff.com/en/legal/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://tyaff.com/en/legal/privacy/">
+<link rel="icon" type="image/svg+xml" href="../../../img/tyaff-mark.svg">
+<style>
+/* Страницы документов tyaff. Цвета и отступы — как на сайте (css/privacy-v15.css), плюс светлая тема.
+   Шрифт системный: ничего не грузим с чужих серверов. */
+:root{
+  color-scheme:light dark;
+  --bg:#fff; --surface:#F5F5F3; --ink:#141414; --body:#2E2E2C; --muted:#63635F;
+  --hair:rgba(0,0,0,.12); --red:#D61F26; --mark:#FFE58A; --mark-ink:#3A2C00;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#070707; --surface:#151515; --ink:#F4F4F1; --body:#D6D6D2; --muted:#A3A3A0;
+  --hair:rgba(255,255,255,.14); --red:#E8262D; --mark:#5C4700; --mark-ink:#FFE9A6;
+}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--body);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;overflow-wrap:break-word}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+[id]{scroll-margin-top:76px}
+
+.top{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--hair)}
+.top div{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px;min-height:58px;font-size:15px}
+.top a{color:var(--ink);text-decoration:none;padding:8px 0}
+.top .logo{margin-right:auto;padding:4px 0}
+.wm{display:block;height:26px;width:auto;overflow:visible}
+.top .lang{padding:8px 6px;color:var(--muted)}
+.top .lang[aria-current]{color:var(--ink);font-weight:700}
+
+@media (max-width:374px){.top div{gap:9px;padding-inline:14px;font-size:13.5px}.top .lang{padding-inline:2px}.wm{height:22px}}
+
+.doc{max-width:1120px;margin:0 auto;padding:32px 20px 56px}
+h1,h2,h3,h4{color:var(--ink);line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(29px,7vw,44px);line-height:1.12;letter-spacing:-.02em}
+h1 i{font-style:normal;color:var(--red)}
+h2{font-size:23px;letter-spacing:-.01em}
+h3{font-size:19px;margin-top:34px}
+h4{font-size:17px;margin-top:26px}
+p,ul,ol{margin-top:12px}
+ul,ol{padding-left:1.3em}
+li{margin-top:6px}
+li>ul{margin-top:4px}
+li::marker{color:var(--red)}
+strong{color:var(--ink)}
+section{margin-top:40px;padding-top:28px;border-top:1px solid var(--hair)}
+
+.toc{margin-top:26px;background:var(--surface);border-radius:14px;font-size:16px}
+.toc summary{padding:14px 18px;font-weight:700;color:var(--ink);cursor:pointer}
+.toc ul{list-style:none;margin:0;padding:0 18px 12px}
+.toc ul ul{padding:0 0 4px 16px;font-size:15px}
+.toc li{margin:0}
+.toc a{display:block;padding:7px 0;line-height:1.35;text-decoration:none}
+.toc a:hover{color:var(--red)}
+
+table{width:100%;margin-top:18px;border-collapse:collapse;font-size:15.5px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--hair);overflow-wrap:break-word}
+thead th{color:var(--muted);font-weight:600;font-size:14px}
+tbody th{color:var(--ink);font-weight:600}
+.group th{padding-top:26px;font-size:17px;font-weight:700}
+
+/* открытые места: видны сразу, на готовой странице их нет */
+mark{background:var(--mark);color:var(--mark-ink);border-radius:4px;padding:1px 5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.draft{margin-bottom:26px;padding:14px 18px;border:2px dashed var(--red);border-radius:14px;font-size:15px}
+.draft p{margin:0}
+.draft a{display:inline-block;padding:4px 10px 4px 0}
+
+footer{border-top:1px solid var(--hair);background:var(--surface);color:var(--muted);font-size:15px}
+footer>div{max-width:1120px;margin:0 auto;padding:26px 20px 40px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px}
+footer li{margin:0}
+footer a{display:inline-block;padding:7px 0;color:var(--ink);text-decoration:none}
+footer a[aria-current]{color:var(--muted)}
+
+/* телефон: строка таблицы — карточка, заголовки столбцов — подписи внутри неё */
+@media (max-width:699px){
+  table,tbody,tr,td,tbody th{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{padding:12px 0;border-bottom:1px solid var(--hair)}
+  tbody th,td{padding:0;border:0}
+  td{margin-top:4px}
+  td[data-label]::before{content:attr(data-label) ": ";color:var(--muted)}
+  tbody .group{padding-top:26px}
+  .group th{padding:0}
+}
+/* широкий экран: оглавление сбоку и всегда открыто */
+@media (min-width:1000px){
+  .doc{display:grid;grid-template-columns:280px minmax(0,1fr);column-gap:56px;padding-top:48px}
+  .doc>*{grid-column:2}
+  .doc>.toc{grid-column:1;grid-row:1/span 4;align-self:start;position:sticky;top:84px;max-height:calc(100vh - 110px);overflow:auto;margin:0;font-size:15px}
+  .toc ul ul{font-size:14px}
+  @supports selector(::details-content){
+    .toc::details-content{content-visibility:visible;height:auto}
+    .toc summary{list-style:none;pointer-events:none}
+    .toc summary::-webkit-details-marker{display:none}
+    .top .totoc{display:none}
+  }
+}
+@media print{.top,.toc,footer{display:none}body{font-size:12px}section{break-inside:auto}}
+
+/* поддержка: одна страница на двух языках. Скрипт в <head> ставит data-show; без него видны оба языка подряд */
+html[data-show=ru] [data-lang=en],html[data-show=en] [data-lang=ru]{display:none}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language"><div>
+<a class="logo" href="../../../" aria-label="tyaff home page"><svg class="wm" viewBox="-2 -2 507.5 192.01" aria-hidden="true" focusable="false"><path style="fill:var(--red)" fill-rule="evenodd" transform="translate(200 19.88) scale(0.86)" d="M116.75 106.42C113.27 107.59 109.79 108.76 106.55 110.49C104.81 111.42 103.39 112.81 102.04 114.26C100.81 115.6 99.67 116.99 98.95 118.66C98.33 120.08 98.1 121.62 98.13 123.18C98.15 124.64 98.4 126.06 98.95 127.41C99.88 129.7 100.63 132.12 102.4 133.83C103.48 134.85 104.69 135.71 106.14 136.04C107.95 136.45 109.81 136.24 111.63 135.9C115.68 135.15 119.48 133.51 123.26 131.89C124.82 131.22 126.32 130.41 127.47 129.15C128.43 128.1 129.25 126.95 129.7 125.61C130.33 123.73 130.44 121.76 130.57 119.79C130.8 116.43 130.72 113.06 130.37 109.71C130.19 108.03 130.29 106.15 128.99 105.07C127.84 104.11 126.28 104.19 124.79 104.36C122.03 104.68 119.38 105.53 116.75 106.42ZM117.32 116.63C118.46 116.57 119.56 117.1 120.42 117.84C121.12 118.43 121.51 119.38 121.37 120.28C121.15 121.62 120.4 122.84 119.44 123.8C118.51 124.72 117.49 125.66 116.21 125.95C115.05 126.22 113.73 126.08 112.89 125.24C112.03 124.38 111.87 123.04 112.07 121.84C112.31 120.47 113.08 119.23 114.07 118.25C114.95 117.38 116.09 116.69 117.32 116.63ZM144.11 96.45C142.41 96.91 140.85 97.73 139.32 98.61C137.88 99.45 137.16 101.01 136.63 102.59C135.03 107.3 134.42 112.25 134.61 117.22C134.67 119.05 134.69 120.88 135.22 122.64C135.63 123.98 135.98 125.5 137.3 125.99C138.23 126.33 139.21 126.23 140.15 125.89C141.42 125.43 142.45 124.54 143.51 123.69C145.58 122.03 147.11 119.84 147.97 117.33C149.2 113.74 150.22 110.04 150.09 106.25C150.01 103.79 150.1 101.31 149.43 98.94C149.12 97.85 148.53 96.84 147.45 96.46C146.37 96.07 145.22 96.15 144.11 96.45ZM24.82 65.45C23.04 65.83 21.64 67.04 20.3 68.27C14.98 73.14 10.51 78.82 6.67 84.92C3.81 89.47 1.75 94.46 0.75 99.74C-0.06 104.09 -0.34 108.56 0.94 112.79C1.85 115.8 3 118.74 4.55 121.48C5.78 123.66 7.46 125.52 9.16 127.35C12.44 130.85 16.45 133.54 20.86 135.46C23.68 136.69 26.53 137.9 29.49 138.74C33.72 139.93 38.02 140.82 42.38 141.4C51.5 142.62 60.71 142.49 69.86 141.53C73.05 141.2 76.25 140.95 79.33 140.04C81.37 139.43 83.31 138.51 84.86 137.04C85.84 136.11 86.5 134.93 86.96 133.65C87.6 131.9 87.93 130.08 88.06 128.23C88.23 125.86 88.14 123.48 87.6 121.16C87.33 119.98 87.13 118.75 86.31 117.86C84.66 116.07 82.41 115.1 80.08 114.43C72.81 112.36 65.01 112.36 57.89 109.82C53.25 108.16 48.66 106.21 44.7 103.29C41.78 101.14 39.07 98.69 36.74 95.93C34.97 93.84 33.47 91.52 32.33 89.04C31.64 87.52 30.9 85.99 30.59 84.35C29.77 80.08 30.25 75.65 29.63 71.35C29.39 69.65 29.06 67.94 28.09 66.52C27.36 65.48 26.07 65.18 24.82 65.45ZM69.33 0.63C63.7 1.48 58.11 2.61 52.74 4.5C46.52 6.7 40.52 9.45 34.7 12.56C31.2 14.42 27.89 16.6 24.82 19.12C21.64 21.73 19.04 24.92 16.66 28.28C14.75 30.96 13.3 33.92 11.96 36.92C11.61 37.72 10.95 38.36 10.66 39.18C8.98 43.83 7.15 48.54 7.38 53.48C7.49 55.91 7.8 58.34 8.92 60.51C9.53 61.69 10.66 62.44 11.99 62.54C15.23 62.78 18.09 60.8 21.03 59.41C23.27 58.34 25.27 56.87 27.24 55.37C31.04 52.49 34.57 49.29 37.83 45.82C39.82 43.69 41.47 41.28 43.23 38.96C43.83 38.17 44.18 37.18 44.91 36.5C46.66 34.87 48.51 33.31 50.58 32.11C52.22 31.16 53.96 30.28 55.83 30C62.31 29.03 68.98 28.96 75.29 30.74C80.7 32.27 84.72 36.66 89.24 39.98C91.36 41.54 93.85 42.43 96.3 43.4C100.98 45.25 106.22 44.62 111.21 45.29C113.25 45.56 115.54 45.63 116.99 47.1C118.12 48.25 118.98 49.72 119.13 51.33C119.34 53.57 118.77 55.82 118.08 57.96C116.64 62.47 113.36 66.1 109.96 69.41C107.24 72.06 103.95 74.08 100.4 75.45C98.16 76.32 95.64 76.01 93.26 76.34C91.05 76.66 88.97 77.49 86.99 78.53C83.04 80.62 79.22 83.07 76.68 86.74C74.4 90.04 72.44 93.66 72.48 97.67C72.49 99.83 72.74 101.99 73.71 103.93C74.33 105.17 75.5 105.96 76.82 106.39C78.91 107.08 81.12 107.12 83.32 107.07C87.29 106.96 91.23 106.51 95.17 105.99C101.54 105.16 107.7 103.26 113.86 101.43C123.09 98.68 132.12 95.34 140.79 91.15C142.67 90.24 144.52 89.25 146.14 87.94C147.34 86.97 148.56 85.98 149.04 84.52C149.84 82.11 150.06 79.57 149.96 77.03C149.69 69.58 149.14 62.14 147.94 54.78C147.04 49.21 145.55 43.76 143.93 38.35C143.13 35.69 142.06 33.14 140.78 30.67C139.03 27.31 136.83 24.22 134.37 21.34C132.44 19.07 130.16 17.16 127.82 15.31C124.49 12.67 120.77 10.59 117.03 8.57C114.01 6.94 110.87 5.61 107.62 4.5C102.36 2.71 96.9 1.63 91.42 0.67C88.5 0.17 85.54 0.07 82.58 0.07C78.15 0.06 73.71 -0.03 69.33 0.63Z"/><path style="fill:var(--red)" fill-rule="nonzero" d="M315.5 58L317 40C326.97 52.77 331.5 67.17 331.5 92L331.5 140.01C331.5 141.11 330.6 142.01 329.5 142.01L317.5 142.01C316.4 142.01 315.5 141.11 315.5 140.01Z"/><path style="fill:currentColor" fill-rule="evenodd" d="M14 22.01C14 20.91 14.9 20.01 16 20.01L28 20.01C29.1 20.01 30 20.91 30 22.01L30 50.01L54 50.01C55.1 50.01 56 50.91 56 52.01L56 64.01C56 65.11 55.1 66.01 54 66.01L30 66.01L30 96.01C30 112.58 43.43 126.01 60 126.01L64 126.01C65.1 126.01 66 126.91 66 128.01L66 140.01C66 141.11 65.1 142.01 64 142.01L60 142.01C34.59 142.01 14 121.42 14 96.01L14 66.01L2 66.01C0.9 66.01 0 65.11 0 64.01L0 52.01C0 50.91 0.9 50.01 2 50.01L14 50.01L14 22.01ZM80 52.01C80 50.91 80.9 50.01 82 50.01L94 50.01C95.1 50.01 96 50.91 96 52.01L96 96.01C96 112.58 109.43 126.01 126 126.01C142.57 126.01 156 112.58 156 96.01L156 52.01C156 50.91 156.9 50.01 158 50.01L170 50.01C171.1 50.01 172 50.91 172 52.01L172 142.01C172 167.42 151.41 188.01 126 188.01L122 188.01C120.9 188.01 120 187.11 120 186.01L120 174.01C120 172.91 120.9 172.01 122 172.01L126 172.01C142.57 172.01 156 158.58 156 142.01L156 130.88C142.37 142.61 123.16 145.32 106.82 137.82C90.48 130.32 80 113.99 80 96.01L80 52.01ZM367.5 140.01L367.5 66.01L355.5 66.01C354.4 66.01 353.5 65.11 353.5 64.01L353.5 52.01C353.5 50.91 354.4 50.01 355.5 50.01L367.5 50.01L367.5 46.01C367.5 20.6 388.09 0.01 413.5 0.01L417.5 0.01C418.6 0.01 419.5 0.91 419.5 2.01L419.5 14.01C419.5 15.11 418.6 16.01 417.5 16.01L413.5 16.01C396.93 16.01 383.5 29.44 383.5 46.01L383.5 50.01L401.5 50.01C402.6 50.01 403.5 50.91 403.5 52.01L403.5 64.01C403.5 65.11 402.6 66.01 401.5 66.01L383.5 66.01L383.5 140.01C383.5 141.11 382.6 142.01 381.5 142.01L369.5 142.01C368.4 142.01 367.5 141.11 367.5 140.01ZM429.5 140.01L429.5 66.01L417.5 66.01C416.4 66.01 415.5 65.11 415.5 64.01L415.5 52.01C415.5 50.91 416.4 50.01 417.5 50.01L429.5 50.01L429.5 46.01C429.5 20.6 450.09 0.01 475.5 0.01L479.5 0.01C480.6 0.01 481.5 0.91 481.5 2.01L481.5 14.01C481.5 15.11 480.6 16.01 479.5 16.01L475.5 16.01C458.93 16.01 445.5 29.44 445.5 46.01L445.5 50.01L469.5 50.01C470.6 50.01 471.5 50.91 471.5 52.01L471.5 64.01C471.5 65.11 470.6 66.01 469.5 66.01L445.5 66.01L445.5 140.01C445.5 141.11 444.6 142.01 443.5 142.01L431.5 142.01C430.4 142.01 429.5 141.11 429.5 140.01Z"/><circle style="fill:var(--red)" cx="487.5" cy="126.01" r="16"/></svg></a>
+<a class="totoc" href="#toc">Contents</a>
+<a class="lang" href="../../../legal/privacy/" lang="ru" hreflang="ru">Русский</a>
+<a class="lang" href="./" lang="en" hreflang="en" aria-current="true">English</a>
+</div></nav>
+<main>
+<article class="doc">
+<header>
+<h1><i>tyaff</i> Privacy Policy</h1>
+<p>Last updated: December 27, 2026</p>
+<p>tyaff is a dog care diary: walks, reminders, weight, notes for the vet, the Tyaff chat companion, a tracker on the collar, and Pack. The app doesn’t make diagnoses and doesn’t replace a vet.</p>
+<p>This policy explains what data the tyaff app and its server, api.tyaff.com, receive, why they need it, where and how long it is kept, who sees it, and how you can control it. Everything we say here about your dog also applies to any other pet you add to the app.</p>
+<p>This version of the policy covers the tyaff app for iPhone. The older tyaff app for Android from the RuStore app store is covered separately: <a href="../../../privacy/">https://tyaff.com/privacy/</a>.</p>
+</header>
+<details class="toc" id="toc">
+<summary>Contents</summary>
+<ul>
+<li><a href="#h1">In short</a></li>
+<li><a href="#s1">1. Who is responsible for your data</a></li>
+<li><a href="#s2">2. What data we receive and where it comes from</a>
+<ul>
+<li><a href="#s2-1">2.1. Account, sign-in, and the documents you accept</a></li>
+<li><a href="#s2-2">2.2. Shared diary</a></li>
+<li><a href="#s2-3">2.3. Emails to support</a></li>
+<li><a href="#s2-4">2.4. The Tyaff companion, and reading photos and documents</a></li>
+<li><a href="#s2-5">2.5. Pack: friends and your pet card</a></li>
+<li><a href="#s2-6">2.6. Voice input</a></li>
+<li><a href="#s2-7">2.7. The tyaff tracker on the collar</a></li>
+<li><a href="#s2-8">2.8. Notifications</a></li>
+<li><a href="#s2-9">2.9. What this version doesn’t have</a></li>
+<li><a href="#s2-10">2.10. Pack: “my area,” “I’m out walking,” and meetups</a></li>
+<li><a href="#s2-11">2.11. Animating your dog’s photo</a></li>
+<li><a href="#s2-12">2.12. Pack: area chats and breed clubs</a></li>
+<li><a href="#s2-13">2.13. Pack: feed and feed photos</a></li>
+<li><a href="#s2-14">2.14. Pack: public profile, city, and follows</a></li>
+<li><a href="#s2-15">2.15. Pack: direct messages</a></li>
+<li><a href="#s2-16">2.16. Pack: monthly goal, neighborhood goal, and weekly challenges</a></li>
+<li><a href="#s2-17">2.17. Pack: stories</a></li>
+</ul></li>
+<li><a href="#s3">3. Why we process your data, and our legal grounds</a></li>
+<li><a href="#s4">4. What stays only on your phone</a></li>
+<li><a href="#s5">5. Where your data is stored and processed</a></li>
+<li><a href="#s6">6. Who we share data with</a></li>
+<li><a href="#s7">7. How long we keep your data</a></li>
+<li><a href="#s8">8. Your rights and how to use them</a></li>
+<li><a href="#s9">9. How to withdraw your consent</a></li>
+<li><a href="#s10">10. How we protect your data</a></li>
+<li><a href="#s11">11. Age: tyaff is for adults</a></li>
+<li><a href="#s12">12. Other people’s data</a></li>
+<li><a href="#s13">13. Your dog’s health</a></li>
+<li><a href="#s14">14. Changes to this policy</a></li>
+<li><a href="#s15">15. Contact us</a></li>
+</ul>
+</details>
+<div class="body">
+<section>
+<h2 id="h1">In short</h2>
+<ul>
+<li><strong>Your phone.</strong> Your diary, photos, documents, routes, and tracker data are stored on your phone. Only what is needed for the features you turn on goes to the server.</li>
+<li><strong>Without an account,</strong> your data doesn’t go to our server. You need an account for the shared diary, AI, photo animation, and Pack.</li>
+<li><strong>AI</strong> gets data only with your consent. The server doesn’t store your chat with Tyaff (see <a href="#s2-4">Section 2.4</a> for the exceptions). Memory about your pet works only if you turn it on.</li>
+<li><strong>Pack</strong> is optional. Other people see what you share or write there. Direct messages are not end-to-end encrypted.</li>
+<li><strong>Who receives data:</strong> Amazon (server, AI, and emails with codes; Stockholm), Apple (notifications and voice input), Magnific (photo animation), Telegram (reports, and Pack posts and messages that a moderator checks), Google (emails to support). The full list is in <a href="#s6">Section 6</a>.</li>
+<li><strong>No third-party ads, no third-party analytics, no tracking.</strong> The home screen may show a card about our own tracker, and you can hide it (<a href="#s2-9">Section 2.9</a>). We don’t sell your data.</li>
+<li><strong>You can delete your account</strong> in the app. Your data will be gone from backups within 21 days. <a href="#s8">Section 8</a> explains what remains.</li>
+<li>tyaff is for people 18 and older. Questions about your data: <a href="mailto:support@tyaff.com">support@tyaff.com</a>.</li>
+</ul>
+</section>
+<section>
+<h2 id="s1">1. Who is responsible for your data</h2>
+<p>The company responsible for your personal data (the data controller) is GRAVILAT TECH LLC, Republic of Armenia. Its trade name is TYAFF. In this policy, “we” means this company.</p>
+<ul>
+<li><strong>Full name:</strong> “GRAVILAT TECH” Limited Liability Company</li>
+<li><strong>Registration number:</strong> 999.110.1595129, dated July 9, 2026</li>
+<li><strong>Tax ID (TIN):</strong> 01384211</li>
+<li><strong>Address:</strong> 11/5 G. Chaush str., Ajapnyak district, Yerevan 0097, Republic of Armenia</li>
+<li><strong>Phone:</strong> <a href="tel:+37433480610">+374 33 480 610</a></li>
+<li><strong>Email:</strong> <a href="mailto:support@tyaff.com">support@tyaff.com</a></li>
+</ul>
+<p>Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> with any question about your data: to get a copy, correct or delete data, or withdraw consent. Whatever country you’re in, you can contact us directly. <a href="#s8">Section 8</a> explains how we check that it’s really you.</p>
+</section>
+<section>
+<h2 id="s2">2. What data we receive and where it comes from</h2>
+<p>We receive:</p>
+<ul>
+<li>what you enter, photograph, or turn on yourself;</li>
+<li>technical data that sign-in, account protection, and notifications can’t work without;</li>
+<li>what other users send us about you, such as a message to you or a report about you.</li>
+</ul>
+<p>We don’t ask for your name, phone number, date of birth, or address when you sign up.</p>
+<p>Without an account, the app only checks whether the server is available and which features are turned on there. These checks contain no information about you.</p>
+<p>Whose data this is: tyaff users and the people they share a diary with or talk to in Pack. <a href="#s12">Section 12</a> covers other people’s data.</p>
+<h3 id="s2-1">2.1. Account, sign-in, and the documents you accept</h3>
+<p>When you sign up or sign in, the server receives:</p>
+<ul>
+<li><strong>Your email address.</strong></li>
+<li><strong>Your password,</strong> 6 to 128 characters long. We don’t store the password itself. We store only its hash, a one-way “fingerprint” that can’t be turned back into the password. If you sign in only with a code from an email, your account has no password.</li>
+<li><strong>The code from the email,</strong> six digits. It confirms your email when you sign up, sign-in by code, sign-in on a new phone, and account deletion if you don’t enter a password. The server stores a protected fingerprint of the code, not the code itself.</li>
+<li><strong>An installation ID,</strong> a random number the app creates on your phone. It lets the server recognize your phone, so you don’t need a code every time you sign in. Only a fingerprint of this number is stored.</li>
+<li><strong>A sign-in key.</strong> The server issues it after you sign in. On your phone, the key is kept in Keychain, the iPhone’s secure storage. The server stores only a fingerprint of the key.</li>
+<li><strong>Records of sign-in and sign-up attempts:</strong> email, IP address (your device’s address on the internet), and time. They protect your account from password guessing.</li>
+<li><strong>Records of emails with codes and of wrong codes:</strong> email, IP address, and time. For sign-up and sign-in code emails, we also record the subnet, which is a group of neighboring IP addresses. This is how the server stops people from guessing codes or sending emails to other people’s addresses.</li>
+<li><strong>Which documents you accepted:</strong> the versions of the Terms of Use, this policy, and the Community Guidelines, and the time you accepted them.</li>
+</ul>
+<p>If the protection against repeated attempts is triggered or the server is overloaded, the IP address also goes into the server’s technical log. The log may also contain an email address with some letters hidden and the first characters of an account number. The server doesn’t keep a log of all requests. <a href="#s7">Section 7</a> lists how long we keep data.</p>
+<p><strong>Documents and age.</strong> When you sign up, you check a box: you accept the Terms of Use and this policy and confirm that you are 18 or older. If you created your account by signing in with a code, or if the documents have changed, the app shows a separate screen. There you can accept the documents, sign out, or delete your account. Without an account, tyaff will keep working on your phone.</p>
+<p>To use Pack, you also need a confirmed email address, and you need to accept the Community Guidelines.</p>
+<h3 id="s2-2">2.2. Shared diary</h3>
+<p>You can keep your dog’s diary together with other people: invite them with a link or accept an invite. Until you have a shared diary, your diary entries stay on your phone.</p>
+<p>When you create an invite, the diary goes to the server right away. This includes your earlier entries, and it happens before anyone accepts the invite. The server stores:</p>
+<ul>
+<li><strong>your dog’s details:</strong> name, full name and nicknames, species, breed, date of birth, sex, whether the dog is spayed or neutered, region, allergies, chronic conditions, microchip number, markings, and the time of day you prefer for reminders. The app fills in the region from your phone’s time zone, and you can change it;</li>
+<li><strong>diary entries:</strong> care, how your dog is feeling, food, vet visits, notes, weight and temperature, reminders and tasks, courses of medication, and training course lessons. “Symptoms” entries contain the signs you selected, your answers, how urgent the app rated them, and your note;</li>
+<li><strong>information from documents</strong> that you moved into the diary yourself, such as a vaccination from a pet passport;</li>
+<li><strong>walk summaries:</strong> start time, duration, time in motion, distance, how the walk was recorded, and what you marked during the walk, such as a poop. Your walk goal goes to the server too;</li>
+<li><strong>service marks</strong> that the profile was changed, a new photo was set, a document was added, or a pet was moved to the archive. They don’t contain the photos or files themselves;</li>
+<li><strong>your name</strong> from “about you.” It goes to the server when you create or accept an invite. You can’t accept an invite without a name. If you’re the one inviting and you haven’t entered a name, you appear as “member.”</li>
+</ul>
+<p>If you change your name later, members will see the new one only after the next invite. To erase your name from the server, leave the diary, delete it, or contact us.</p>
+<p>Each entry shows who made it and when. Members’ apps also receive each other’s internal account numbers, but the app doesn’t show them.</p>
+<p><strong>What doesn’t go into the shared diary:</strong> photos from entries, document files, your chat with Tyaff, your “my places” list with clinic phone numbers, walk routes and location points, and tracker measurements. The only thing the diary records about the tracker is that it was connected or unpaired.</p>
+<p><strong>What to keep in mind:</strong></p>
+<ul>
+<li><strong>Entries made from your chat with Tyaff</strong> are visible to members like any other entry. The app may add food, water, walks, and good or normal well-being on its own, and you can undo such an entry. Anything else goes into the diary only if you tap “log it.”</li>
+<li><strong>The clinic name</strong> in a vet visit entry is visible to members. The app fills in your main clinic. You can clear it before you save the entry.</li>
+</ul>
+<p><strong>Who can see it.</strong> All members of the shared diary see the diary and your dog’s animation (<a href="#s2-11">Section 2.11</a>). An invite link works for 7 days, and up to 5 people can accept it. Anyone who has the link and an account can see the names, species, breeds, and pictures of all the pets in this diary and your name even before they join. So send the link only to people you trust. The invite page in the browser doesn’t show this information.</p>
+<p><strong>Leaving the diary.</strong> A member can leave, and the diary’s owner can remove a member. When the owner removes a member, earlier invite links stop working. After a member leaves or is removed:</p>
+<ul>
+<li>their name is erased from the server, and everyone else sees “former member.” Only people who share another diary with them will still see their name;</li>
+<li>their entries stay in the diary without their name. The server remembers their account number, the date they left, and which entries they made for as long as the diary exists or until they delete their account;</li>
+<li>they get no new entries. The dog moves to the archive on their phone. Entries they already received stay with them, together with the names of the people who made them. They may still be able to open your dog’s animation if the file address was saved (<a href="#s2-11">Section 2.11</a>).</li>
+</ul>
+<p><strong>Deleting entries.</strong> If you delete a diary entry or a measurement, members no longer see it, but it stays on the server, marked as canceled, until the diary is deleted.</p>
+<p>You can turn off a reminder or a course of medication. Its open tasks are then deleted from the server right away. The reminder itself with its name and the marks for what was already done stay until the diary is deleted.</p>
+<p><strong>Deleting the diary.</strong> The owner can’t leave their own diary but can delete it for everyone: “⋯” → “profile” → “shared diary” → “delete the shared diary.”</p>
+<ul>
+<li>The dogs’ details, all entries, the list of members with their names, and the invites are deleted from the server right away. They stay in backups for up to 21 days.</li>
+<li>The only thing the server keeps from the diary is a mark that these dogs are yours, so that no other account can claim them. It is deleted together with your account.</li>
+<li>Your dog’s animation (<a href="#s2-11">Section 2.11</a>) and Tyaff’s memory (<a href="#s2-4">Section 2.4</a>) are stored separately. Deleting the diary doesn’t erase them.</li>
+<li>Everything stays on your phone.</li>
+<li>On members’ phones, the dogs move to the archive, and entries they already received stay there, together with the names. Only the owner of the phone can erase these copies.</li>
+</ul>
+<h3 id="s2-3">2.3. Emails to support</h3>
+<p>When you write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>, we receive your email address, the text of your email, and any attachments. We need them to answer you and do what you ask. The <a href="mailto:support@tyaff.com">support@tyaff.com</a> mailbox runs on Google Workspace, a service provided by Google.</p>
+<p>We keep emails while we work on your question and for another 12 months after the last email.</p>
+<p>If your email is a report about someone in Pack, a moderator will file it in Pack for you (<a href="#s2-5">Section 2.5</a>).</p>
+<p>Don’t send us your password or the codes from emails. We never ask for them.</p>
+<h3 id="s2-4">2.4. The Tyaff companion, and reading photos and documents</h3>
+<p>In the chat, a companion answers you. It’s called “Tyaff” by default, and you can change the name. An artificial intelligence (AI) model helps it. The same model answers on the “ask” screen and reads documents.</p>
+<p>In the chat and on the “ask” screen, AI works only if you’ve signed in to your account and given consent for this dog. Before you consent, the app shows what data will be sent and where. The consent you give in the chat also covers the “ask” screen. Without consent, Tyaff answers on your phone, based on your entries, and nothing goes to the AI.</p>
+<p>Documents, photo animation, and photos in Pack have their own consents. They are described below and in <a href="#s2-11">Sections 2.11</a>, <a href="#s2-13">2.13</a>, <a href="#s2-15">2.15</a>, and <a href="#s2-17">2.17</a>.</p>
+<p>Tyaff is a program, not a person and not a vet. AI can make mistakes. Its answers are not a diagnosis, veterinary advice, or prescribed treatment.</p>
+<h4 id="s2-p1">What is sent</h4>
+<p>With each message or question, the following goes to our server and from there to the AI:</p>
+<ul>
+<li><strong>Your message,</strong> exactly as you wrote it, and up to 20 of the most recent messages in the conversation. If you type someone’s name, phone number, or address yourself, that is sent too.</li>
+<li><strong>Your dog’s profile:</strong> an internal ID number, species, name, full name and nicknames, breed, sex, whether the dog is spayed or neutered, age, latest weight and its usual range, allergies, and chronic conditions.</li>
+<li><strong>A summary of the diary for the last 14 days:</strong> how many entries there were about food, water, stool, symptoms, behavior, and how your dog is feeling; how many notes and weigh-ins; which tasks were done, and which were skipped and why; courses of medication; a change of food; being in heat; the type of vet visit; the latest symptom checks, with the day, the signs, and the urgency; and training course lessons.</li>
+<li><strong>Today’s entries:</strong> food, water, walks, how your dog is feeling, tasks for today and tomorrow, courses of medication, and your dog’s status from the home screen. If your entries or the tracker show a warning sign, it is sent too, with the time: vomiting, lethargy, limping, coughing, abnormal stool, refusing food, or a body temperature or breathing rate outside the normal range.</li>
+<li><strong>Your schedule:</strong> upcoming tasks for the next 2 months, with the name and the day.</li>
+<li><strong>Walks for the last 14 days:</strong> minutes per day, kilometers, and the number of days with walks.</li>
+<li><strong>The tracker,</strong> if it’s connected: a 7-day summary with activity, rest at night, and resting breathing rate, plus today’s data.</li>
+<li><strong>About you:</strong> your name and gender from “about you.”</li>
+<li><strong>The name you chose for the companion.</strong> The server doesn’t store it.</li>
+</ul>
+<p>The names of tasks, medications, and food, as well as the reasons for skipping tasks, are sent as they were entered. For reminders and vet appointments you added yourself, only the type and the day are sent: “own reminder” or “vet appointment,” without the name. The summary also includes entries made by other members of a shared diary, without their names.</p>
+<p>On its own, the app doesn’t add other people’s names, phone numbers, your city, your Telegram, the text of notes, clinic names, coordinates, your photo, or Pack data.</p>
+<p><strong>Entries from the chat.</strong> To keep the diary, the app sends your message and the time on your phone to the AI once more. Simple entries appear in the diary right away: food, water, a walk, and good or normal well-being. There is an “undo” button under the message. Symptoms, weight, stool, refusing food, poor well-being, and entries for past days appear only after you tap “log it.” The other members of a shared diary can see everything that goes into the diary.</p>
+<p><strong>Symptoms.</strong> The urgency on the “symptoms” screen is worked out by your phone. For some entries, the chat replies with advice on its own, without a message from you. These are a “contact your vet today” rating, vomiting, loose or hard stool, and behavior marks such as “coughing.” If you’ve consented to AI, the model prepares the advice: it receives the name of the entry and the data listed above. If you haven’t, the advice comes from the app.</p>
+<p>For more urgent ratings, and for vomit that is black or contains blood, the chat shows a card for contacting a clinic. Your phone prepares the card, without AI. Your note about the symptoms isn’t sent to the AI.</p>
+<h4 id="s2-p2">Who answers</h4>
+<p>Our server passes the data to Amazon Bedrock, an AI service from Amazon Web Services (AWS). Both the server and the service run in Stockholm, Sweden. The answers currently come from models in the Qwen3 family: one for text and another for photos and documents.</p>
+<p>Our server also looks for relevant articles in tyaff’s reference library. The search runs on the server itself, and no one else receives your text for it. If a message looks urgent, the server may reply right away with prepared guidance, without AI.</p>
+<p>If your app is in English, the same model in Amazon Bedrock also makes a quick check of your message and of the finished answer. It looks for anything urgent in the message and for dangerous advice in the answer. To understand your message, it may also get up to two of your earlier ones. If needed, you’ll see prepared guidance instead of the model’s answer. The server doesn’t store the text used in this check.</p>
+<p>Under the AWS terms, Amazon Bedrock doesn’t use requests and answers to train models and doesn’t share them with the companies that develop the models.</p>
+<h4 id="s2-p3">Documents and photos</h4>
+<p>A photo isn’t sent together with a message. You choose what it shows: a pet passport, lab tests, a vet’s notes, or stool. The document can be in Russian, English, or another language.</p>
+<ul>
+<li><strong>Consent.</strong> If you’ve already consented to AI for this dog, a photo from the chat is sent as soon as you choose what it shows. If you haven’t, the app asks separately: “read the photo in Amazon Bedrock?” Your answer covers only that photo. If you choose “don’t read it,” the photo stays on your phone. When you have a pet passport read in the “documents” section, the app asks for consent for each file.</li>
+<li><strong>What is sent.</strong> A smaller copy of the photo and the type of document. The copy has no metadata, which means it doesn’t show where the photo was taken or the phone model.</li>
+<li><strong>Personal data, yours or someone else’s.</strong> A document may show names, an address, and a phone number, either yours or the vet’s. The server doesn’t save them, and the model is instructed not to return them. It can make mistakes. Cover anything you don’t want to send before you take the photo, and check the entries before you save them.</li>
+<li><strong>The result.</strong> Nothing appears in the diary until you tap “save.”</li>
+</ul>
+<h4 id="s2-p4">Questions about your pet</h4>
+<p>For the first while, Tyaff asks one question a day about your pet. For example, it asks about food and treats, allergies, illnesses, neutering, weight, teeth, walks, activities, fears, sleep, getting along with other animals, where to find a vet at night, and whether your pet stays home alone. For cats, it also asks about the litter box, water, windows, and plants. You don’t have to answer. You can turn the questions off in the chat: tap the companion’s name at the top and choose “Stop asking about my pet.” Questions are turned off separately for each pet.</p>
+<ul>
+<li><strong>Where answers are kept.</strong> On your phone, together with your diary. Our server doesn’t store them. The exception is allergies, illnesses, and neutering: they are saved to your pet’s profile. If you use a shared diary, the profile is also stored on our server and other participants can see it (<a href="#s2-2">Section 2.2</a>).</li>
+<li><strong>What is sent to the AI.</strong> If you have allowed AI, one to three short lines based on the options you picked are sent along with your message. An answer in your own words is not part of those lines, but it may be sent among the recent messages in the conversation. Allergies, illnesses, and neutering are sent as part of your pet’s profile, even if you described them in your own words.</li>
+<li><strong>Memory.</strong> Facts Tyaff remembered from the rest of the conversation are stored on our server while memory is on. See “Memory.”</li>
+<li><strong>How to change or erase answers.</strong> “app settings” → “What Tyaff remembers” → “What you’ve told me”: you can edit or erase each answer. The entry in your pet’s profile stays; you change it in the profile. Facts from the conversation are erased separately on the same screen, under “From the chat.”</li>
+<li><strong>When answers are erased automatically.</strong> When you choose “delete all pet profiles” or delete your account. If you sign out, they stay on your phone, as your diary does. If you withdraw your consent to AI, the answers stay on your phone but are no longer sent.</li>
+</ul>
+<h4 id="s2-p5">Memory</h4>
+<p>Tyaff can remember important things about your pet from your messages. Memory is off until you turn it on separately, either on the card in the chat or on the “What Tyaff remembers” screen.</p>
+<ul>
+<li><strong>What the server stores:</strong> short facts, such as “afraid of fireworks”; the date you said it; the type of fact (allergy, health, fear, food, habit, home, friend, favorite, or skill); and a numeric code used for search. It also stores your consent with its date, and the day you last talked about your pet. The messages themselves and quotes from them aren’t saved.</li>
+<li><strong>How it works.</strong> After the answer, the server sends your message, the messages around it, and the facts already saved to the model in Amazon Bedrock once more. The model picks out a new fact and checks it. With your next questions, the saved facts about that pet are sent to the AI. If there are too many, only some are sent, starting with those closest to your question. The search through the facts runs on our server.</li>
+<li><strong>What memory isn’t supposed to keep:</strong> information about people, addresses, phone numbers, one-day events, medications, and doses. The program filters these out, but it can make mistakes. You can erase anything you don’t want there.</li>
+<li><strong>Who can see it.</strong> In the app, only you. Other members of a shared diary can’t see your list.</li>
+<li><strong>How long it’s kept.</strong> Until you erase it. If you don’t talk with Tyaff about a pet for 12 months, the facts about that pet are deleted automatically.</li>
+</ul>
+<p><strong>How to erase it.</strong> On the “What Tyaff remembers” screen, you can erase a single fact, everything about one pet, or everything at once. Facts are also erased when you:</p>
+<ul>
+<li>turn memory off;</li>
+<li>withdraw your consent to AI, for that pet;</li>
+<li>choose “delete all pet profiles”;</li>
+<li>delete your account. If you own the pet, the facts about it are erased for the other members of the diary too.</li>
+</ul>
+<p>If there’s no connection, the app sends the request to erase later. Erased facts stay in the server’s disk snapshots for up to 7 days (<a href="#s7">Section 7</a> covers backup failures).</p>
+<h4 id="s2-p6">What is kept</h4>
+<p>The server doesn’t store your conversation, photos, or documents. It passes them to the model, returns the answer, and forgets them. Your chat history is only on your phone. There are two exceptions:</p>
+<ul>
+<li>facts about your pet, if you turned memory on;</li>
+<li>an AI answer you reported, for 30 days.</li>
+</ul>
+<p>The server’s technical log records the name of the model, the result of the request, and counters, without any text or images. The server also keeps a record, for 3 days, of how many times you used the AI and how much text that took. This is how it applies the daily limits.</p>
+<h4 id="s2-p7">How to turn it off</h4>
+<ul>
+<li><strong>Withdraw consent for a dog:</strong> “⋯” → “profile” → “app settings” → “AI companion” → “withdraw,” or “Withdraw and erase” if memory is on. This dog’s data no longer goes to the AI, and the memory about the dog is erased.</li>
+<li><strong>Turn AI off in the chat, questions, and documents:</strong> in the same place, choose “local.” Your messages, questions, and photos from the chat and documents no longer go to the AI. This choice doesn’t affect photo checks in Pack or photo animation. <a href="#s2-11">Sections 2.11</a>, <a href="#s2-13">2.13</a>, <a href="#s2-15">2.15</a>, and <a href="#s2-17">2.17</a> cover those.</li>
+<li><strong>Turn off only the memory:</strong> in the same place, “What Tyaff remembers” → “Remember” → “Turn off and erase.” All facts will be erased.</li>
+</ul>
+<h4 id="s2-p8">Reporting an AI answer</h4>
+<p>There’s a “report this answer” button under answers in the chat and on the “ask” screen, under a photo that has been read, and under the model’s notes when a pet passport is read. You choose a reason: “incorrect,” “dangerous for a pet or a person,” “offensive or inappropriate,” “off topic,” or “other.” You can add a comment if you like.</p>
+<p><strong>What is sent.</strong> Only the text of that answer, the reason, and your comment. Your question, chat history, photos, and your dog’s profile aren’t sent. Before sending, the app replaces your dog’s name, your name, and long numbers with placeholders. In your comment, the server hides phone numbers, email addresses, and links. The rest of the answer isn’t changed: if the AI mentioned your dog’s weight or illness, that is sent along with the answer.</p>
+<p><strong>What the server stores, for 30 days:</strong> the report number, your account number, the text of the answer, the reason, your comment, the time, and a digital fingerprint of the text, so that a second report about the same answer isn’t created. If you delete your account, your reports are deleted with it. Deleted reports stay in database backups for up to 21 days. Your phone remembers for 30 days which answers you’ve reported.</p>
+<p><strong>Who can see it.</strong> tyaff moderators receive a notice in a private Telegram group: the report number, the reason, the time, your comment, and the text of the answer. The notice doesn’t contain your email address or account number. After 30 days, or after you delete your account, all that remains of the notice is a line with the number and a note that the report was deleted.</p>
+<p>We use reports to check where the AI makes mistakes. We don’t promise a separate reply to each one. If an AI answer could have harmed your dog, call a vet right away.</p>
+<h3 id="s2-5">2.5. Pack: friends and your pet card</h3>
+<p>Pack is a way to make friends with the owners of dogs you walk with. Joining is optional. Pack works only with an account and only online.</p>
+<p><strong>How to join.</strong> You need a confirmed email address. If yours isn’t confirmed yet, the app will ask you to sign in with a code from an email. Then you confirm that you are 18 or older, choose one to five dogs for your pet card, and accept the Community Guidelines: <a href="../community/">https://tyaff.com/en/legal/community/</a>. Before you join, the app shows you how others will see your card. The server doesn’t save this preview.</p>
+<p><strong>Where to find Pack settings.</strong> Many of the controls described below are there: the “Pack” tab → your avatar at the top → “Pack settings.”</p>
+<p><strong>How people become friends.</strong> The server gives you a 10-digit Pack code and a link that contains it. The code can only be used to send a friend request: the other person decides whether to accept it. You can change your code at any time. The old code and link stop working right away, and your friends stay. The link’s page in the browser doesn’t show any pet names or breeds.</p>
+<p>There is no people search and no list of members. People you don’t know will see you only if you:</p>
+<ul>
+<li>write in an area chat or a breed club (<a href="#s2-12">Section 2.12</a>), or post to the feed for anyone other than friends (<a href="#s2-13">Section 2.13</a>);</li>
+<li>make your profile public (<a href="#s2-14">Section 2.14</a>), in which case people can also send you a friend request from it;</li>
+<li>go to a meetup with other members (<a href="#s2-10">Section 2.10</a>);</li>
+<li>turn on challenges or the neighborhood goal in your area (<a href="#s2-16">Section 2.16</a>).</li>
+</ul>
+<p><strong>What the server stores:</strong></p>
+<ul>
+<li>your internal member number and Pack code;</li>
+<li><strong>your nickname,</strong> if you add one, up to 24 characters;</li>
+<li><strong>your Telegram username,</strong> if you add one;</li>
+<li><strong>your consent to show your dog’s name and icon to people you’ve sent a request,</strong> and when you gave it;</li>
+<li><strong>the dogs on your card:</strong> name, breed from our list, breed in your own words (up to 40 characters), the icon you chose in the app, sex, month and year of birth, whether to show the name and age, how the dog meets others, and a note about that (up to 80 characters). If the pet on the card is a cat, the server also stores that it’s a cat;</li>
+<li><strong>a fingerprint of the dog’s number instead of the number itself.</strong> It lets us recognize your card after you reinstall the app, so you don’t end up with a second one. The fingerprint is made with a secret key on the server, and the number can’t be recovered from it;</li>
+<li><strong>friend requests:</strong> who sent the request, to whom, and how, the last digits of the code, and what happened to the request;</li>
+<li><strong>your friends</strong> and the day you became friends;</li>
+<li><strong>blocks:</strong> whom you blocked and when, and the breed and icon of their dog, so that you can recognize them in the “blocked” list;</li>
+<li><strong>your status in Pack:</strong> restrictions and bans with their end dates, whether your card is hidden, when you last opened “my reports and decisions,” and whether you have left Pack.</li>
+</ul>
+<p>The app takes the dog’s name, breed, sex, and age from the dog’s profile. Your dog’s photo doesn’t go on the card. Health, weight, the diary, tracker data, documents, your chat with Tyaff, and what the app knows about you don’t go on it either. Of these, Pack receives only what you turn on yourself: “my walk” in the feed (<a href="#s2-13">Section 2.13</a>), and for goals and challenges, your walks for the day and a mark showing whether there was any care (<a href="#s2-16">Section 2.16</a>).</p>
+<p><strong>Who sees what on your card</strong></p>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">Friends</th><th role="columnheader" scope="col">Someone you sent a request to, if you gave permission</th><th role="columnheader" scope="col">Someone you sent a request to, without permission</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">nickname</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">yes</td><td role="cell" data-label="Someone you sent a request to, without permission">no: they see “neighbor · breed”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">dog’s name</th><td role="cell" data-label="Friends">if “show name” is on</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">if “show name” is on</td><td role="cell" data-label="Someone you sent a request to, without permission">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">breed from our list</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">yes</td><td role="cell" data-label="Someone you sent a request to, without permission">yes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">that the pet on the card is a cat</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">yes</td><td role="cell" data-label="Someone you sent a request to, without permission">yes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">breed in your own words</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">no</td><td role="cell" data-label="Someone you sent a request to, without permission">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">dog’s icon</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">yes</td><td role="cell" data-label="Someone you sent a request to, without permission">no: a neutral icon</td></tr>
+<tr role="row"><th role="rowheader" scope="row">sex</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">yes</td><td role="cell" data-label="Someone you sent a request to, without permission">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">age</th><td role="cell" data-label="Friends">if “show age” is on</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">if “show age” is on</td><td role="cell" data-label="Someone you sent a request to, without permission">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">how the dog meets others, and the note</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">no</td><td role="cell" data-label="Someone you sent a request to, without permission">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Telegram</th><td role="cell" data-label="Friends">yes, if you added it</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">no</td><td role="cell" data-label="Someone you sent a request to, without permission">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">city from your public profile (<a href="#s2-14">Section 2.14</a>)</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">yes</td><td role="cell" data-label="Someone you sent a request to, without permission">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">the day you became friends</th><td role="cell" data-label="Friends">yes</td><td role="cell" data-label="Someone you sent a request to, if you gave permission">—</td><td role="cell" data-label="Someone you sent a request to, without permission">—</td></tr>
+</tbody>
+</table>
+<p>Someone who sent a request to you sees no more about you than before until you accept it. The server never shows other members your Pack code, email, account number, or your dog’s number. If one of you blocks the other, leaves Pack, or is banned, you disappear for each other.</p>
+<p>If a moderator has hidden the text on your card, or a restriction is in effect, others see only the breed from our list, the icon, how the dog meets others without the note, and the city if it was visible. Friends also see the day you became friends. Until it has been reviewed, only you and the moderator can see new text on such a card.</p>
+<p><strong>Text checks.</strong> Your nickname, the breed in your own words, and the note can’t contain phone numbers, emails, links, addresses, offensive language, offers to sell animals, or requests for money. A dog’s name can’t contain phone numbers, links, or offensive language. The server checks this using rules and word lists, without AI. It doesn’t save rejected text; it only counts the rejections.</p>
+<p><strong>Protection against abuse.</strong> To stop people from guessing codes or sending requests in bulk, the server counts attempts from each account, IP address, and subnet. These counters last from one hour to one day. If too many different people send requests using your code within 24 hours, the code is paused until you change it. If someone enters wrong codes, the server temporarily limits that person, not you. You get no more than one notification a day about new requests. You can see the rest in the app.</p>
+<p><strong>Blocking.</strong> Tap “⋯” on a pet card or a request → “block.” Your friendship and the requests you sent this person are deleted right away. You no longer see their requests: pending ones are deleted after 30 days, and declined ones after 7. They aren’t notified that you blocked them, but they may guess, because your card, messages, and posts will disappear for them. To unblock someone: “Pack settings” → “blocked” → “unblock.” This doesn’t make you friends again.</p>
+<p><strong>Reports.</strong> Tap “⋯” → “report” on a friend’s card or on a request. You can also report a public profile (<a href="#s2-14">Section 2.14</a>). Choose a reason and, if you like, add details, up to 200 characters. The server replaces phone numbers, emails, and links in the details with “…” before saving them.</p>
+<p>Along with the report, the server stores:</p>
+<ul>
+<li>who reported, whom, and what;</li>
+<li>the reason, the rule number, and your details;</li>
+<li>a copy of the card as the person who reported it saw it;</li>
+<li>whether the report is urgent, whether it came from the app or by email, the deadline for our reply, the decision, and when it was made.</li>
+</ul>
+<p>A friend’s card is hidden from you until a moderator decides. If you don’t want to see the person at all, block them. A request that you report is declined. If the reason is urgent (a scam, cruelty, or threats) or two people send a report within 7 days, the server will usually hide the text on the card from everyone until a moderator decides. During this time, the person can’t write in chats. To prevent abuse, reports from new accounts, and from people who have already sent false urgent reports, don’t hide the text automatically.</p>
+<p>The person isn’t told who reported them. They see only the report number, the reason, the rule number, the action we took, and how long it lasts. Direct messages are an exception: only the other person in the chat can report them, so it’s clear who did (<a href="#s2-15">Section 2.15</a>).</p>
+<p>You can also report by writing to <a href="mailto:support@tyaff.com">support@tyaff.com</a> from your account’s email address. In that case, a moderator files the report for you. The moderator sees your address and, to find the right card, your friends and incoming requests, the same way you see them. The report itself doesn’t include your address, but your email stays in our mailbox (<a href="#s7">Section 7</a>).</p>
+<p><strong>Who reviews reports and how.</strong> A moderator from the tyaff team reviews reports. We respond to a report within 48 hours; for chats, the deadline is shorter (<a href="#s2-12">Section 2.12</a>). The moderator can:</p>
+<ul>
+<li>leave everything as it is;</li>
+<li>hide the text on the card. While it’s hidden, the member can’t write in chats, and their chat name is “member”;</li>
+<li>give a warning;</li>
+<li>restrict the member for 7 days: they can’t send friend requests, change the text on their pet card, write in chats, the feed, or direct messages, share stories, set up meetups or write in them, ask to join open walks, or rejoin Pack. They can still read. The text on their card is hidden from everyone until a moderator checks it, even if the 7 days are over;</li>
+<li>close their access to Pack (a ban). The rest of tyaff keeps working as usual.</li>
+</ul>
+<p>We usually go step by step. For cruelty, scams, and threats, a moderator closes access right away, without a warning. The server never bans anyone on its own: a moderator decides. When someone is banned, their code is deleted, and no one can see their card, friendships, or requests. These are erased after 14 days, or after a decision on an appeal, unless the ban is lifted. The record of the ban is kept until the account is deleted.</p>
+<p>You’ll find the decision here: “Pack settings” → “my reports and decisions.” You can appeal it there once, within 14 days. An explanation is optional and can be up to 300 characters. Phone numbers, emails, and links in it are also replaced with “…”. A moderator looks at the decision again, and the new decision is final. While we have only one moderator, the same person does this. If a report is about the moderator or someone they know, the decision may take longer.</p>
+<p>To keep decisions consistent, the server keeps a <strong>decision log:</strong> the report number, the account number, the action taken, how long it lasts, the time, and a moderator label that doesn’t contain a name. Entries are kept for 365 days. When a new report comes in, the moderator sees which actions were taken in the last 180 days.</p>
+<p>A report is closed 14 days after the decision, or after we answer an appeal. The details and the copy of the card are then erased. The rest is kept for another 180 days.</p>
+<p><strong>What goes to Telegram.</strong> Reports are sent to our moderators’ private Telegram group by the tyaff bot. The moderator also makes the decision there. Telegram processes this data as a third-party service (<a href="#s6">Section 6</a>). The bot’s messages can’t be forwarded or saved. The group receives:</p>
+<ul>
+<li>the report number, what was reported, the reason, the rule number, the deadline, and whether it’s urgent;</li>
+<li>the copy of the card: nickname, dogs’ names, breed, age, how the dog meets others, and the note. The Telegram username is included only in reports about scams, selling animals, someone else’s personal data, and spam;</li>
+<li>the details of the report and the text of an appeal, without phone numbers, emails, or links;</li>
+<li>about the member: how many months they have been in Pack, how many friends they have, which actions were taken against them in 180 days and under which rules, what the next step would be, and whether there are other open reports about them;</li>
+<li>about the person who reported: whether their account is more than 7 days old, how many reports they sent in 30 days, how many of those were confirmed, and how many urgent ones were false;</li>
+<li>the new text on the card, if it was edited after being hidden;</li>
+<li>in a report about a public profile, the member’s latest “everyone” posts.</li>
+</ul>
+<p>Your email, account number, and Pack code don’t go to Telegram, and neither does the identity of the person who reported.</p>
+<p>After a decision, the bot shortens the message to one line: the report number, the decision, the rule number, the moderator label, and the time. If the account of the person who was reported is deleted, only the number remains, with a note saying so. The bot also shortens all messages older than 30 days. Without access to our server, no one can tell from such a line whom the report was about. The lines themselves stay in the group until a moderator deletes them. If a message can’t be shortened because of a technical failure, a moderator deletes it by hand. The server keeps a record of the messages it sent for 30 days.</p>
+<p><strong>Notifications.</strong> Pack notifies you about friend requests and about decisions on reports about a pet card, profile, or request. The notifications contain no people’s names, pet names, or message text. You can’t turn off notifications about decisions in the app, but you can turn off the others (<a href="#s2-8">Section 2.8</a>). If notifications are off in your phone’s settings, the decision will still be in “my reports and decisions.” <a href="#s2-10">Sections 2.10</a>, <a href="#s2-12">2.12</a>, <a href="#s2-13">2.13</a>, <a href="#s2-15">2.15</a>, and <a href="#s2-17">2.17</a> cover decisions about meetups, chats, the feed, direct messages, and stories.</p>
+<p><strong>Counters.</strong> The server counts how many requests, new friends, reports, and decisions there are each day. These numbers aren’t linked to accounts.</p>
+<p><strong>Leaving Pack.</strong> “Pack settings” → “leave Pack.” You can do this at any time unless you are banned. Your friends aren’t notified: you simply disappear for them. The server erases right away:</p>
+<ul>
+<li>your card, the dogs on it, your code, friendships, and requests;</li>
+<li>your area, current walk, meetups, and their settings (<a href="#s2-10">Section 2.10</a>);</li>
+<li>your chat name, your chat consents, and the text of your messages. For up to 7 days, others see a line in their place with no text and no author (<a href="#s2-12">Section 2.12</a>);</li>
+<li>your feed posts and their photos, comments, paws, and follows in both directions (<a href="#s2-13">Sections 2.13</a> and <a href="#s2-14">2.14</a>);</li>
+<li>your messages and photos in direct messages (<a href="#s2-15">Section 2.15</a>);</li>
+<li>your data from goals, challenges, and stories (<a href="#s2-16">Sections 2.16</a> and <a href="#s2-17">2.17</a>).</li>
+</ul>
+<p>Some things stay until their own time limits: blocks, reports you made and reports about you, the decision log, chat bans, and the counters that keep people from getting around restrictions (<a href="#s7">Section 7</a>).</p>
+<p>After you leave, a service record stays on the server if:</p>
+<ul>
+<li>a report about you isn’t closed yet, including when its decision can still be appealed;</li>
+<li>a restriction or a chat ban is in effect;</li>
+<li>a moderator hid your text less than 180 days ago.</li>
+</ul>
+<p>The record contains your account number, the action taken, and a mark that you left. It doesn’t contain your nickname, Telegram, or code. We need it so that no one can undo an action by leaving and joining again. Once the reason for keeping it is gone, the record is deleted. If you are banned after you leave, it is kept until you delete your account.</p>
+<h3 id="s2-6">2.6. Voice input</h3>
+<p>You can dictate a message in the chat.</p>
+<p>The microphone turns on only when you tap it. It turns off when you tap “done,” when you’ve been silent for a few seconds, or after one minute.</p>
+<p>Apple turns your speech into text. Your iPhone does this itself, or, if it can’t recognize speech in the language you need without the internet, Apple’s servers do. The audio doesn’t go to our server, and we don’t record it. The text appears in the text field. You can edit it, and it isn’t sent on its own. After that, it’s a regular message (<a href="#s2-4">Section 2.4</a>).</p>
+<p>In “local” mode, and when you aren’t signed in, only your iPhone recognizes speech. If it can’t, or if the app can’t check whether it can, voice input isn’t available.</p>
+<p>Apple’s privacy policy explains how Apple handles speech recognized by its servers.</p>
+<p>Your iPhone asks for two permissions: “Microphone” and “Speech Recognition.” You can withdraw them in your iPhone’s Settings (<a href="#s9">Section 9</a>).</p>
+<h3 id="s2-7">2.7. The tyaff tracker on the collar</h3>
+<p>If you have a tyaff tracker, the app connects to it over Bluetooth and receives:</p>
+<ul>
+<li>the battery level, firmware version, and device number;</li>
+<li>minutes of rest, light movement, walking, and high activity;</li>
+<li>steps and sleep at night;</li>
+<li>resting breathing rate;</li>
+<li>when the collar was off;</li>
+<li>the temperature of the tracker’s circuit board.</li>
+</ul>
+<p>The tracker has no GPS: it doesn’t know where your dog is. The app erases sensor recordings from the tracker once they’re saved on your phone.</p>
+<p><strong>Where the data is stored.</strong> Tracker measurements are stored on your phone. Only what two features need goes to the server, and only if you turned them on:</p>
+<ul>
+<li><strong>AI:</strong> a short summary is sent with your messages (<a href="#s2-4">Section 2.4</a>). The server doesn’t store it;</li>
+<li><strong>Pack goals and tables:</strong> the length of the walks the tracker recorded and how many minutes your dog was walking (<a href="#s2-16">Section 2.16</a>). The server stores daily totals, not the walks themselves.</li>
+</ul>
+<p>Steps, sleep, breathing, temperature, and sensor recordings don’t go to Pack. The shared diary shows only a note that the tracker was connected or unpaired.</p>
+<p><strong>Bluetooth</strong> is needed only to communicate with the tracker. During a walk, the connection also works while your screen is locked. You can withdraw access in your iPhone’s Settings.</p>
+<p>Tracker data is not a medical measurement or a diagnosis.</p>
+<h3 id="s2-8">2.8. Notifications</h3>
+<p><strong>Reminders</strong> about vaccines, parasite treatments, medications, and other tasks are created by your phone. The server isn’t involved. A reminder contains your dog’s name, the name of the task, such as a medication or a vaccine, and the name of the diary member if the task is assigned to someone else. Whether people can see them on the lock screen depends on your phone’s settings.</p>
+<p><strong>The question about your pet</strong> (<a href="#s2-4">Section 2.4</a>) also comes from your phone, not from our server: at 6:00 PM, at most once a day. The notification contains the companion’s name, your pet’s name, and the text of the question. To turn it off, go to “app settings” → “Notifications” → “Questions about your pet.”</p>
+<p><strong>Pack notifications</strong> are sent by our server through the Apple Push Notification service. The text of the notification passes through Apple. The app sends our server your phone’s notification address (an Apple token), information about the app build, your language, and your time zone. This happens only if you’ve signed in to your account, accepted the documents, and allowed notifications.</p>
+<p>Pack notifications contain no people’s names, pet names, places, or message text. The exception is a notification about tyaff news: it shows the beginning of the news post, which our team wrote.</p>
+<p><strong>What Pack notifications are about:</strong></p>
+<ul>
+<li><strong>friends</strong> (<a href="#s2-5">Sections 2.5</a> and <a href="#s2-14">2.14</a>): “Someone wants to be friends,” “Your friend request was accepted”;</li>
+<li><strong>moderators’ decisions</strong> on reports about a pet card, profile, friend request, chat message, or direct message, and answers to appeals (<a href="#s2-5">Sections 2.5</a>, <a href="#s2-12">2.12</a>, and <a href="#s2-15">2.15</a>);</li>
+<li><strong>meetups</strong> (<a href="#s2-10">Section 2.10</a>): “You’re invited for a walk,” “Walk in 30 minutes,” “The walk was canceled,” “The walk was rescheduled,” “Someone wants to join your walk”;</li>
+<li><strong>chats</strong> (<a href="#s2-12">Section 2.12</a>): “Someone replied to you in a chat,” “Someone mentioned you in a chat.” You get tyaff news only if you agreed to it;</li>
+<li><strong>the feed</strong> (<a href="#s2-13">Section 2.13</a>): “New comment on your post,” “Someone replied to you in the feed,” “Your answer was marked as helpful”;</li>
+<li><strong>direct messages</strong> (<a href="#s2-15">Section 2.15</a>): “New direct message”;</li>
+<li><strong>goals and tables</strong> (<a href="#s2-16">Section 2.16</a>): “Your weekly results are ready,” “Your neighborhood is close to its monthly goal,” if you take part in them.</li>
+</ul>
+<p>Stories (<a href="#s2-17">Section 2.17</a>) don’t send notifications of their own. A reply to a story arrives as a direct message.</p>
+<p><strong>How often.</strong> You get no more than 2 regular Pack notifications a day. They don’t arrive between 10:00 PM and 9:00 AM by your phone’s time. Those that will still matter in the morning wait until 9:00 AM, but no longer than 24 hours. Other nighttime notifications are dropped. There are two exceptions:</p>
+<ul>
+<li><strong>direct messages</strong> don’t count toward the limit of 2 a day, but they arrive no more than once every 10 minutes and no more than 10 times a day. At night, they wait until 9:00 AM;</li>
+<li><strong>meetups.</strong> A reminder about a walk you agreed to or are hosting, or a notice that it was canceled, can arrive over the limit and at night. If an invite to an early morning walk arrives at night, it makes no sound.</li>
+</ul>
+<p><strong>How to turn them off.</strong> In Pack settings, you can turn off notifications about friend requests, meetups, chats, news, the feed, direct messages, and goals. All of them except news are on from the start. You can’t turn off notifications about moderators’ decisions in tyaff. Decisions about pet cards, profiles, friend requests, actions against a person, and messages are shown in “my reports and decisions.” Decisions about the feed are there too, while you’re in Pack. The Community Guidelines explain how to find out about other decisions. You can turn everything off at once in your iPhone’s Settings: “Notifications” → “tyaff.”</p>
+<p><strong>What the server stores:</strong></p>
+<ul>
+<li>the token and the app language: until you sign out of your account on this phone or your sign-in expires;</li>
+<li>your time zone and notification choices: for as long as your account exists;</li>
+<li>notifications waiting to be sent: until they’re sent. That’s usually no longer than 24 hours, up to 2 days for chats and direct messages, and until shortly before the meetup for meetups. <a href="#s7">Section 7</a> gives the times by type;</li>
+<li>a log of what was sent, with the recipient, the type, and the time, but no text: 3 days. For meetups, 24 hours.</li>
+</ul>
+<h3 id="s2-9">2.9. What this version doesn’t have</h3>
+<p>tyaff has no:</p>
+<ul>
+<li>third-party ads, purchases, or third-party analytics;</li>
+<li>map of other dogs. Coordinates don’t go to our server. Only your dog’s region goes into the shared diary (<a href="#s2-2">Section 2.2</a>), and only the area and place you chose from a list go to Pack (<a href="#s2-10">Section 2.10</a>). If you choose to show friends a route in the feed, only the shape of the line is sent (<a href="#s2-13">Section 2.13</a>);</li>
+<li>search for people by name, email, or phone number. <a href="#s2-5">Sections 2.5</a>, <a href="#s2-10">2.10</a>, and <a href="#s2-14">2.14</a> explain how people can find you in Pack;</li>
+<li>direct messages from people who aren’t your friends in Pack (<a href="#s2-15">Section 2.15</a>).</li>
+</ul>
+<p>If any of this is added, we’ll update this policy in advance (<a href="#s14">Section 14</a>).</p>
+<p><strong>The card about our tracker.</strong> If your pet has no tyaff tracker connected, a card about the tracker may appear on the home screen once a day. The “Learn more” button opens the tyaff.com website in your browser (<a href="#s6">Section 6</a>). You can hide the card: tap “×” or swipe it sideways. It won’t appear again that day. The app doesn’t tell us or anyone else that the card was shown or tapped. A note that the card was shown or hidden is stored only on your phone.</p>
+<h3 id="s2-10">2.10. Pack: “my area,” “I’m out walking,” and meetups</h3>
+<p><strong>My area.</strong> Your area lets you see how many people are out walking nearby, show friends where you’re walking, invite people to meetups, and read the area chat. You choose it from a list once you have at least one friend in Pack. The “nearest” suggestion appears only if you have already given tyaff access to your location. Your phone finds the nearest area by itself: your coordinates aren’t sent anywhere.</p>
+<p>Your area is saved only if you check the box “I agree to tyaff storing my area.” The server stores:</p>
+<ul>
+<li>your area and when you last changed it;</li>
+<li>the version of the consent and when you gave it.</li>
+</ul>
+<p>We don’t show the name of your area to other people, not even to friends. There are three exceptions, and each one depends on you. If you write in the area chat or publish a post for neighbors, they will know that you live nearby (<a href="#s2-12">Sections 2.12</a> and <a href="#s2-13">2.13</a>). If you turn on challenges or the neighborhood goal in your area, neighbors see what is described in <a href="#s2-16">Section 2.16</a>. If you invite people to a meetup, the guests see its place or area.</p>
+<p>You can change your area 3 times in 30 days. To count this, the server remembers when you changed it for 31 days, even if you have deleted your area or left Pack. To delete your area: “Pack settings” → “my area” → “⋯” → “delete area.” It is erased from the server right away, and a walk shown with a place or “in the area” stops showing.</p>
+<p><strong>I’m out walking.</strong> Friends find out about a walk only if you turn this on yourself, each time you go for a walk. You decide what they see: “Pack settings” → “who sees what” → “when I’m out walking, friends see”:</p>
+<ul>
+<li><strong>“only that I’m walking”</strong>: “out walking until 2:35 PM,” with no place or area. This is the setting you start with;</li>
+<li><strong>“that I’m in the area”</strong>: “out walking in the area until 2:35 PM,” without the name of the area;</li>
+<li><strong>“neighborhood spot”</strong>: a park, public garden, or dog park from our list of places. If there is one within 300 meters (about 1,000 feet), friends see it as soon as you turn this on. Otherwise they see “in the area,” or just “out walking” if you’re outside your own area. You can also choose a place yourself.</li>
+</ul>
+<p>The app never shows more than your setting allows. You can switch to showing less during a walk. This setting is stored only on your phone: on a new phone, the most private option applies again.</p>
+<p>Your phone compares your location with the list of places by itself. Only your choice and the dogs from your card that are walking with you go to the server. Your coordinates and route aren’t sent for this. The server stores one record about your current walk: what to show, which dogs, when the walk started and was last updated, when it will stop showing, and which sign-in session turned it on. Pack keeps no history of walks.</p>
+<p>Only your friends see your walk, and they see your dog’s name only if you show it on your card. After a block, a ban, or leaving Pack, no one sees it. All your friends in Pack will see the place, so show it only if you trust each of them. If you report a friend, they can still see your walks. To stop that, block them.</p>
+<p><strong>How long it lasts.</strong> While tyaff is open on your screen, it keeps your walk showing. When the app is in the background, it doesn’t send anything for this. If there are no updates for an hour, the walk stops showing by itself. When you end the walk, turn this off, or sign out, friends stop seeing the walk right away, or within an hour if you had no connection. The record is erased a few minutes after the walk ends. It isn’t included in the daily database backup. It may remain in a disk snapshot for up to 7 days (<a href="#s7">Section 7</a> covers backup failures).</p>
+<p><strong>Invisible mode.</strong> Turn on “invisible” in Pack settings. No one will see your walk, you won’t be counted in the neighborhood numbers, and a walk in progress will be erased from the server right away. You will still see your friends.</p>
+<p><strong>Neighborhood numbers.</strong> The “neighborhood” screen shows how many people are out walking in the area: “a few,” “6–10,” or “over 10.” If there are fewer than three people, no number is shown. Only walks shown with a place or “in the area” are counted, and not until 10 minutes after they start. We count only people with a confirmed email address and an account more than 14 days old, and we don’t count you or your friends. Numbers appear once the area has at least 10 Pack members.</p>
+<p><strong>List of places.</strong> We collect areas, parks, public gardens, and dog parks from OpenStreetMap data in advance and store them on our own server. Pack screens don’t connect to OpenStreetMap servers. Data © OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0: <a href="https://www.openstreetmap.org/copyright">https://www.openstreetmap.org/copyright</a>. We’ll send the file with this list, under the same license, on request to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. Write there too if you find a mistake in a place.</p>
+<h4 id="s2-p9">Meetups</h4>
+<p>You can invite friends for a walk: “Pack” → “invite for a walk.” You need to have chosen your area first. Only the friends you select see the invite. If you like, you can also open the walk to friends of your friends.</p>
+<p><strong>What the server stores:</strong></p>
+<ul>
+<li>who is hosting, which dogs they’re bringing, the time, a place from our list or “in the area,” a note (up to 140 characters), and how many times the meetup was rescheduled;</li>
+<li>for each guest: whether the invite was delivered, their answer (“I’m in,” “I’ll be late,” “maybe,” or “not today”), their dogs, and when they answered;</li>
+<li>the “we’re here” check-in, without a time or coordinates;</li>
+<li>messages in the meetup chat (up to 140 characters each) and how far you have read.</li>
+</ul>
+<p>Don’t write your home address in the note or in the chat. The server checks this text the same way it checks the text on pet cards, without AI.</p>
+<p><strong>Who sees what:</strong></p>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Who</th><th role="columnheader" scope="col">What they see</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">The host</th><td role="cell">all guests, their answers and dogs, and the chat; how many invites weren’t delivered, as a number, without the reason</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A guest who hasn’t answered yet or answered “not today”</th><td role="cell">who is hosting, the time, the place, the note, how many people are going, and the breeds of their dogs, without people’s or pets’ names</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A guest who answered “I’m in,” “I’ll be late,” or “maybe”</th><td role="cell">the same, plus the chat and the other guests who accepted. For a friend, they see what’s on that friend’s card. For someone who isn’t a friend, they see the nickname and the dog’s icon, breed, and sex, plus the dog’s name and age if the owner shows them. If that person hasn’t agreed to show their dog’s name and icon to people they’ve sent a request, only the breed is visible</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Everyone else</th><td role="cell">nothing, except for open walks, described below</td></tr>
+</tbody>
+</table>
+<p>So when you accept, even with “maybe,” your nickname and dogs become visible to everyone who has accepted, even if you aren’t friends. The app reminds you of this below the answer buttons. The host and your friends at the meetup see your “we’re here” check-in.</p>
+<p>At a meetup, you don’t see people you’ve blocked or their messages, and they don’t see you. You don’t see a person you’ve reported until a moderator decides, but they can see you. To stop them from seeing you, block them. The app warns you if such a person will be there. The host can reschedule or cancel the meetup and remove a member. The messages of a removed member are hidden from everyone.</p>
+<p><strong>Open walks.</strong> The host decides whether to open a walk. It is visible to members from the same area or one next to it who have at least two mutual friends with the host, and only once a friend of the host is already going. Until the host accepts them, they see only the area, the hour it starts, and the number of mutual friends, not the place or the people. When you ask to join such a walk, the host sees your nickname, your dogs, and your mutual friends. If the host accepts you, everyone going sees your nickname and dogs, and you see the place.</p>
+<p><strong>Walked together.</strong> If two friends both check in at a meetup, the server remembers for that pair how many walks they’ve had together and the day of the last one. It doesn’t store which meetup it was or where. Only the two of you see this number. The record lasts for as long as you’re friends.</p>
+<p><strong>Settings.</strong> In “Pack settings” → “meetups,” you can turn off “friends can invite me” and “show open walks.” On a friend’s card, you can turn on “stop invites from this friend.” After two “not today” answers in a row, invites from that friend are paused automatically for 7 days. The friend sees only “can’t get invites right now,” without the reason. The server stores these settings, the day you last opened meetups, and counters: how many times a friend invited you in a day, how many “not today” answers there were in a row, and how many open walks you started in a week.</p>
+<p><strong>Notifications</strong> about invites, reminders, rescheduling, cancellations, and requests to join contain no people’s names, pet names, places, or times. You can turn them off in Pack settings.</p>
+<p><strong>How long we keep it:</strong></p>
+<ul>
+<li>the chat: until the end of the day of the meetup, but at least three hours after it starts. A message you delete is erased right away;</li>
+<li>the meetup, its members, and their answers: one more day, and then they are erased completely;</li>
+<li>records of meetup notifications sent: one day;</li>
+<li>your settings: for as long as you’re in Pack. “Stop invites from this friend” and a pause: for as long as they’re in effect and you’re friends. A single “not today”: one week.</li>
+</ul>
+<p>Meetups, answers, and the chat aren’t included in the daily database backup. They may remain in disk snapshots for up to 7 days (<a href="#s7">Section 7</a> covers backup failures).</p>
+<p><strong>Reports.</strong> You can report a meetup, a message, or a member, and you can block any member. We respond within 48 hours. The moderators’ Telegram group receives the reason, the details, the approximate hour and the area of the meetup, how many people are going, and what was reported: the note, the message and up to two earlier messages by the same author, or the member’s card. A report about a meetup also includes the host’s card. For the member, it also includes their role in the meetup, how many days they have been in Pack, and how many open reports there are about them. Emails, account numbers, Telegram usernames, and the identity of the person who reported aren’t included. An urgent report pauses an open walk until a decision is made. The copy of what was reported and the details are kept for 14 days after the decision, and the rest for 180 days.</p>
+<p>You can see the outcome of your report on the meetup screen while the meetup is still stored. There is no notification about it, and it isn’t in “my reports and decisions.” If the meetup has already been erased, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> to ask about the decision. Write to the same address to appeal it, once, within 14 days. If a moderator gave a warning, a restriction, or a ban because of a meetup, <a href="#s2-5">Section 2.5</a> applies.</p>
+<p><strong>Leaving, bans, account deletion, and getting a copy</strong></p>
+<ul>
+<li><strong>Leaving Pack</strong> immediately erases your area, current walk, settings, the meetups you hosted, your answers and messages in other people’s meetups, and “walked together.” Guests who accepted invites to your upcoming meetups get a notification that the meetup is canceled. Reports you made and the area change counters stay until their own time limits.</li>
+<li><strong>If you are banned,</strong> your current walk is erased right away, and your upcoming meetups are canceled. Your area and settings are kept until a decision on your appeal, but for no more than 74 days.</li>
+<li><strong>Deleting your account</strong> immediately erases all of this, including the counters. Reports stay until their own time limits but are no longer linked to your account (<a href="#s8">Section 8</a>).</li>
+<li><strong>A copy of your data,</strong> which you can request by email (<a href="#s8">Section 8</a>), includes your area and when you gave consent, your current walk, settings, counters, your meetups, answers, and messages, “walked together,” and the reports you made, without other people’s data.</li>
+</ul>
+<h3 id="s2-11">2.11. Animating your dog’s photo</h3>
+<p>If you ask, tyaff turns a photo of your dog into five short animations for the home screen. This is optional: the app works without them. You need to be signed in to your account.</p>
+<p><strong>Consent.</strong> When you tap “animate the photo,” the app shows who will get the photo. It’s sent only if you tap “Agree and animate.” This is your consent to sending the photo of this dog to everyone named below. Your consent also covers the future: if you set a new profile photo for the dog, it will be sent to be animated too. You can withdraw your consent in “app settings” or under “profile” → “edit profile”: “Photos for animation” → “Withdraw consent.” You give and withdraw consent for each dog separately. After you withdraw it, new photos of that dog aren’t sent.</p>
+<p><strong>What is sent and where:</strong></p>
+<ol>
+<li><strong>Our server</strong> in Stockholm receives a copy of the photo without metadata, which means it doesn’t show where the photo was taken or the phone model.</li>
+<li><strong>Amazon Bedrock</strong> (AWS, Stockholm) checks that the photo shows a real dog and describes what the dog looks like: coat color, ears, eyes, tail, collar, and the breed it resembles. Afterward, it compares the finished images with the photo. Until the check is passed, the photo isn’t sent to Magnific.</li>
+<li><strong>Magnific</strong> receives the photo and this description and creates the images and videos. The service is run by Magnific AI, S.L.U., 13 Molina Lario Street, 5th floor, 29015 Málaga, Spain. Magnific uses other companies’ models: Seedream (ByteDance) for images and Kling (Kuaishou) for videos. These companies may process data outside the European Union. Magnific states that it signs the EU’s standard contractual clauses with them for this purpose.</li>
+</ol>
+<p>Your name, your email address, your dog’s name, and your diary entries aren’t sent to Magnific.</p>
+<p>If the photo shows people, a house number, or a license plate, they are sent along with it. Choose a picture that shows only your dog.</p>
+<p><strong>How long we keep it:</strong></p>
+<ul>
+<li>the photo: until the animation is ready. If the animation didn’t work out, no longer than 7 days after the last attempt;</li>
+<li>intermediate files, meaning images and videos before processing, without your photo: 14 days;</li>
+<li>finished animations: for as long as your account exists, until new ones replace them, or until you ask us to delete them;</li>
+<li>the description of the dog, a fingerprint of the photo, and information about the order: for as long as your account exists, or until you ask us to delete the animation. After that, only a record of requests to Magnific remains. It isn’t linked to you: right away if you delete your account, and after 2 days if you delete an animation. We need those 2 days for the daily limits;</li>
+<li>if you delete an animation, a record of whose pet it is: the pet’s number and your account number. We need it so that no other account can claim your pet, and we keep it for as long as your account exists.</li>
+</ul>
+<p>Deleted files stay in the server’s disk snapshots for up to 7 days. The description of your dog and information about the order stay in database backups for up to 21 days.</p>
+<p><strong>How long Magnific keeps it.</strong> This is what Magnific’s policy says. An uploaded photo is deleted as soon as the result is ready. Magnific keeps the description of your dog and the finished images and videos as long as our contract with it is in effect, and it may study them to improve its service. After the contract ends, it blocks access to them and deletes them once the legal time limits for claims have passed. The companies that provide the models keep data for up to 30 days. Uploaded photos aren’t used to train models.</p>
+<p><strong>Who can see the animations.</strong> You and the members of the shared diary. Anyone who opens your invite to the shared diary can also see one of them. The files are at a long address that can’t be guessed. But anyone who knows the exact address can open the file without signing in.</p>
+<p><strong>How to say no.</strong> Don’t tap “animate the photo.” If you’ve already agreed, go to “app settings” or to “profile” → “edit profile,” then “Photos for animation” → “Withdraw consent.” A photo that has already been sent can’t be called back: an animation made from it may still appear after you withdraw. The finished animation stays.</p>
+<p><strong>How to delete a finished animation.</strong> The app doesn’t have a button for this yet. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> from your account’s email address and tell us your pet’s name. We’ll check that it’s you, as described in <a href="#s8">Section 8</a>. Only the person who runs the dog’s diary can ask for this.</p>
+<ul>
+<li><strong>We’ll delete from our server</strong> all animations of this dog, the photo they were made from, intermediate files, the description of the dog, and information about the order. The animation also disappears for members of the shared diary.</li>
+<li><strong>What stays:</strong> your account, the diary, and the record of whose pet it is. Server backups keep the deleted data for the times given above.</li>
+<li><strong>At Magnific,</strong> there will be no new requests, but it will finish the ones already started. What it received and created is kept for the times given above.</li>
+<li><strong>On phones,</strong> the animation is erased the next time the app connects to the server.</li>
+</ul>
+<p>The animation is deleted together with your account. The exception is a dog in someone else’s shared diary: its animation stays with that person. A photo that Magnific has already received is deleted within the times given above.</p>
+<h3 id="s2-12">2.12. Pack: area chats and breed clubs</h3>
+<p><strong>The chats:</strong></p>
+<ul>
+<li><strong>area chat:</strong> for people who have chosen this area (<a href="#s2-10">Section 2.10</a>);</li>
+<li><strong>breed club:</strong> for owners of dogs of this breed from all cities. Your club depends on your pet card; mixed breeds have a shared club;</li>
+<li><strong>“tyaff news”:</strong> a channel where only our team posts.</li>
+</ul>
+<p>You can start reading right away. Before your first message, the app shows the “how you’ll appear” screen, separately for the area chat and for the club. You can write once you agree. The server stores the version of your consent and when you gave it.</p>
+<p><strong>How others see you.</strong> Your chat name and your dog’s icon appear next to each message. You choose the chat name yourself:</p>
+<ul>
+<li>“neighbor · breed” with a short number and no name;</li>
+<li>the nickname from your card;</li>
+<li>a custom name of up to 24 characters.</li>
+</ul>
+<p>You have one chat name for all chats. If you change it, it also changes on your older messages. Only friends see your dog’s name, and only if you show it. In the area chat, neighbors will know that you live nearby. Don’t write there when and where you walk if you don’t want the whole area to know.</p>
+<p><strong>What the server stores:</strong> your messages with their times, edits, replies, and mentions; your chat name and consents; how far you’ve read in each chat; which notifications you chose; and whether any chats are closed to you. These chats have no photos.</p>
+<p><strong>Message checks.</strong> The server checks text against a list of words and phrases. AI models don’t read these chats. Messages that contain a link, mention money, give advice about medication, or look like an offer to sell animals are at first visible only to you and a moderator. The text of such a message goes to the moderator in a private Telegram group, without your chat name, email, or account number. If a moderator doesn’t review a message within 24 hours or doesn’t approve it, it is erased. If it wasn’t approved, you’ll see that in “my reports and decisions.”</p>
+<p><strong>Reports.</strong> You can report a message or a member, and you can block any author. We respond within 12 hours. If a report is urgent (a scam, cruelty, or threats) or two people report a message, the server will usually hide it until a decision is made. If two messages by the same person are hidden this way in one chat within 24 hours, the server stops that person from writing in this chat until a moderator decides, but for no more than 7 days. They can still read it.</p>
+<p>The moderators’ Telegram group receives the type of chat (an area chat without the area’s name, a club with its breed), the message, and up to three messages before it. For a report about a member, it receives up to 10 of that member’s messages. Chat names are replaced with letters. Phone numbers, emails, and links are removed from the surrounding messages. The group also receives the chat topic and an internal chat code, the reason and details, and the number of reports about the message. About the author, it receives how many months they have been in Pack, how many friends they have, and which actions were taken in 180 days. Emails and account numbers aren’t included, and nothing shows who made the report.</p>
+<p>A moderator can hide a message or all of the author’s messages from the last 24 hours, warn the author, close this chat to them for 24 hours or 7 days, or take any of the actions in <a href="#s2-5">Section 2.5</a>. A person can’t read a closed chat or write in it.</p>
+<p>You’ll see a hidden message in the chat with the note “hidden by a moderator.” You don’t get a separate notification. A decision about a message and a closed chat are shown in “my reports and decisions.” You can appeal them there once, within 14 days, with an explanation: here it’s required. You also appeal a warning, a restriction, or a ban in the app, as described in <a href="#s2-5">Section 2.5</a>.</p>
+<p>If you made the report, the decision appears in the same place, and you get a notification. If you disagree with it, or if your message wasn’t approved after a check, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> within the same 14 days.</p>
+<p><strong>How to delete messages and withdraw consent.</strong> You can delete your own message right in the chat. To see all your messages, go to “chats” → “my messages”: there you can delete one message or all your messages in a chat. To withdraw consent: “Pack settings” → “chats” → “withdraw consent.” After that, you can’t write until you agree again. Withdrawing consent doesn’t erase what you’ve already written.</p>
+<p><strong>How long we keep it:</strong></p>
+<ul>
+<li>messages: 90 days;</li>
+<li>a message you delete: the text is erased right away, and others see a “message deleted” line for 7 days;</li>
+<li>messages in a report, and its details: until a decision is made and another 14 days. Other information about the report: 180 days;</li>
+<li>a ban on writing or a closed chat: for as long as it lasts and another 14 days;</li>
+<li>read marks and notification choices: for as long as you have access to the chat, plus one day. Read marks are kept no longer than 90 days if you don’t open the chat.</li>
+</ul>
+<p><strong>Leaving Pack or deleting your account</strong> immediately erases the text of your messages, your chat name, consents, and read marks. For up to 7 days, others see a line in place of each message with no text and no author. If you leave Pack, a ban on writing or a closed chat stays in effect until it ends. If you delete your account, it is erased.</p>
+<h3 id="s2-13">2.13. Pack: feed and feed photos</h3>
+<p><strong>What you can post.</strong> A note, a question, a “free item” (things only, no animals), or “my walk.” You can add up to 4 photos to a post. You can edit the text for 48 hours.</p>
+<p><strong>Who can see a post.</strong> You choose:</p>
+<ul>
+<li>“friends”: your friends in Pack;</li>
+<li>“area”: also people in your area and the areas next to it. For this, you need to set “my area” (<a href="#s2-10">Section 2.10</a>);</li>
+<li>“everyone”: any member of Pack, in any city.</li>
+</ul>
+<p>To post to “area” or “everyone,” or to comment on posts by people you don’t know, you need to make your profile public (<a href="#s2-14">Section 2.14</a>). Once a post is published, you can only narrow its audience. If you change or delete your area, your “area” posts become “friends” posts.</p>
+<p>Everyone who can see a post can see its comments and “helpful” marks. Only the author can see how many “paws” a post has. “Hide for me” removes someone else’s post from your feed only.</p>
+<p><strong>“Free item.”</strong> You can name a neighborhood spot from our list where the item can be picked up. Your friends and people in the post’s area and the areas next to it can see the spot. No one else can.</p>
+<p><strong>“My walk.”</strong> You choose one of your own walks from the last 14 days.</p>
+<ul>
+<li>The date, duration, and distance go to the server. By default, the duration is rounded to 15 minutes and the distance to 0.5 km. If you choose “exact” in Pack settings, they are rounded to 5 minutes and 0.1 km.</li>
+<li>The route isn’t sent by default. If you turn on “show route to friends,” only the shape of the line is sent, without a map, coordinates, or addresses. Your phone first cuts 300 meters (about 1,000 feet) off each end of the route and removes any points within 250 meters (about 820 feet) of where it started and ended.</li>
+<li>Only you and your friends can see the line. Everyone else sees the walk post no earlier than the next day.</li>
+</ul>
+<p><strong>How others see you.</strong> Friends see you as you appear on your pet card. People who aren’t your friends see you as described in <a href="#s2-14">Section 2.14</a>. If you wrote posts or comments while your profile was private, people you don’t know see them without your nickname, your dog’s name, or the exact time. You appear as “neighbor” or “member” with a number. Neighbors see your dog’s breed only if the area has enough dogs of that breed that it can’t be used to identify you.</p>
+<p><strong>How text is checked.</strong> A program checks the text of posts and comments against a word list. Some texts aren’t accepted. If a text looks like a request for money, a sale, or something about medication, a moderator looks at it before it’s shown.</p>
+<p><strong>Photos.</strong> You can add photos only if you give separate consent, called “photo check.” One consent covers both the feed and stories (<a href="#s2-17">Section 2.17</a>). Without it, you can still post without photos. The server stores a smaller copy and a preview of each photo. The metadata (where and when the photo was taken, and the phone model) is removed.</p>
+<p>Before a photo is shown, an AI model in Amazon Bedrock (Stockholm) checks it. The model gets only the photo, without the text of the post, your name, or your account number. It answers whether the photo shows a child, a close-up of a face, a license plate or a document, contact details, signs of a sale, blood or injuries, explicit content, large text, or an animal being given away. These answers are stored with the photo. What happens next:</p>
+<ul>
+<li>a child, a license plate, a document, or contact details: the photo isn’t published. You can ask a moderator to take another look;</li>
+<li>explicit content: no one will see the photo. It’s kept locked for 30 days in case it needs to be reviewed, then erased. A moderator gets a notice without the photo itself. If the photo also shows a child, the notice is urgent, and photo uploads from your account are blocked until a moderator decides;</li>
+<li>blood or injuries, a sale, large text, or an animal in a “free item” post: the photo waits for a moderator;</li>
+<li>anything else: the photo is shown right away;</li>
+<li>no answer from the model within 24 hours: the photo isn’t published.</li>
+</ul>
+<p>To withdraw your consent to the photo check, go to “Pack settings” → “Photos in the feed and stories” → “Photo check” → “Withdraw.” After that, you can’t send a new photo until you agree again, and photos that are still being checked won’t appear. Photos you’ve already posted stay: they’re erased together with the post when you delete it. If your access to Pack is closed, you won’t see this button. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>, and we’ll withdraw your consent for you.</p>
+<p><strong>What a moderator sees.</strong> If a text or photo is waiting for review, or someone reports a post, a moderator gets a notice in Telegram. It contains the text of the post or comment with phone numbers, email addresses, and links replaced, the reason and details of the report, and how long the author has been in Pack. If the author’s profile is public, it also contains the dog’s name and the city. The bot sends the photo only when the moderator taps a button, and only if the model found nothing explicit in it. The photo is covered by a spoiler and can’t be forwarded. The bot deletes it from the group after a decision, and in any case within 24 hours. Explicit photos are never sent to Telegram.</p>
+<p><strong>Reports.</strong> You can report a post, a comment, a photo, or an author. What you report disappears for you right away. It may also be hidden from everyone until a decision is made. This usually happens after reports from two different people or one urgent report: a scam, cruelty, a threat, or explicit content. Not every report counts toward this. For example, reports from new accounts, from the author’s friends, and from people who have made false reports before don’t count. A report about an author doesn’t hide their posts by itself. We review reports within 12 hours. The author isn’t told who reported them.</p>
+<p>While you’re in Pack, you can see the decision in “my reports and decisions,” but you don’t get a notification about it. If we hid your post, comment, or photo, you can appeal the decision there once, within 14 days. If you made the report and disagree with the decision, or if you’ve already left Pack, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> within the same time.</p>
+<p><strong>How long we keep it.</strong></p>
+<ul>
+<li>Posts and the comments on them: 365 days.</li>
+<li>A post or photo hidden by a moderator: 30 days, so that the decision can be appealed.</li>
+<li>Photos you uploaded but didn’t add to a post: 1 hour.</li>
+<li>Reports: the copy of the text and the details added by the person who reported it, 30 days after the report is closed. The record without them, 180 days after the report is closed.</li>
+</ul>
+<p>Anything you delete yourself disappears right away. <a href="#s7">Section 7</a> covers backups.</p>
+<p><strong>Leaving Pack or deleting your account</strong> erases your posts completely, along with their photos, “paws,” and other people’s comments on them. It also erases your comments, “paws,” “helpful” marks, and feed settings. Other people’s replies to your comments stay, with the note “comment unavailable.”</p>
+<h3 id="s2-14">2.14. Pack: public profile, city, and follows</h3>
+<p><strong>Only you can make your profile public.</strong> You do this on the “how you’ll appear” screen. The server stores which version of the text you agreed to and when.</p>
+<p>After that, people you don’t know can see this on your “area” and “everyone” posts and on your comments on other people’s posts:</p>
+<ul>
+<li>your dog’s icon and breed, and your dog’s name if you show it;</li>
+<li>your city;</li>
+<li>the time of the post;</li>
+<li>on “area” posts, that you’re from their area or one next to it, without the name of the area.</li>
+</ul>
+<p>When they tap you, they open your profile with these posts and can send you a friend request. Only people in your area and the areas next to it can see your “area” posts in your profile. Your nickname is visible to your friends. People you’ve sent a friend request to see it only if you allowed this (<a href="#s2-5">Section 2.5</a>). Your Telegram is visible only to friends. Anything you wrote before you made your profile public stays without your name.</p>
+<p><strong>City.</strong> You choose your city from a list in “my pet card.” Your phone doesn’t detect it. Your friends can always see your city. Other members of Pack can see it while your profile is public. You can remove your city in the same place.</p>
+<p><strong>Follows.</strong> When you send someone a friend request from their profile, you also start following them. A follower sees that person’s new “everyone” posts, and their “area” posts only if the follower lives in the same area or one next to it.</p>
+<ul>
+<li>If the person declines your request, you stay a follower.</li>
+<li>You can cancel a request or unfollow at any time. You can also send a new request, but the person won’t get a second notification.</li>
+<li>If the person removes you from their followers, you can send a request from their profile again after 30 days.</li>
+<li>If the person reports your request, it’s declined and you aren’t notified. You can send them a new one after 7 days.</li>
+<li>If you remove someone from your friends, they stay your follower. You can remove them from your followers too.</li>
+<li>A request by code or link doesn’t make you a follower.</li>
+<li>Blocking removes follows and requests in both directions.</li>
+</ul>
+<p>A person gets no more than one notification about friend requests per day.</p>
+<p><strong>Who can see the lists.</strong> Only you can see who you follow and who follows you. When someone unfollows a person or removes a follower, the other person isn’t notified.</p>
+<p><strong>What the server stores.</strong></p>
+<ul>
+<li>Who follows whom, and since when.</li>
+<li>Friend requests and what happened to them.</li>
+<li>Pauses after “remove follower”: 30 days.</li>
+<li>The time of the last notification about friend requests, and marks that stand in for the senders’ account numbers and can’t be turned back into them: up to 30 days. They keep us from sending the same notification twice.</li>
+<li>The same kind of marks for people who declined a sender’s request or whom the sender unfollowed: 7 days. They help us notice mass requests.</li>
+</ul>
+<p><strong>Mass requests.</strong> Once a day, moderators get a summary in Telegram: how many friend requests, follows, and unfollows there were. If many people declined requests from the same person, the summary has a line about that person, without their name or account number. It says how long they’ve been in Pack, how many friends they have, and what decisions have already been made about them. A moderator can restrict that person for 7 days. They won’t be able to send friend requests or write in Pack, and the text on their pet card will be hidden. The person is notified and can appeal the decision.</p>
+<p><strong>Reporting a profile.</strong> You can report a profile through “⋯.” A moderator gets a notice with the pet card and the details of the report (<a href="#s2-5">Section 2.5</a>), the city, and the last three “everyone” posts. Phone numbers, email addresses, and links in these posts and in the details are hidden.</p>
+<p><strong>Making your profile private.</strong> In Pack settings, go to “public profile” → “turn off” → “make private.” Your “area” and “everyone” posts will become “friends” posts. People you don’t know will no longer be able to open your profile, and your comments on other people’s posts will have no name. Your followers stay but won’t see new posts.</p>
+<h3 id="s2-15">2.15. Pack: direct messages</h3>
+<p><strong>Who you can message.</strong> Only your friends in Pack. If you’re no longer friends, you can read the chat but can’t continue it. Blocking closes the chat for both of you for good.</p>
+<p><strong>What the server stores.</strong> Texts and photos, times, edits, “seen” marks, and your settings. All of this is on our server in Stockholm. Direct messages are not end-to-end encrypted. They’re protected in the same way as the other data on the server (<a href="#s10">Section 10</a>).</p>
+<p><strong>Who reads messages.</strong> A program automatically checks every text against a word list. It doesn’t accept some texts and tells you what to fix. AI models don’t get the text of direct messages. People read messages in only two cases.</p>
+<ol>
+<li><strong>A report.</strong> Only the other person in the chat can report a message or you. The moderator sees the reported message and up to 19 messages before it. If the report is about a person, the moderator sees the last 20 messages. These are messages from both of you, each no longer than 500 characters. Labels replace your names. Phone numbers, email addresses, card numbers, and Telegram usernames are hidden, and links can’t be opened.</li>
+<li><strong>A check before delivery.</strong> If a message contains a link or looks like a request for money, a sale, or something about medication, a moderator looks at it first, and only at that one message. The text goes to the moderator in a private Telegram group. Phone numbers, email addresses, and card numbers in it are hidden, and the other person isn’t named. Until the moderator decides, only you can see it. If the moderator doesn’t get to it within 24 hours, the message isn’t delivered and is erased. The same happens if by then you’re no longer friends or the other person has blocked you.</li>
+</ol>
+<p><strong>The part of a chat in a report</strong> is saved on the server when the report is made. It’s kept until a decision is made and for another 14 days, so that the decision can be appealed. The record of the report, without the text, is kept for 180 days after the report is closed. If you delete one of your messages, it isn’t erased from a part that has already been saved. If you delete your account, the saved parts in reports about you are erased. In reports you made, your lines are replaced with a note that the account was deleted.</p>
+<p><strong>Decisions</strong> about messages are shown in “my reports and decisions.” If a moderator hid your message, you can appeal the decision there once, within 14 days, with an explanation: here it’s required. If your message wasn’t approved before delivery, or if you made a report and disagree with the decision, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> within the same time.</p>
+<p><strong>Photos.</strong> You can send photos only if you give separate consent, called “photo check in messages.” Your consent for the feed doesn’t apply here. Without this consent, you can still send text. The server stores a smaller copy and a preview without metadata.</p>
+<p>Before a photo is delivered, an AI model in Amazon Bedrock (Stockholm) checks it. The model gets only the photo, without text, names, or who you sent it to. Its answers (about the same things as in <a href="#s2-13">Section 2.13</a>) are stored with the photo. What happens next:</p>
+<ul>
+<li>explicit content: the photo isn’t delivered. It’s kept locked for 30 days in case it needs to be reviewed, then erased. Starting with the second such photo within 30 days, a moderator gets a notice without the photo itself. If the photo also shows a child, the notice is urgent, and photo uploads to both direct messages and the feed are blocked until a moderator decides;</li>
+<li>blood or injuries: the photo is delivered blurred, and the other person chooses whether to open it;</li>
+<li>anything else is delivered, including photos with a child, a license plate, or a document;</li>
+<li>no answer from the model within 6 hours: the photo isn’t delivered and is erased.</li>
+</ul>
+<p>To withdraw this consent, go to “Pack settings” → “direct messages” → “photo check in messages” → “withdraw.” If your access to Pack is closed, you won’t see this button. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>, and we’ll withdraw your consent for you.</p>
+<p><strong>Photos in a report.</strong> The notice about a report doesn’t contain the photos themselves. A moderator can open up to 4 photos, only from the person who was reported, and only after the model checks them again. Explicit photos can’t be opened. The photo is covered by a spoiler and can’t be forwarded. The bot deletes it from Telegram after a decision, and in any case within 24 hours. Photos from the person who made the report are never sent to Telegram.</p>
+<p><strong>Notifications</strong> look like this: “tyaff · New direct message.” They contain no name, text, or photo (<a href="#s2-8">Section 2.8</a>).</p>
+<p><strong>“Seen”</strong> is on by default and works both ways. If you turn it off in Pack settings, you won’t see whether the other person has read your messages either.</p>
+<p><strong>Deleting messages and how long we keep them.</strong></p>
+<ul>
+<li>You can delete your own message for both of you right away.</li>
+<li>“Delete chat for me” hides the chat only for you. If both of you delete it, the server erases it right away.</li>
+<li>Other messages are erased 90 days after they were sent.</li>
+<li>A chat closed by blocking is erased after 14 days, and an empty chat after 24 hours.</li>
+<li>An open report keeps the chat until the report is closed.</li>
+<li>Deleted messages stay in database backups for up to 21 days, and photos stay in disk snapshots for up to 7 days (<a href="#s7">Section 7</a>).</li>
+</ul>
+<p><strong>Leaving Pack or deleting your account</strong> erases the text of your messages and your photos. The other person sees “user unavailable.” Their own messages stay until their time is up. If both of you leave, the whole chat is erased, unless an open report is holding it.</p>
+<h3 id="s2-16">2.16. Pack: monthly goal, neighborhood goal, and weekly challenges</h3>
+<p>You can take part only if you’re in Pack and have agreed to the “goals and challenges” text in the app. Until then, the server doesn’t accept any of this data.</p>
+<p><strong>What you turn on yourself.</strong> Everything is off by default:</p>
+<ol>
+<li>“Show friends my monthly progress and medals”;</li>
+<li>“Count my minutes toward the shared neighborhood goal — without my name.” For this, you need to set “my area” (<a href="#s2-10">Section 2.10</a>);</li>
+<li>“Compete with friends” and, separately, “and in the area.” For the area, you also need to set “my area.”</li>
+</ol>
+<p>You can also turn on “show neighbors my nickname.” Until you turn something on, only you can see your progress, and your phone calculates it.</p>
+<p><strong>What goes to the server.</strong> Data is sent while at least one of the three switches is on. Your phone sends daily totals for the dog you chose:</p>
+<ul>
+<li>for each walk: duration, time in motion, kilometers, and how it was recorded (by phone, by tyaff tracker, or manually);</li>
+<li>whether there was a care entry that day;</li>
+<li>your phone’s time zone, which is used to work out when a day starts and ends.</li>
+</ul>
+<p>Routes, places, and the start and end times of walks are not sent to the server.</p>
+<p><strong>What the server stores.</strong> The server doesn’t save the walks themselves. It checks them and keeps only the daily totals: minutes (all and counted), whether there was a walk, whether there was a care entry, kilometers, and a mark that says “this day looks like a recording error.” Kilometers come only from walks with a route recorded by your phone.</p>
+<p><strong>What counts.</strong> The rules are the same for everyone. Walks that are too fast and look like a ride don’t count, and neither do recordings someone forgot to stop. Walks added manually or without a route count toward goals but not in the tables. The tables have a daily limit. It’s lower for puppies under 12 months, senior dogs, and flat-faced breeds. To apply it, the server takes your dog’s birth month and breed from your pet card. Only you can see why a walk didn’t count, and the server doesn’t store the reason.</p>
+<p><strong>Who sees what.</strong> Totals are updated once a day, in the morning, and cover the days through yesterday.</p>
+<ul>
+<li><strong>Friends</strong> see your progress and medals if you turned this on, even if they don’t take part themselves. They see your place in the weekly table if you compete with friends. You appear as on your pet card.</li>
+<li><strong>Neighbors</strong> see something only if you turned on “and in the area.” They see your dog’s icon and breed, your minutes and kilometers for the week, your walk streak, and the days with a care entry. Instead of a name, they see “neighbor · breed · number,” and the number changes every week. They see your nickname only if you allowed it. Neighbors never see your dog’s name. The table appears only if at least 3 people are in it, and the number of people is shown rounded.</li>
+<li><strong>The neighborhood goal</strong> is a total of minutes without names. Only people who turned it on can see it, and only if at least 3 other people take part besides them and their friends. The total is rounded so that no one can use it to work out a neighbor’s walks.</li>
+</ul>
+<p>The area tables and the neighborhood goal don’t include new accounts, accounts without a confirmed email address, people who set “my area” less than 7 days ago, or people who have “invisible” turned on (<a href="#s2-10">Section 2.10</a>).</p>
+<p><strong>Watching without taking part.</strong> You can see friends’ progress, medals, and the friends table without turning anything on. Your walks aren’t sent to the server. You can see the area table this way if you live in the area and could be in the table yourself.</p>
+<p><strong>Medals.</strong> You can earn a medal for 10, 20, or 40 hours of walks in a month. You can see your medals, and so can your friends if you turned this on. A medal for a past month doesn’t shrink or disappear when the daily totals are erased.</p>
+<p><strong>A pause</strong> of 3, 7, or 14 days removes you from the tables and from your friends’ view of progress right away, and your streak isn’t lost. The exception is a pause you end within the first 24 hours. Only you can see your pauses.</p>
+<p><strong>How long we keep it.</strong></p>
+<ul>
+<li>Daily totals: 40 days.</li>
+<li>Pause dates: 40 days after the pause ends.</li>
+<li>Medals: 13 months, meaning the current month and the 12 before it.</li>
+<li>Your choices, and the version and time of your consent: while you’re in Pack. If a moderator closed your access to Pack, no longer than 74 days.</li>
+</ul>
+<p>Daily totals are erased right away if you turn off all three switches. “Opt out and erase my results,” leaving Pack, or deleting your account erases everything right away: totals, pauses, and medals. The walks on your phone stay. Daily totals aren’t included in nightly database backups. Your choices, pauses, and medals stay in backups for up to 21 days (<a href="#s7">Section 7</a>).</p>
+<h3 id="s2-17">2.17. Pack: stories</h3>
+<p><strong>What a story is.</strong> A story is your dog’s icon or a photo, with a caption of up to 60 characters. It disappears after 24 hours.</p>
+<p><strong>Who can see it.</strong> You choose. “Who can see stories” is in Pack settings, in your story’s menu, and on the screen where you share a story. It’s one setting for all your stories, including the ones you’ve already shared. The server stores the setting and the time you chose it.</p>
+<ul>
+<li>“Friends only” is the default.</li>
+<li>“Anyone who can open my profile” means your friends, your followers, the people you follow, and anyone with a pending friend request between you. If your profile is public (<a href="#s2-14">Section 2.14</a>), it means any member of Pack. People who aren’t your friends see your stories only in your profile.</li>
+</ul>
+<p>Blocking hides stories in both directions. A friend can hide your stories from the row at the top of their screen. This choice is stored only on their phone. Viewers can take a screenshot, and we can’t prevent that.</p>
+<p><strong>“Who viewed it.”</strong> The server remembers who opened a story and who gave it a “paw.” Only the author can see this: friends are shown as on their pet cards, and everyone else only as a number. When you view a story by someone who isn’t your friend, the app tells you about this.</p>
+<p><strong>A reply to a friend’s story</strong> is a regular direct message. It starts with a note that contains the story’s caption, but not the photo. After that, the rules and time limits for direct messages apply (<a href="#s2-15">Section 2.15</a>). This means the caption stays in the chat even after the story disappears.</p>
+<p><strong>Photos.</strong> You need the same “photo check” consent as for the feed. Without it, your story uses your dog’s icon. The server stores a smaller copy without metadata. Before a photo is shown, an AI model in Amazon Bedrock (Stockholm) checks it. The model gets only the photo, without the caption, your name, or your account number. You can withdraw your consent in the same way as for the feed (<a href="#s2-13">Section 2.13</a>).</p>
+<ul>
+<li>A child, a license plate, a document, or contact details: the photo isn’t accepted.</li>
+<li>Explicit content: no one will see the photo. If it’s attached to a story, it’s erased together with the story, within 24 hours. If it isn’t, it’s kept locked for 30 days in case it needs to be reviewed, then erased.</li>
+<li>If the model isn’t sure, a moderator looks at the photo before it’s shown.</li>
+<li>Other photos you uploaded but didn’t attach to a story are erased after 1 hour.</li>
+</ul>
+<p><strong>The caption</strong> is checked by a program against a word list. Some captions aren’t accepted. If a caption looks like a request for money, a sale, or something about medication, a moderator looks at it before it’s shown.</p>
+<p><strong>Reports and blocking.</strong> Anyone who can see a story can report it. You can also block the author from the story, and then you’re no longer friends. In Telegram, the moderator gets the reason, any details added to the report, the caption with contact details replaced, and a “with photo” mark. The moderator can open the photo with a button only while the story is live, and only if the model found nothing explicit in it. The photo is covered by a spoiler and can’t be forwarded. The bot deletes it after a decision or once the story disappears, and in any case within 24 hours.</p>
+<p>After reports from two different people, or one urgent report (a scam, cruelty, a threat, or explicit content), a story may be hidden until a decision is made. Then only the author can see it. Reports from new accounts and from people who have made false reports before don’t count toward this. If we don’t review an urgent report while the story is live, a case is opened to decide whether to take action against the author. The caption and the “with photo” mark are kept in the case until it’s closed (<a href="#s2-5">Section 2.5</a>).</p>
+<p>The app doesn’t send you the decision about a story, and it isn’t in “my reports and decisions.” The author sees a note on a hidden story until the story disappears. To find out the decision or appeal it, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. You can appeal once, within 14 days.</p>
+<p><strong>How long we keep it.</strong></p>
+<ul>
+<li>A story, with its caption, photo, views, and “paws,” is erased 24 hours after it’s shared. If you delete it yourself, leave Pack, or delete your account, it’s erased right away.</li>
+<li>The “who can see stories” setting: while you’re in Pack.</li>
+<li>Reports: the copy of the caption and the details added to the report, 7 days after the report is closed. The record without them, 180 days after the report is closed.</li>
+<li>Stories and views aren’t included in nightly database backups. They may stay in disk snapshots for up to 7 days, and reports may stay in backups for up to 21 days (<a href="#s7">Section 7</a>).</li>
+</ul>
+<p>There are no notifications about stories.</p>
+</section>
+<section>
+<h2 id="s3">3. Why we process your data, and our legal grounds</h2>
+<p>There are four legal grounds. The table shows one for each purpose.</p>
+<ul>
+<li><strong>Contract.</strong> Without this data, we can’t provide what you asked for under the Terms of Use (Russian Federal Law No. 152-FZ, Art. 6, part 1, clause 5; Art. 6(1)(b) of the GDPR, the EU General Data Protection Regulation).</li>
+<li><strong>Consent.</strong> You turned a feature on yourself or agreed in the app. You can withdraw your consent (<a href="#s9">Section 9</a>). The other features will keep working (Law No. 152-FZ, Art. 6, part 1, clause 1; GDPR Art. 6(1)(a)).</li>
+<li><strong>Legitimate interest.</strong> We need to protect the service and the people in it, and doing so doesn’t violate your rights. You can object to this processing (<a href="#s8">Section 8</a>) (Law No. 152-FZ, Art. 6, part 1, clause 7; GDPR Art. 6(1)(f)).</li>
+<li><strong>Law.</strong> The law requires it (Law No. 152-FZ, Art. 6, part 1, clause 2; GDPR Art. 6(1)(c)).</li>
+</ul>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Why</th><th role="columnheader" scope="col">What data</th><th role="columnheader" scope="col">Legal ground</th></tr></thead>
+<tbody role="rowgroup">
+<tr class="group" role="row"><th role="rowheader" scope="rowgroup" colspan="3">Account and diary</th></tr>
+<tr role="row"><th role="rowheader" scope="row">Create your account, sign you in, send you a code</th><td role="cell" data-label="What data">email, password hash, codes, sign-in keys, recognized phones (<a href="#s2-1">Section 2.1</a>)</td><td role="cell" data-label="Legal ground">contract</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Remember which documents you accepted and that you are 18 or older</th><td role="cell" data-label="What data">document versions and the time</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Protect accounts and the server from password guessing, from people using our server to send emails to others, and from overload</th><td role="cell" data-label="What data">sign-in attempts, IP address, subnet, request counters, technical log</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Keep a shared diary with the people you invited</th><td role="cell" data-label="What data">your dog’s details, entries, walk summaries, your name (<a href="#s2-2">Section 2.2</a>)</td><td role="cell" data-label="Legal ground">contract</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Restore the server after a failure</th><td role="cell" data-label="What data">backups (<a href="#s7">Section 7</a>)</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Answer your email</th><td role="cell" data-label="What data">email address, your message, attachments (<a href="#s2-3">Section 2.3</a>)</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Handle a request about your data</th><td role="cell" data-label="What data">your email, the request number, account data (<a href="#s8">Section 8</a>)</td><td role="cell" data-label="Legal ground">law</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Send notifications</th><td role="cell" data-label="What data">Apple token, language, time zone, notification choices (<a href="#s2-8">Section 2.8</a>)</td><td role="cell" data-label="Legal ground">consent: your permission in iOS</td></tr>
+<tr class="group" role="row"><th role="rowheader" scope="rowgroup" colspan="3">Tyaff and animation</th></tr>
+<tr role="row"><th role="rowheader" scope="row">Answer questions and suggest diary entries</th><td role="cell" data-label="What data">your message, information about your dog, your name, and your gender (<a href="#s2-4">Section 2.4</a>)</td><td role="cell" data-label="Legal ground">consent for each dog</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Read documents and photos</th><td role="cell" data-label="What data">a photo of the document</td><td role="cell" data-label="Legal ground">consent for the dog or for this file</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Remember what matters about your pet</th><td role="cell" data-label="What data">facts about your pet, and dates</td><td role="cell" data-label="Legal ground">separate consent</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Review reports about AI answers</th><td role="cell" data-label="What data">the text of the answer, the reason, your comment, your account number</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Make an animation from a photo of your dog</th><td role="cell" data-label="What data">the photo and a description of your dog (<a href="#s2-11">Section 2.11</a>)</td><td role="cell" data-label="Legal ground">consent: the “Agree and animate” button</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Keep another account from claiming a pet whose animation was deleted</th><td role="cell" data-label="What data">the pet’s number and your account number (<a href="#s2-11">Section 2.11</a>)</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Count AI requests and animations to keep within limits</th><td role="cell" data-label="What data">the number and time of requests</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr class="group" role="row"><th role="rowheader" scope="rowgroup" colspan="3">Pack</th></tr>
+<tr role="row"><th role="rowheader" scope="row">Pet card, Pack code, friends, follows, blocks</th><td role="cell" data-label="What data"><a href="#s2-5">Section 2.5</a>; for follows, <a href="#s2-14">Section 2.14</a></td><td role="cell" data-label="Legal ground">contract</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Show your dog’s name and icon to people you’ve sent a request</th><td role="cell" data-label="What data">your dog’s name, your nickname, the icon, sex, age</td><td role="cell" data-label="Legal ground">consent</td></tr>
+<tr role="row"><th role="rowheader" scope="row">“My area”</th><td role="cell" data-label="What data">your area, when you chose it, and when you gave consent (<a href="#s2-10">Section 2.10</a>)</td><td role="cell" data-label="Legal ground">separate consent</td></tr>
+<tr role="row"><th role="rowheader" scope="row">“I’m out walking”</th><td role="cell" data-label="What data">a place or “in the area,” your dogs, the time</td><td role="cell" data-label="Legal ground">consent: a switch on each walk</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Show how many people are out walking nearby</th><td role="cell" data-label="What data">walks in the area, as a number, without names</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Meetups</th><td role="cell" data-label="What data">time, place, dogs, answers, messages (<a href="#s2-10">Section 2.10</a>)</td><td role="cell" data-label="Legal ground">contract</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Area chats and breed clubs</th><td role="cell" data-label="What data">your chat name, your messages (<a href="#s2-12">Section 2.12</a>)</td><td role="cell" data-label="Legal ground">consent: “how you’ll appear”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Feed, direct messages, stories</th><td role="cell" data-label="What data">what you posted or wrote, views, and “paws” (<a href="#s2-13">Sections 2.13</a>, <a href="#s2-15">2.15</a>, and <a href="#s2-17">2.17</a>)</td><td role="cell" data-label="Legal ground">contract</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Public profile and city</th><td role="cell" data-label="What data">your city, your “area” and “everyone” posts (<a href="#s2-14">Section 2.14</a>)</td><td role="cell" data-label="Legal ground">consent: “how you’ll appear”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Check photos with an AI model before they’re shown</th><td role="cell" data-label="What data">only the photo</td><td role="cell" data-label="Legal ground">separate consent: one for the feed and stories, another for direct messages</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Monthly goal, neighborhood goal, and weekly tables</th><td role="cell" data-label="What data">walk totals by day, time zone (<a href="#s2-16">Section 2.16</a>)</td><td role="cell" data-label="Legal ground">consent: “goals and challenges”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Check text, review reports and appeals, take action, notice mass requests</th><td role="cell" data-label="What data">texts, reports and the copies saved with them, the decision log (<a href="#s2-5">Section 2.5</a>)</td><td role="cell" data-label="Legal ground">legitimate interest</td></tr>
+</tbody>
+</table>
+<p>We don’t show third-party ads, sell data, or build advertising profiles. <a href="#s2-9">Section 2.9</a> describes the card about our own tracker.</p>
+<p><strong>How we process data.</strong> Mostly automatically, on the server. A person handles emails, data requests, and reports. We collect, record, organize, store, correct, retrieve, and use data, pass it to those named in <a href="#s6">Section 6</a>, and block, delete, and destroy it.</p>
+</section>
+<section>
+<h2 id="s4">4. What stays only on your phone</h2>
+<p>This data is kept in the app’s private folder. It doesn’t go to the server, except in the cases described next to each item:</p>
+<ul>
+<li><strong>your dog’s profile and photo.</strong> The profile goes to the shared diary if you keep one (<a href="#s2-2">Section 2.2</a>), and to the AI if you gave consent (<a href="#s2-4">Section 2.4</a>). The dog’s details you choose are visible on your pet card in Pack (<a href="#s2-5">Section 2.5</a>). The photo is sent only if you turned on animation (<a href="#s2-11">Section 2.11</a>);</li>
+<li><strong>the diary:</strong> food, water, stool, weight, how your dog is feeling, “symptoms,” vet visits, vaccinations, parasite treatments, medications, reminders, and lessons. The exceptions are the shared diary, the summary for the AI, and the care mark for Pack goals (<a href="#s2-16">Section 2.16</a>);</li>
+<li><strong>your answers to Tyaff’s questions about your pet.</strong> <a href="#s2-4">Section 2.4</a> explains which of them go into the profile and to the AI;</li>
+<li><strong>walk routes:</strong> GPS points, time, accuracy, and speed. There is one exception: the shape of the line, without a map or coordinates, if you choose to add it to a “my walk” post (<a href="#s2-13">Section 2.13</a>);</li>
+<li><strong>your chat with Tyaff</strong> and the name you gave it. The name, your new message, and up to 20 of the latest messages go to the AI (<a href="#s2-4">Section 2.4</a>);</li>
+<li><strong>documents,</strong> including their photos and PDFs. A photo is sent only when you ask us to read it (<a href="#s2-4">Section 2.4</a>);</li>
+<li><strong>tracker data.</strong> Only a short summary goes to the AI, and the length of walks goes to Pack goals if you turned them on (<a href="#s2-7">Section 2.7</a>);</li>
+<li><strong>“about you”:</strong> your name, gender, city, and photo. Members of the shared diary see your name. The AI gets your name and gender. The city and photo aren’t sent anywhere;</li>
+<li><strong>“family,” “my places,” and “my vets”;</strong></li>
+<li><strong>charts and observations</strong> about your dog: your phone works them out itself;</li>
+<li><strong>settings, your AI consents, and the app’s internal log.</strong> The log contains no pet names, text, or coordinates;</li>
+<li><strong>some Pack data:</strong> how exact a place friends may see, whose stories you’ve hidden, and why a walk didn’t count.</li>
+</ul>
+<p><strong>Location</strong></p>
+<ul>
+<li>Your route is recorded only when you start a walk yourself.</li>
+<li>To keep recording while the screen is locked, your iPhone asks for “Always” access. You can start a walk without it, but the route is recorded only while the screen is on and the app is open. “Always” access isn’t used for anything else. In the background, the app doesn’t send anyone your location.</li>
+<li>Your phone finds the nearest vet clinics by itself, using a list inside the app. Your location isn’t sent or saved for this.</li>
+<li>Your phone also suggests your area and a neighborhood spot for Pack by itself. Only the name you choose goes to the server, without coordinates (<a href="#s2-10">Section 2.10</a>).</li>
+<li>On a walk card that you share, 200 meters (about 650 feet) are cut off each end of the route.</li>
+</ul>
+<p><strong>Photos.</strong> On your phone, the profile photo is stored without location data. Other photos are stored just as you chose them, including their metadata. What goes to the server is always a new copy without metadata: no place, no time, and no phone model. For Pack, the copy is also made smaller, up to 1,280 pixels on the long side.</p>
+<p><strong>iPhone backups.</strong> If you back up your iPhone to iCloud or a computer, the app’s data may be included in that backup. It’s kept under Apple’s rules, and we have no access to it.</p>
+<p><strong>When data leaves your phone because of something you do.</strong> If you share a walk card or a vet report, you choose who gets it. We don’t see these files. Calls and links open in other apps or in the browser (<a href="#s6">Section 6</a>).</p>
+</section>
+<section>
+<h2 id="s5">5. Where your data is stored and processed</h2>
+<p><strong>The server.</strong> Our server runs in the Amazon Web Services cloud in Stockholm, Sweden. The database, photos, animations, backups, and disk snapshots are stored there too. Amazon also processes emails with codes and AI answers in Stockholm. Sweden is in the European Union. If you live in another country, your data is transferred to Sweden.</p>
+<p><strong>The operator.</strong> We are located in Armenia. When we answer emails, review reports, and maintain the server, data may be accessed from there and from other countries where our team works.</p>
+<p><strong>Other countries.</strong> Some data goes to the services listed in <a href="#s6">Section 6</a>:</p>
+<ul>
+<li><strong>Apple:</strong> notifications, and speech if your iPhone can’t recognize it by itself. The data may be processed in the United States and other countries;</li>
+<li><strong>Magnific:</strong> a photo and a description of your dog. The company is in Spain, and its model providers may operate outside the European Union;</li>
+<li><strong>Telegram:</strong> notices about reports and checks for moderators. They’re stored in Telegram’s cloud;</li>
+<li><strong>Google:</strong> emails to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. They may be stored in different countries.</li>
+</ul>
+<p>If you don’t turn on animation, don’t join Pack, don’t report AI answers, and don’t write to support, then Magnific, Telegram, and Google get no data about you from us.</p>
+</section>
+<section>
+<h2 id="s6">6. Who we share data with</h2>
+<p>We don’t sell data or share it with ad networks or data brokers.</p>
+<h3 id="s6-p1">Services that work for us</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Who</th><th role="columnheader" scope="col">What they do</th><th role="columnheader" scope="col">What they get</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row"><strong>Amazon Web Services:</strong> server</th><td role="cell" data-label="What they do">stores data and backups</td><td role="cell" data-label="What they get">everything stored on the server (<a href="#s2">Sections 2</a> and <a href="#s7">7</a>)</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Amazon Web Services:</strong> Amazon SES</th><td role="cell" data-label="What they do">sends emails with codes</td><td role="cell" data-label="What they get">your email address, the code, and how long it’s valid. The emails don’t track whether you open them. If an email isn’t delivered or is reported as spam, the address goes on a list of addresses that no longer get emails</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Amazon Web Services:</strong> Amazon Bedrock</th><td role="cell" data-label="What they do">AI models: answer questions, check messages and answers in the English chat, read documents, pick out facts for memory, check photos in Pack, describe your dog for animation</td><td role="cell" data-label="What they get">what is listed in <a href="#s2-4">Sections 2.4</a>, <a href="#s2-11">2.11</a>, <a href="#s2-13">2.13</a>, <a href="#s2-15">2.15</a>, and <a href="#s2-17">2.17</a>. For photo checks, only the photo itself</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Apple:</strong> Apple Push Notification service</th><td role="cell" data-label="What they do">delivers notifications</td><td role="cell" data-label="What they get">your phone’s token and the text of the notification (<a href="#s2-8">Section 2.8</a>)</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Magnific AI, S.L.U.,</strong> 13 Molina Lario Street, 5th floor, 29015 Málaga, Spain</th><td role="cell" data-label="What they do">makes an animation from a photo of your dog</td><td role="cell" data-label="What they get">the photo and a description of how your dog looks (<a href="#s2-11">Section 2.11</a>). No name, email, dog’s name, or diary entries</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Magnific’s model providers:</strong> Seedream (ByteDance) and Kling (Kuaishou)</th><td role="cell" data-label="What they do">create images and videos for Magnific</td><td role="cell" data-label="What they get">the same photo or images based on it, and the description of your dog</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Telegram:</strong> the moderators’ bot</th><td role="cell" data-label="What they do">delivers notices about reports and checks before publication, as well as short summaries, to a private group and sends the moderator’s decisions back to our server</td><td role="cell" data-label="What they get">the number, the reason and details, information about the author without a name, and what was reported or is waiting for a check: a pet card, messages, a post, a story, a meetup, or an AI answer. It may also be a single direct message before delivery (<a href="#s2-15">Section 2.15</a>). If the author’s profile is public, the dog’s name and the city are included too. A photo is sent only when a moderator taps a button. No email, account number, or identity of the person who reported (<a href="#s2-5">Section 2.5</a>)</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Google:</strong> Google Workspace</th><td role="cell" data-label="What they do">the <a href="mailto:support@tyaff.com">support@tyaff.com</a> mailbox</td><td role="cell" data-label="What they get">your address, your email, and attachments (<a href="#s2-3">Section 2.3</a>)</td></tr>
+</tbody>
+</table>
+<p>The models in Amazon Bedrock were made by other companies, but those companies get neither your requests nor the answers. Requests aren’t used to train models. There is one exception under Amazon’s rules: if the system detects signs of child sexual abuse, Amazon may keep that material, review it, and report it to the authorities.</p>
+<h3 id="s6-p2">Other people</h3>
+<ul>
+<li><strong>Members of the shared diary</strong> and the person you sent an invite to (<a href="#s2-2">Section 2.2</a>).</li>
+<li><strong>Your friends in Pack</strong> and people you’ve sent a request to: only what you chose to show (<a href="#s2-5">Section 2.5</a>).</li>
+<li><strong>People at a meetup.</strong> Once you agree to come, everyone who is going sees your nickname and dogs. Friends of your friends can also see an open walk, but without the place or names until the host accepts them (<a href="#s2-10">Section 2.10</a>).</li>
+<li><strong>People in your area and your breed club:</strong> your messages in the chats, your “area” posts, and what you turned on in the weekly tables (<a href="#s2-12">Sections 2.12</a>, <a href="#s2-13">2.13</a>, and <a href="#s2-16">2.16</a>).</li>
+<li><strong>Followers and other members of Pack:</strong> your “everyone” posts, stories, and profile, if you made them visible (<a href="#s2-13">Sections 2.13</a>, <a href="#s2-14">2.14</a>, and <a href="#s2-17">2.17</a>).</li>
+<li><strong>A tyaff moderator:</strong> what is needed for a check or to review a report (<a href="#s2-5">Section 2.5</a>).</li>
+</ul>
+<p>Other people can take a screenshot or pass on what they saw. We can’t prevent that.</p>
+<h3 id="s6-p3">Government authorities</h3>
+<p>We disclose data to them only if the law requires it, and only as much as it requires.</p>
+<h3 id="s6-p4">Services that follow their own rules</h3>
+<p>You use these services directly, and they process data under their own rules:</p>
+<ul>
+<li><strong>Apple speech recognition.</strong> If your iPhone can’t recognize speech in the language you need offline, Apple’s servers process your speech (<a href="#s2-6">Section 2.6</a>).</li>
+<li><strong>Apple Maps.</strong> To show a map, your iPhone loads it from Apple’s servers. Apple can see which part of the map is open. We don’t send Apple the points of your route.</li>
+<li><strong>Apple crash reports.</strong> If you allowed sharing analytics with app developers in your iPhone’s settings, Apple may show us a report when tyaff crashes: the phone model, the iOS version, and where the error happened. It doesn’t include your name or email.</li>
+<li><strong>Apple Maps</strong> — or Yandex Maps, if your app is in Russian — opens only when you tap a button. Usually it gets only the type of place, such as “24-hour vet clinic.” The “find number” button sends the clinic’s name and address from your entries, and the “see where it is” link sends the clinic’s coordinates. We don’t send your coordinates.</li>
+<li><strong>Telegram and phone calls.</strong> Telegram links and phone numbers open in their own apps.</li>
+<li><strong>The tyaff.com website.</strong> The documents and the support page open in your browser. The site is hosted on GitHub Pages, so GitHub sees your IP address and information about your browser. The site’s home page, which the tracker card opens, loads fonts from Google’s servers, so Google also receives your IP address. The page has an application form for testing the tracker. A separate notice explains what happens to the data in the form: <a href="../../../privacy/form/">https://tyaff.com/privacy/form/</a>.</li>
+</ul>
+</section>
+<section>
+<h2 id="s7">7. How long we keep your data</h2>
+<p>When the time is up, the server erases the data by itself. It checks for expired data every 10 minutes, and every minute for “I’m out walking.” If you delete your account, almost everything is erased right away. <a href="#s8">Section 8</a> lists the exceptions.</p>
+<h3 id="s7-p1">On your phone</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Everything in <a href="#s4">Section 4</a></th><td role="cell">until you choose “delete all pet profiles,” delete your account on this phone, or delete the app. Diary entries you delete are only hidden at first and are erased together with everything else</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Sign-in key</th><td role="cell">until you sign out. If you delete the app without signing out, your iPhone may keep the key</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Random installation ID</th><td role="cell">your iPhone may keep it even after you delete the app</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Marks showing which AI answers you reported</th><td role="cell">30 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Shared diary entries on other members’ phones, with names</th><td role="cell">until the owner of the phone erases them</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p2">Account and emails</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Email, password hash, accepted documents</th><td role="cell">as long as your account exists</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your sign-in on a phone</th><td role="cell">30 days or until you sign out. No more than 10 sign-ins at a time</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Recognized phones</th><td role="cell">30 days, no more than 20</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A code from an email and an unfinished sign-up</th><td role="cell">up to 25 minutes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Sign-in and sign-up attempts: email, IP address</th><td role="cell">1 hour</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Email and IP address of a successful sign-in</th><td role="cell">30 days, so that other people’s attempts don’t lock you out</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Emails with codes and wrong codes: email, IP address, subnet</th><td role="cell">24 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your address on Amazon SES’s list of undelivered emails</th><td role="cell">until you ask us to remove it</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Emails to <a href="mailto:support@tyaff.com">support@tyaff.com</a></th><td role="cell">while we work on your question and for another 12 months (<a href="#s2-3">Section 2.3</a>)</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p3">Shared diary</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Your dog’s details, entries, and walk summaries, including canceled entries</th><td role="cell">until the owner deletes the diary or their account</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A member’s name</th><td role="cell">while they’re in the diary</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A former member’s account number, the date they left, and which entries they made</th><td role="cell">as long as the diary exists or until they delete their account</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Reminders and courses of medication. If you turn one off, its open tasks are erased right away, but its name and the marks for what was done stay</th><td role="cell">until the owner deletes the diary or their account</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A mark that the dogs from a deleted diary are yours</th><td role="cell">as long as your account exists</td></tr>
+<tr role="row"><th role="rowheader" scope="row">An invite and who accepted it</th><td role="cell">the link works for 7 days, and the record of it is kept for another 7 days</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p4">Tyaff, memory, and animation</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Messages, answers, and photos you sent to the AI</th><td role="cell">the server doesn’t store them</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Memory: facts about your pet</th><td role="cell">until you erase them, turn off memory, withdraw your consent to AI, or choose “delete all pet profiles.” If you don’t talk to Tyaff about a pet for a year, they’re erased automatically</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your consent to memory</th><td role="cell">as long as your account exists. If you turned memory off, only a mark saying so stays</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A report about an AI answer: the text of the answer, the reason, your comment</th><td role="cell">30 days. If you delete your account, it’s erased right away</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Counters of your AI requests</th><td role="cell">3 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The photo for animation</th><td role="cell">until the animation is ready. If it couldn’t be made, up to 7 days after the last attempt</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Intermediate animation files, without your photo</th><td role="cell">14 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Finished animations</th><td role="cell">as long as your account exists, until new ones replace them, or until you ask us to delete them</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The description of your dog, a fingerprint of the photo, and information about the animation order</th><td role="cell">as long as your account exists or until you ask us to delete the animation. Records for the daily limits: 2 more days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The record of whose pet it is, if you deleted the pet’s animation</th><td role="cell">as long as your account exists</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The record of requests to Magnific</th><td role="cell">no time limit. After you delete your account, it isn’t linked to you. After you delete an animation, the link is removed in 2 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Data at Magnific, under its policy</th><td role="cell">the uploaded photo is deleted as soon as the result is ready. The description of your dog and the finished images and videos are kept as long as our contract with Magnific is in effect, and after that they stay blocked until the legal time limits for claims have passed (<a href="#s2-11">Section 2.11</a>). Model providers keep data for up to 30 days</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p5">Notifications</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Apple token and app language</th><td role="cell">until you sign out on this phone or your sign-in expires</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Notification choices and time zone</th><td role="cell">as long as your account exists</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Notifications waiting to be sent</th><td role="cell">depends on the type. For the feed, up to 24 hours. For chats and direct messages, up to 2 days. For meetups, until the time they’re due, plus 30 minutes. A reminder waits until shortly before the meetup, and nighttime notifications wait until morning</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Log of sent notifications, without their text</th><td role="cell">3 days; for meetups, 24 hours</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p6">Pack: pet card, friends, and reports</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Your pet card, the dogs on it, your Pack code, your friends</th><td role="cell">while you’re in Pack. A friend stays until one of you removes or blocks the other</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Friend requests</th><td role="cell">unanswered, 30 days; declined, 7 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Blocks</th><td role="cell">until you remove them or one of you deletes their account. Leaving Pack doesn’t erase them</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Counters that protect against guessing codes and sending requests in bulk: account number, IP address, subnet</th><td role="cell">from 1 hour to 24 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Counters of what you do in Pack: account number, type of action, and number</th><td role="cell">up to 2 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The copy of a pet card in a report, the details, and the appeal</th><td role="cell">until the report is closed: 14 days after the decision, or until a decision on the appeal</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The copy and details in reports about meetups, chats, and direct messages</th><td role="cell">14 days after the decision</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The copy and details in reports about posts and comments</th><td role="cell">30 days after the report is closed</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The copy and details in reports about stories</th><td role="cell">7 days after the report is closed. If a case about taking action is open, the story’s caption is kept until the case is closed (<a href="#s2-17">Section 2.17</a>)</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Any report in Pack, without the copy and details</th><td role="cell">180 days after the report is closed</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Moderators’ decision log</th><td role="cell">365 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The service record of an action taken against you, after you leave Pack</th><td role="cell">as long as there is a reason to keep it (<a href="#s2-5">Section 2.5</a>). The record of a ban is kept until your account is deleted</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Daily Pack counters that aren’t linked to accounts</th><td role="cell">400 days</td></tr>
+</tbody>
+</table>
+<p>If a moderator closed your access to Pack, your Pack code is erased right away, and no one can see your pet card, area, settings, choices in goals, posts, or follows. They’re kept for 14 days or until a decision on your appeal, but no longer than 74 days, and then erased unless the decision is reversed.</p>
+<h3 id="s7-p7">Pack: area, walks, and meetups</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">“My area,” “invisible,” and walk settings</th><td role="cell">while you’re in Pack. Your area, until you delete it</td></tr>
+<tr role="row"><th role="rowheader" scope="row">When you changed your area</th><td role="cell">31 days, even after you leave Pack</td></tr>
+<tr role="row"><th role="rowheader" scope="row">An “I’m out walking” walk</th><td role="cell">until the walk ends, plus a few minutes. If there are no updates, 1 hour. No history of walks is kept</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Meetup chat</th><td role="cell">until the end of the day of the meetup, but at least 3 hours after it starts. A message you delete is erased right away</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A meetup: who, with which dogs, time, place, answers</th><td role="cell">until the end of the day of the meetup, plus one day</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Meetup settings</th><td role="cell">while you’re in Pack</td></tr>
+<tr role="row"><th role="rowheader" scope="row">“Stop invites from this friend” and “walked together” (only the number of walks and the last day)</th><td role="cell">as long as you’re friends</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A pause on invites and the count of “not today” answers</th><td role="cell">7 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">How many times a friend invited you in a day</th><td role="cell">24 hours, then together with the pause or the count of “not today” answers</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p8">Pack: chats and direct messages</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Messages</th><td role="cell">90 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A deleted message</th><td role="cell">the text is erased right away. In the chat, an empty line is visible for up to 7 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Messages waiting for a moderator</th><td role="cell">24 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your chat name and chat consents</th><td role="cell">while you’re in Pack</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Read marks and chat notification choices</th><td role="cell">while you have access to the chat, plus one day. Read marks are kept no longer than 90 days if you don’t open the chat</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A ban on writing in a chat or a closed chat</th><td role="cell">for as long as it lasts, plus 14 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A whole direct message chat</th><td role="cell">if you both deleted it, it’s erased right away. If it was closed by blocking, 14 days. If it’s empty, 24 hours. An open report keeps the chat until the report is closed</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Photos in direct messages</th><td role="cell">as long as the message. If a photo isn’t checked within 6 hours, it’s erased. Explicit photos: 30 days, locked so that no one can see them</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p9">Pack: feed, profile, goals, and stories</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Posts with photos, comments, “paws,” and “helpful” marks</th><td role="cell">365 days or until you delete them. If hidden by a moderator, 30 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Photos you uploaded but didn’t publish</th><td role="cell">1 hour</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Explicit photos stopped by the check</th><td role="cell">30 days, locked so that no one can see them. A photo attached to a story, no longer than 24 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Public profile and city</th><td role="cell">while you’re in Pack, or until you make your profile private and remove your city</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Follows</th><td role="cell">until you unfollow, the person removes you from their followers, or you become friends. They’re also erased if one of you blocks the other, leaves Pack, deletes their account, or permanently loses access to Pack</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The pause after “remove follower,” and marks about notifications of requests</th><td role="cell">30 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Marks that help us notice mass requests</th><td role="cell">7 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Daily totals for goals and tables</th><td role="cell">40 days. They’re erased right away if you turn off participation or erase your results</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Dates of a pause in goals</th><td role="cell">40 days after the pause ends, or until you erase your results</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Medals</th><td role="cell">13 months, or until you erase your results</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your choices and consent in goals, and “who can see stories”</th><td role="cell">while you’re in Pack</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Stories with their captions, photos, views, and “paws”</th><td role="cell">24 hours or until you delete them</td></tr>
+</tbody>
+</table>
+<h3 id="s7-p10">Telegram</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">A notice about a report or a check in Pack</th><td role="cell">after the decision, or after 30 days at the latest, it’s shortened to one line with the number and the decision</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A notice about an AI answer</th><td role="cell">after 30 days, or after you delete your account, it’s shortened to one line with the number</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A photo opened by a moderator</th><td role="cell">until the decision, but no longer than 24 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Short lines without your data</th><td role="cell">until a moderator deletes them</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The record of notices on our server</th><td role="cell">30 days. A notice that couldn’t be sent, 7 days</td></tr>
+</tbody>
+</table>
+<p>If a notice can’t be shortened because of a technical failure, a moderator deletes it by hand (<a href="#s2-5">Section 2.5</a>).</p>
+<h3 id="s7-p11">Backups and the technical log</h3>
+<p>We need backups to restore the server after a failure. We don’t use them for anything else.</p>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Database backup, made once a day</th><td role="cell">14 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Disk snapshot, made once a day. It also includes the database backups</th><td role="cell">7 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The server’s technical log: your email address with some letters hidden, the first characters of your account number, and your IP address if our protection was triggered or the server was overloaded</th><td role="cell">about 15 days; with disk snapshots, up to 22 days</td></tr>
+</tbody>
+</table>
+<p>This is why the data you deleted doesn’t disappear from backups right away:</p>
+<ul>
+<li><strong>up to 21 days:</strong> almost everything stored in the database, including your account, the shared diary, your pet card, chats, direct messages, the feed, reports, including reports about AI answers, information about animation orders, settings, and medals;</li>
+<li><strong>up to 7 days:</strong> Tyaff’s memory, “I’m out walking” walks, meetups and their chats, stories, daily totals for goals, and all photos and animations. They either aren’t included in the database backup or are erased from it right away, so they stay only in disk snapshots.</li>
+</ul>
+<p>If a technical failure keeps these records from being erased from a database backup, they may also stay in it for up to 21 days. This doesn’t apply to photos and animations.</p>
+<p>If we restore the server from a database backup, Tyaff’s memory will be empty and turned off for everyone. You’ll need to turn it on again.</p>
+</section>
+<section>
+<h2 id="s8">8. Your rights and how to use them</h2>
+<p>You have these rights wherever you live: in Russia, the European Union, Armenia, or any other country. If the law of your country gives you more rights, you have those too.</p>
+<p><strong>You can:</strong></p>
+<ul>
+<li><strong>find out</strong> what data about you we process, why, who receives it, and how long we keep it;</li>
+<li><strong>get a copy</strong> of your data in a format you can move to another service;</li>
+<li><strong>correct</strong> data that is inaccurate or incomplete;</li>
+<li><strong>delete</strong> your data or your whole account;</li>
+<li><strong>pause processing,</strong> for example while we check whether the data is correct;</li>
+<li><strong>object</strong> to processing that we do without your consent (<a href="#s3">Section 3</a> explains our legal grounds);</li>
+<li><strong>withdraw your consent</strong> at any time (<a href="#s9">Section 9</a>);</li>
+<li><strong>ask a person to review a decision</strong> if an automated check hid or blocked your photo or text in Pack;</li>
+<li><strong>complain</strong> to a data protection authority or go to court.</li>
+</ul>
+<p>This is free. If you use your rights, the rest of tyaff will keep working as before.</p>
+<p><strong>How long it takes.</strong> We respond within 30 days after we receive your request. If the law requires a faster response, we follow that deadline. If we can’t do what you ask, we’ll explain why.</p>
+<h3 id="s8-p1">How to do it</h3>
+<p><strong>View and correct your data.</strong> Most of your data is on your phone. You can view, correct, and delete it right in the app. There are two exceptions:</p>
+<ul>
+<li>the name that members of a shared diary see is updated when you create a new invite or accept someone else’s. If you need it changed sooner, write to us;</li>
+<li>you can’t change your account’s email address in the app. Write to us, and we’ll help.</li>
+</ul>
+<p><strong>Get a copy.</strong> The app doesn’t have a button for this, so write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. We’ll send you a JSON file. It contains everything the server stores about you: your account, shared diaries, Tyaff’s memory, your reports about AI answers, your Pack data, and information about animations. Photos are only listed in the file. If you ask, we’ll send you the photos themselves.</p>
+<p>The copy doesn’t include:</p>
+<ul>
+<li>other people’s data: their messages, their names, and who reported you;</li>
+<li>reports about you that haven’t been decided yet or didn’t lead to any action. This protects the people who made them;</li>
+<li>protected fingerprints of passwords, codes, and keys, and other internal fields;</li>
+<li>the technical log and backups.</li>
+</ul>
+<p><strong>Erase the data on your phone.</strong> Go to “app settings” → “delete all pet profiles.” This erases all your pets, the diary, walks, chat, your “about you” details, photos, and documents from the phone. It also erases Tyaff’s memory about your pets from the server. You can’t get them back. Your account, shared diary, animations, and Pack data stay on the server.</p>
+<p><strong>Sign out.</strong> Go to “app settings” → “sign out.” You’ll be signed out on this phone, and your entries will stay on it.</p>
+<p><strong>For everything else,</strong> write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>.</p>
+<p><strong>How we check that it’s you.</strong> A sender’s address is easy to fake. So we send a separate email with a request number to your account’s email address, even if you wrote to us from that address. Reply to that email without changing the number, and we’ll do what you asked. If we don’t hear from you within 14 days, we close the request. We send the file with a copy of your data only to your account’s email address. We never ask for your password or the codes from our emails.</p>
+<h3 id="s8-p2">Where to complain</h3>
+<p>Please write to us first: that’s likely to be the fastest way to solve the problem. But you don’t have to. You can go straight to:</p>
+<ul>
+<li><strong>in Russia:</strong> Roskomnadzor, the Russian data protection authority: <a href="https://rkn.gov.ru">https://rkn.gov.ru</a>;</li>
+<li><strong>in the European Union:</strong> the data protection authority of the country where you live or work, or where you think your rights were violated;</li>
+<li><strong>in Armenia:</strong> the Personal Data Protection Agency of the Ministry of Justice;</li>
+<li><strong>in another country:</strong> its data protection authority or another government office that handles privacy complaints.</li>
+</ul>
+<p>In any country, you can also go to court.</p>
+<h3 id="s8-p3">Deleting your account</h3>
+<p><strong>In the app:</strong> “⋯” → “profile” → “app settings” → “delete account.” Confirm with your password. If you don’t have a password or don’t remember it, you can use a code from an email. Your account is deleted right away, and you can’t get it back.</p>
+<p><strong>By email:</strong> if you no longer have the app, or you can’t delete your account in it, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. After the check described above, we’ll delete your account just as completely as the app does. Step-by-step instructions: <a href="../delete-account/">https://tyaff.com/en/legal/delete-account/</a>.</p>
+<p><strong>Erased from the server right away:</strong></p>
+<ul>
+<li><strong>your account:</strong> your email, password, all sign-ins and recognized phones, codes, records of sign-in attempts with your address, the record of the documents you accepted, and notifications and their settings. If another account uses the same mailbox, service records about that mailbox are kept until their usual time limit;</li>
+<li><strong>shared diaries you own,</strong> completely and for all members;</li>
+<li><strong>your membership in other people’s diaries.</strong> Your entries stay there without your name, and the diary’s owner becomes their author;</li>
+<li><strong>AI:</strong> Tyaff’s memory, your reports about its answers, and the counters of your requests;</li>
+<li><strong>your dog’s animations,</strong> the photos they were made from, and records of whose pet it is. An animation of a dog from someone else’s shared diary stays with the diary’s owner;</li>
+<li><strong>your pet card and friends:</strong> the card, the dogs on it, your Pack code, friends, follows, requests, and blocks in both directions;</li>
+<li><strong>walks and meetups:</strong> your area, your walk status, your settings, the meetups you organized, your answers and messages in other people’s meetups, and “walked together.” Guests of your upcoming meetups get a notification that the meetup is canceled;</li>
+<li><strong>chats and direct messages:</strong> your texts and photos, your chat name, and your consents. The other person will see “user unavailable”;</li>
+<li><strong>the feed and stories:</strong> your posts and stories with their photos and other people’s comments on them, and your own comments, “paws,” and views;</li>
+<li><strong>goals and challenges:</strong> daily totals, pauses, and medals.</li>
+</ul>
+<p>Two to three minutes later, the server checks everything again and erases anything that was saved in the meantime.</p>
+<p><strong>From the phone</strong> you used to delete the account, all your pets, the diary, walks, chat, your “about you” details, photos, and documents are erased. On your other phones, you’ll be signed out, but the entries will stay. The same happens on all your phones if we delete the account after you email us. To erase those entries too, tap “delete all pet profiles” or delete the app.</p>
+<p><strong>What stays after deletion, and for how long:</strong></p>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">How long it’s kept</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Server backups</th><td role="cell">up to 21 days. Photos and animations: up to 7 days. Tyaff’s memory, “I’m out walking” walks, meetups, story text, and daily totals for goals: usually up to 7 days, or up to 21 days if a backup fails</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Placeholders where your messages to other people were, with no text</th><td role="cell">up to 7 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Messages the other person sent you in direct messages</th><td role="cell">up to 90 days after they were sent</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Reports in Pack, with no link to your account. The copy of the card is erased from reports about you, and your explanation is erased from reports you made</th><td role="cell">180 days after the report is closed</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The part of a chat in a report you made. Your lines in it are replaced with a note that the account was deleted</th><td role="cell">until a decision is made, plus 14 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The log of moderators’ decisions, with no link to your account</th><td role="cell">365 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Short lines with a report number in the moderators’ Telegram group, with none of your data</th><td role="cell">until a moderator deletes them</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The technical log: your email address with some letters hidden, the first characters of your account number, and your IP address if our protection was triggered or the server was overloaded</th><td role="cell">up to 22 days</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Sign-in protection records that contain only an IP address</th><td role="cell">up to 24 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your address on Amazon SES’s list of undelivered emails, if an email to you didn’t arrive or was reported as spam</th><td role="cell">until you ask us to remove it: <a href="mailto:support@tyaff.com">support@tyaff.com</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your emails to support</th><td role="cell">as described in <a href="#s2-3">Section 2.3</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Your dog’s photo, its description, and the finished images and videos at Magnific</th><td role="cell">as described in <a href="#s2-11">Section 2.11</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">The count of animations created. It can’t be linked to you</th><td role="cell">no time limit</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Shared diary entries already downloaded to other members’ phones</th><td role="cell">they stay on those phones</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The random installation ID in your iPhone’s secure storage</th><td role="cell">may stay even after you delete the app</td></tr>
+</tbody>
+</table>
+</section>
+<section>
+<h2 id="s9">9. How to withdraw your consent</h2>
+<p>You can withdraw any consent at any time. What we did before you withdrew it remains lawful. You can turn off almost everything in the app. To open “app settings,” go to “⋯” → “profile” → “app settings.” To open “Pack settings,” go to the “Pack” tab → your avatar at the top → “Pack settings.”</p>
+<h3 id="s9-p1">AI and animation</h3>
+<ul>
+<li><strong>Tyaff and sending data to AI.</strong> “app settings” → “AI companion” → “withdraw,” or “Withdraw and erase” if memory is on. Consent is separate for each pet. Data will stop going to the AI, and Tyaff’s memory about that pet will be erased. You can also switch to “local” mode: data won’t go to the AI either, but the memory will stay.</li>
+<li><strong>Tyaff’s memory.</strong> “app settings” → “What Tyaff remembers” → “Remember” → “Turn off and erase.” This erases everything Tyaff has remembered about all your pets. You can also erase a single fact there.</li>
+<li><strong>Reading documents and photos.</strong> In the chat, your consent to AI for this dog applies: a photo of a document is sent as soon as you choose what it shows. If you haven’t given that consent, the app asks about that photo separately. When it reads a pet passport, it asks about each file. If you don’t agree, the file stays on your phone.</li>
+<li><strong>Animating your dog’s photo.</strong> “app settings” (or “profile” → “edit profile”) → “Photos for animation” → “Withdraw consent.” Consent is separate for each pet. New profile photos will no longer be sent to be animated, and the finished animation stays. To delete it, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> from your account’s email address (<a href="#s2-11">Section 2.11</a>).</li>
+</ul>
+<h3 id="s9-p2">Pack</h3>
+<ul>
+<li><strong>Your area.</strong> “Pack settings” → “my area” → “⋯” → “delete area.” It is erased right away. Posts that your area could see will be visible only to friends.</li>
+<li><strong>Showing your walk.</strong> You turn this on separately for each walk. Leave “friends can see we’re out walking” off, or turn it off during the walk. “Invisible” in Pack settings hides your walks from everyone. Chats, the feed, and your pet card work as before.</li>
+<li><strong>Meetups.</strong> To stop getting invites, go to “Pack settings” → “meetups” and turn off “friends can invite me.” To keep friends of friends from seeing your meetup, don’t make it open, or cancel it if it’s already open. “Show open walks” only removes other people’s walks from your screen.</li>
+<li><strong>Your pet card.</strong> Turn off “show name” and “show age,” erase your Telegram username, and turn off “show your pet’s name and icon to people you’ve sent a request.”</li>
+<li><strong>Area chat and breed club.</strong> “Pack settings” → “chats” → “withdraw consent.” You won’t be able to write there anymore. Your earlier messages will stay. You can delete them in “my messages.”</li>
+<li><strong>Public profile.</strong> “Pack settings” → “public profile” → “turn off” → “make private.” Your “area” and “everyone” posts will be visible only to friends. You can remove your city in “my pet card.”</li>
+<li><strong>Photo checks in direct messages.</strong> “Pack settings” → “direct messages” → “photo check in messages” → “withdraw.” You won’t be able to send photos, but you can still send text.</li>
+<li><strong>Photo checks in the feed and stories.</strong> “Pack settings” → “Photos in the feed and stories” → “Photo check” → “Withdraw.” One consent covers both the feed and stories. You’ll still be able to publish without photos, and photos you’ve already published stay until you delete them.</li>
+<li><strong>Goals and challenges.</strong> “Pack settings” → “opt out and erase my results.” This erases your totals, pauses, and medals. If you just turn participation off, your medals stay.</li>
+<li><strong>Everything at once.</strong> “Pack settings” → “leave Pack.” <a href="#s2-5">Section 2.5</a> explains what is erased and what stays.</li>
+</ul>
+<p><strong>If your access to Pack is closed,</strong> you won’t see these buttons in the app. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> from your account’s email address, and we’ll withdraw your consent for you.</p>
+<h3 id="s9-p3">Your phone and the shared diary</h3>
+<ul>
+<li><strong>Location.</strong> Open the settings for tyaff in your iPhone’s Settings → “Location.” Your route won’t be recorded, but you can still add a walk manually.</li>
+<li><strong>Notifications.</strong> To turn them all off, go to your iPhone’s Settings → “Notifications” → tyaff. To turn off certain Pack notifications, go to “Pack settings” → “notifications.” You can’t turn off notifications about moderators’ decisions separately: they arrive as long as notifications from tyaff are allowed on your phone. When you sign out, the address we use to send notifications to your phone is deleted from the server.</li>
+<li><strong>Voice input.</strong> Open the settings for tyaff in your iPhone’s Settings and turn off “Microphone” or “Speech Recognition.”</li>
+<li><strong>Camera, photos, and Bluetooth.</strong> Open the settings for tyaff in your iPhone’s Settings. The tracker doesn’t work without Bluetooth.</li>
+<li><strong>Shared diary.</strong> “⋯” → “profile” → “shared diary.” A member can leave: their name is erased, and their entries stay without a name. The owner can delete the diary for everyone (<a href="#s2-2">Section 2.2</a>).</li>
+</ul>
+<p><strong>By email.</strong> You can also withdraw any consent by writing to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. We’ll stop processing the data and delete it from the server within the time given in <a href="#s8">Section 8</a>. We’ll keep only what the law requires or allows us to keep, and we’ll tell you exactly what that is.</p>
+</section>
+<section>
+<h2 id="s10">10. How we protect your data</h2>
+<ul>
+<li><strong>In transit.</strong> The app, the server, and the services we send data to exchange it only over the secure HTTPS protocol.</li>
+<li><strong>Passwords, codes, and sign-in keys.</strong> The server stores only one-way fingerprints of them. The password itself can’t be worked out from its fingerprint.</li>
+<li><strong>The server.</strong> The disk and its snapshots are encrypted. Only an administrator can sign in to the server, with a key and from an approved address.</li>
+<li><strong>Limited access.</strong> The server software can’t see the backups. In Amazon’s cloud, it can only call AI models and send emails.</li>
+<li><strong>Logs.</strong> The server doesn’t keep a log of all requests. The technical log contains no message texts, photos, or full email addresses.</li>
+<li><strong>Moderators.</strong> Only moderators make decisions on reports, and only in their private group. They aren’t shown who made a report. The exception is a report sent by email: the sender’s address is visible.</li>
+<li><strong>Your phone.</strong> The app’s data is kept in its private folder, which other apps can’t access. The sign-in key is kept in the phone’s secure storage.</li>
+</ul>
+<p><strong>What you should know.</strong> Direct messages and chats are not end-to-end encrypted: technically, a server administrator can read them. Finished animations of your dog are loaded from a long, random link, without signing in. The link is practically impossible to guess. But anyone who has it can open the animation, even if they have already left the shared diary.</p>
+<p>No system is completely secure. If there is a data breach, we’ll notify the authorities within the time the law requires. If the breach could harm you, we’ll also write to you at your account’s email address without delay.</p>
+</section>
+<section>
+<h2 id="s11">11. Age: tyaff is for adults</h2>
+<p>tyaff is for people who are 18 or older, with or without an account. You confirm your age when you sign up and on the “accept the documents” screen. To join Pack, you need an account where you’ve done this, and you need to confirm once more that you are 18 or older. We don’t check ID. If you don’t have an account, we don’t ask your age: in that case, your data stays on your phone.</p>
+<p>We don’t knowingly collect data from children. If you learn that someone under 18 has created an account, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>, and we’ll delete it.</p>
+</section>
+<section>
+<h2 id="s12">12. Other people’s data</h2>
+<p><strong>On your phone.</strong> The names and phone numbers of family, friends, vets, and places that you add to the app are stored only on your phone. Add people only if they don’t mind.</p>
+<p><strong>In a shared diary.</strong> Members see the name you entered for yourself. Notes and records of vet visits go to the server, and all members can see them. So don’t write more about other people than you need to.</p>
+<p><strong>In documents.</strong> A photo of a document may contain someone else’s data, such as a vet’s last name. When you send the photo to be read, AI processes it, but the server doesn’t store the photo (<a href="#s2-4">Section 2.4</a>).</p>
+<p><strong>In Pack.</strong> Don’t post other people’s photos, names, phone numbers, or addresses without their consent. Other people see what you’ve chosen to show or have written yourself. Moderators see what they need to review a report (<a href="#s2-5">Section 2.5</a>). If you send a report by email, the moderator can see the pet cards of your friends and of people who sent you a request, so that they can find the right person.</p>
+<p><strong>If you don’t use tyaff</strong> but your data has ended up in it, such as a photo of you in the feed, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. We’ll look into it and delete the data unless we have a legal reason to keep it.</p>
+</section>
+<section>
+<h2 id="s13">13. Your dog’s health</h2>
+<p>tyaff is a dog care diary, not a medical device. It doesn’t make diagnoses and doesn’t replace a vet.</p>
+<p>Breathing rate and activity from the tracker, the urgency rating in “symptoms,” personal analytics, and AI answers are not medical measurements, diagnoses, or treatment prescribed by a vet. They may be inaccurate. If your dog is unwell, contact a vet clinic.</p>
+<p>Health data in tyaff is data about your dog. Don’t enter information about people’s health in the app.</p>
+</section>
+<section>
+<h2 id="s14">14. Changes to this policy</h2>
+<p>If we start collecting new data, sending data to new services, or using it for new purposes, we’ll update this policy in advance, before the change takes effect. If we need your consent for something new, we’ll ask for it separately. The date of this version is at the top.</p>
+<p><strong>This policy and the Terms of Use.</strong> When they change, the app shows the screen “the documents have been updated” after you sign in. To keep using your account, you need to accept the new version. If you’re offline, you can close the screen and come back to it later. If you don’t agree with it, you can sign out, and tyaff will keep working on your phone. You can also delete your account right from this screen without accepting the new version (<a href="#s8">Section 8</a>). The server stores which versions you accepted and when.</p>
+<p><strong>Community Guidelines.</strong> When they change, the app asks you to accept them again. Until you do, you can’t:</p>
+<ul>
+<li>join Pack or change your pet card;</li>
+<li>send or accept friend requests;</li>
+<li>write in chats or direct messages;</li>
+<li>publish posts, comments, or stories;</li>
+<li>choose an area or turn on “I’m out walking”;</li>
+<li>invite people to meetups or take part in goals.</li>
+</ul>
+<p>You can still make a report, block someone, remove a friend, appeal a decision, and leave Pack.</p>
+<p>You can always find the current version at <a href="./">https://tyaff.com/en/legal/privacy/</a> and in the app: “app settings” → “about the app” → “privacy policy.”</p>
+</section>
+<section>
+<h2 id="s15">15. Contact us</h2>
+<p>If you have any questions about your data, write to <strong><a href="mailto:support@tyaff.com">support@tyaff.com</a></strong>.</p>
+<p>GRAVILAT TECH LLC, Republic of Armenia. Trade name: TYAFF.</p>
+<ul>
+<li><strong>Address:</strong> 11/5 G. Chaush str., Ajapnyak district, Yerevan 0097, Republic of Armenia</li>
+<li><strong>Registration number:</strong> 999.110.1595129, dated July 9, 2026</li>
+<li><strong>Tax ID (TIN):</strong> 01384211</li>
+<li><strong>Phone:</strong> <a href="tel:+37433480610">+374 33 480 610</a></li>
+</ul>
+</section>
+</div>
+</article>
+</main>
+<footer>
+<div>
+<nav aria-label="Documents"><ul>
+<li><a href="./" aria-current="page">Privacy</a></li>
+<li><a href="../terms/">Terms</a></li>
+<li><a href="../community/">Community guidelines</a></li>
+<li><a href="../delete-account/">Delete your account</a></li>
+<li><a href="../../../support/#en">Support</a></li>
+</ul></nav>
+<p>GRAVILAT TECH LLC, Republic of Armenia</p>
+</div>
+</footer>
+</body>
+</html>

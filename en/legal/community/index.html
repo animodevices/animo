@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<title>tyaff Community Guidelines</title>
+<meta name="description" content="What is and isn’t allowed in the tyaff Pack, how to report, and how to appeal.">
+<link rel="canonical" href="https://tyaff.com/en/legal/community/">
+<link rel="alternate" hreflang="ru" href="https://tyaff.com/legal/community/">
+<link rel="alternate" hreflang="en" href="https://tyaff.com/en/legal/community/">
+<link rel="alternate" hreflang="x-default" href="https://tyaff.com/en/legal/community/">
+<link rel="icon" type="image/svg+xml" href="../../../img/tyaff-mark.svg">
+<style>
+/* Страницы документов tyaff. Цвета и отступы — как на сайте (css/privacy-v15.css), плюс светлая тема.
+   Шрифт системный: ничего не грузим с чужих серверов. */
+:root{
+  color-scheme:light dark;
+  --bg:#fff; --surface:#F5F5F3; --ink:#141414; --body:#2E2E2C; --muted:#63635F;
+  --hair:rgba(0,0,0,.12); --red:#D61F26; --mark:#FFE58A; --mark-ink:#3A2C00;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#070707; --surface:#151515; --ink:#F4F4F1; --body:#D6D6D2; --muted:#A3A3A0;
+  --hair:rgba(255,255,255,.14); --red:#E8262D; --mark:#5C4700; --mark-ink:#FFE9A6;
+}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--body);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;overflow-wrap:break-word}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+[id]{scroll-margin-top:76px}
+
+.top{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--hair)}
+.top div{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px;min-height:58px;font-size:15px}
+.top a{color:var(--ink);text-decoration:none;padding:8px 0}
+.top .logo{margin-right:auto;padding:4px 0}
+.wm{display:block;height:26px;width:auto;overflow:visible}
+.top .lang{padding:8px 6px;color:var(--muted)}
+.top .lang[aria-current]{color:var(--ink);font-weight:700}
+
+@media (max-width:374px){.top div{gap:9px;padding-inline:14px;font-size:13.5px}.top .lang{padding-inline:2px}.wm{height:22px}}
+
+.doc{max-width:1120px;margin:0 auto;padding:32px 20px 56px}
+h1,h2,h3,h4{color:var(--ink);line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(29px,7vw,44px);line-height:1.12;letter-spacing:-.02em}
+h1 i{font-style:normal;color:var(--red)}
+h2{font-size:23px;letter-spacing:-.01em}
+h3{font-size:19px;margin-top:34px}
+h4{font-size:17px;margin-top:26px}
+p,ul,ol{margin-top:12px}
+ul,ol{padding-left:1.3em}
+li{margin-top:6px}
+li>ul{margin-top:4px}
+li::marker{color:var(--red)}
+strong{color:var(--ink)}
+section{margin-top:40px;padding-top:28px;border-top:1px solid var(--hair)}
+
+.toc{margin-top:26px;background:var(--surface);border-radius:14px;font-size:16px}
+.toc summary{padding:14px 18px;font-weight:700;color:var(--ink);cursor:pointer}
+.toc ul{list-style:none;margin:0;padding:0 18px 12px}
+.toc ul ul{padding:0 0 4px 16px;font-size:15px}
+.toc li{margin:0}
+.toc a{display:block;padding:7px 0;line-height:1.35;text-decoration:none}
+.toc a:hover{color:var(--red)}
+
+table{width:100%;margin-top:18px;border-collapse:collapse;font-size:15.5px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--hair);overflow-wrap:break-word}
+thead th{color:var(--muted);font-weight:600;font-size:14px}
+tbody th{color:var(--ink);font-weight:600}
+.group th{padding-top:26px;font-size:17px;font-weight:700}
+
+/* открытые места: видны сразу, на готовой странице их нет */
+mark{background:var(--mark);color:var(--mark-ink);border-radius:4px;padding:1px 5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.draft{margin-bottom:26px;padding:14px 18px;border:2px dashed var(--red);border-radius:14px;font-size:15px}
+.draft p{margin:0}
+.draft a{display:inline-block;padding:4px 10px 4px 0}
+
+footer{border-top:1px solid var(--hair);background:var(--surface);color:var(--muted);font-size:15px}
+footer>div{max-width:1120px;margin:0 auto;padding:26px 20px 40px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px}
+footer li{margin:0}
+footer a{display:inline-block;padding:7px 0;color:var(--ink);text-decoration:none}
+footer a[aria-current]{color:var(--muted)}
+
+/* телефон: строка таблицы — карточка, заголовки столбцов — подписи внутри неё */
+@media (max-width:699px){
+  table,tbody,tr,td,tbody th{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{padding:12px 0;border-bottom:1px solid var(--hair)}
+  tbody th,td{padding:0;border:0}
+  td{margin-top:4px}
+  td[data-label]::before{content:attr(data-label) ": ";color:var(--muted)}
+  tbody .group{padding-top:26px}
+  .group th{padding:0}
+}
+/* широкий экран: оглавление сбоку и всегда открыто */
+@media (min-width:1000px){
+  .doc{display:grid;grid-template-columns:280px minmax(0,1fr);column-gap:56px;padding-top:48px}
+  .doc>*{grid-column:2}
+  .doc>.toc{grid-column:1;grid-row:1/span 4;align-self:start;position:sticky;top:84px;max-height:calc(100vh - 110px);overflow:auto;margin:0;font-size:15px}
+  .toc ul ul{font-size:14px}
+  @supports selector(::details-content){
+    .toc::details-content{content-visibility:visible;height:auto}
+    .toc summary{list-style:none;pointer-events:none}
+    .toc summary::-webkit-details-marker{display:none}
+    .top .totoc{display:none}
+  }
+}
+@media print{.top,.toc,footer{display:none}body{font-size:12px}section{break-inside:auto}}
+
+/* поддержка: одна страница на двух языках. Скрипт в <head> ставит data-show; без него видны оба языка подряд */
+html[data-show=ru] [data-lang=en],html[data-show=en] [data-lang=ru]{display:none}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language"><div>
+<a class="logo" href="../../../" aria-label="tyaff home page"><svg class="wm" viewBox="-2 -2 507.5 192.01" aria-hidden="true" focusable="false"><path style="fill:var(--red)" fill-rule="evenodd" transform="translate(200 19.88) scale(0.86)" d="M116.75 106.42C113.27 107.59 109.79 108.76 106.55 110.49C104.81 111.42 103.39 112.81 102.04 114.26C100.81 115.6 99.67 116.99 98.95 118.66C98.33 120.08 98.1 121.62 98.13 123.18C98.15 124.64 98.4 126.06 98.95 127.41C99.88 129.7 100.63 132.12 102.4 133.83C103.48 134.85 104.69 135.71 106.14 136.04C107.95 136.45 109.81 136.24 111.63 135.9C115.68 135.15 119.48 133.51 123.26 131.89C124.82 131.22 126.32 130.41 127.47 129.15C128.43 128.1 129.25 126.95 129.7 125.61C130.33 123.73 130.44 121.76 130.57 119.79C130.8 116.43 130.72 113.06 130.37 109.71C130.19 108.03 130.29 106.15 128.99 105.07C127.84 104.11 126.28 104.19 124.79 104.36C122.03 104.68 119.38 105.53 116.75 106.42ZM117.32 116.63C118.46 116.57 119.56 117.1 120.42 117.84C121.12 118.43 121.51 119.38 121.37 120.28C121.15 121.62 120.4 122.84 119.44 123.8C118.51 124.72 117.49 125.66 116.21 125.95C115.05 126.22 113.73 126.08 112.89 125.24C112.03 124.38 111.87 123.04 112.07 121.84C112.31 120.47 113.08 119.23 114.07 118.25C114.95 117.38 116.09 116.69 117.32 116.63ZM144.11 96.45C142.41 96.91 140.85 97.73 139.32 98.61C137.88 99.45 137.16 101.01 136.63 102.59C135.03 107.3 134.42 112.25 134.61 117.22C134.67 119.05 134.69 120.88 135.22 122.64C135.63 123.98 135.98 125.5 137.3 125.99C138.23 126.33 139.21 126.23 140.15 125.89C141.42 125.43 142.45 124.54 143.51 123.69C145.58 122.03 147.11 119.84 147.97 117.33C149.2 113.74 150.22 110.04 150.09 106.25C150.01 103.79 150.1 101.31 149.43 98.94C149.12 97.85 148.53 96.84 147.45 96.46C146.37 96.07 145.22 96.15 144.11 96.45ZM24.82 65.45C23.04 65.83 21.64 67.04 20.3 68.27C14.98 73.14 10.51 78.82 6.67 84.92C3.81 89.47 1.75 94.46 0.75 99.74C-0.06 104.09 -0.34 108.56 0.94 112.79C1.85 115.8 3 118.74 4.55 121.48C5.78 123.66 7.46 125.52 9.16 127.35C12.44 130.85 16.45 133.54 20.86 135.46C23.68 136.69 26.53 137.9 29.49 138.74C33.72 139.93 38.02 140.82 42.38 141.4C51.5 142.62 60.71 142.49 69.86 141.53C73.05 141.2 76.25 140.95 79.33 140.04C81.37 139.43 83.31 138.51 84.86 137.04C85.84 136.11 86.5 134.93 86.96 133.65C87.6 131.9 87.93 130.08 88.06 128.23C88.23 125.86 88.14 123.48 87.6 121.16C87.33 119.98 87.13 118.75 86.31 117.86C84.66 116.07 82.41 115.1 80.08 114.43C72.81 112.36 65.01 112.36 57.89 109.82C53.25 108.16 48.66 106.21 44.7 103.29C41.78 101.14 39.07 98.69 36.74 95.93C34.97 93.84 33.47 91.52 32.33 89.04C31.64 87.52 30.9 85.99 30.59 84.35C29.77 80.08 30.25 75.65 29.63 71.35C29.39 69.65 29.06 67.94 28.09 66.52C27.36 65.48 26.07 65.18 24.82 65.45ZM69.33 0.63C63.7 1.48 58.11 2.61 52.74 4.5C46.52 6.7 40.52 9.45 34.7 12.56C31.2 14.42 27.89 16.6 24.82 19.12C21.64 21.73 19.04 24.92 16.66 28.28C14.75 30.96 13.3 33.92 11.96 36.92C11.61 37.72 10.95 38.36 10.66 39.18C8.98 43.83 7.15 48.54 7.38 53.48C7.49 55.91 7.8 58.34 8.92 60.51C9.53 61.69 10.66 62.44 11.99 62.54C15.23 62.78 18.09 60.8 21.03 59.41C23.27 58.34 25.27 56.87 27.24 55.37C31.04 52.49 34.57 49.29 37.83 45.82C39.82 43.69 41.47 41.28 43.23 38.96C43.83 38.17 44.18 37.18 44.91 36.5C46.66 34.87 48.51 33.31 50.58 32.11C52.22 31.16 53.96 30.28 55.83 30C62.31 29.03 68.98 28.96 75.29 30.74C80.7 32.27 84.72 36.66 89.24 39.98C91.36 41.54 93.85 42.43 96.3 43.4C100.98 45.25 106.22 44.62 111.21 45.29C113.25 45.56 115.54 45.63 116.99 47.1C118.12 48.25 118.98 49.72 119.13 51.33C119.34 53.57 118.77 55.82 118.08 57.96C116.64 62.47 113.36 66.1 109.96 69.41C107.24 72.06 103.95 74.08 100.4 75.45C98.16 76.32 95.64 76.01 93.26 76.34C91.05 76.66 88.97 77.49 86.99 78.53C83.04 80.62 79.22 83.07 76.68 86.74C74.4 90.04 72.44 93.66 72.48 97.67C72.49 99.83 72.74 101.99 73.71 103.93C74.33 105.17 75.5 105.96 76.82 106.39C78.91 107.08 81.12 107.12 83.32 107.07C87.29 106.96 91.23 106.51 95.17 105.99C101.54 105.16 107.7 103.26 113.86 101.43C123.09 98.68 132.12 95.34 140.79 91.15C142.67 90.24 144.52 89.25 146.14 87.94C147.34 86.97 148.56 85.98 149.04 84.52C149.84 82.11 150.06 79.57 149.96 77.03C149.69 69.58 149.14 62.14 147.94 54.78C147.04 49.21 145.55 43.76 143.93 38.35C143.13 35.69 142.06 33.14 140.78 30.67C139.03 27.31 136.83 24.22 134.37 21.34C132.44 19.07 130.16 17.16 127.82 15.31C124.49 12.67 120.77 10.59 117.03 8.57C114.01 6.94 110.87 5.61 107.62 4.5C102.36 2.71 96.9 1.63 91.42 0.67C88.5 0.17 85.54 0.07 82.58 0.07C78.15 0.06 73.71 -0.03 69.33 0.63Z"/><path style="fill:var(--red)" fill-rule="nonzero" d="M315.5 58L317 40C326.97 52.77 331.5 67.17 331.5 92L331.5 140.01C331.5 141.11 330.6 142.01 329.5 142.01L317.5 142.01C316.4 142.01 315.5 141.11 315.5 140.01Z"/><path style="fill:currentColor" fill-rule="evenodd" d="M14 22.01C14 20.91 14.9 20.01 16 20.01L28 20.01C29.1 20.01 30 20.91 30 22.01L30 50.01L54 50.01C55.1 50.01 56 50.91 56 52.01L56 64.01C56 65.11 55.1 66.01 54 66.01L30 66.01L30 96.01C30 112.58 43.43 126.01 60 126.01L64 126.01C65.1 126.01 66 126.91 66 128.01L66 140.01C66 141.11 65.1 142.01 64 142.01L60 142.01C34.59 142.01 14 121.42 14 96.01L14 66.01L2 66.01C0.9 66.01 0 65.11 0 64.01L0 52.01C0 50.91 0.9 50.01 2 50.01L14 50.01L14 22.01ZM80 52.01C80 50.91 80.9 50.01 82 50.01L94 50.01C95.1 50.01 96 50.91 96 52.01L96 96.01C96 112.58 109.43 126.01 126 126.01C142.57 126.01 156 112.58 156 96.01L156 52.01C156 50.91 156.9 50.01 158 50.01L170 50.01C171.1 50.01 172 50.91 172 52.01L172 142.01C172 167.42 151.41 188.01 126 188.01L122 188.01C120.9 188.01 120 187.11 120 186.01L120 174.01C120 172.91 120.9 172.01 122 172.01L126 172.01C142.57 172.01 156 158.58 156 142.01L156 130.88C142.37 142.61 123.16 145.32 106.82 137.82C90.48 130.32 80 113.99 80 96.01L80 52.01ZM367.5 140.01L367.5 66.01L355.5 66.01C354.4 66.01 353.5 65.11 353.5 64.01L353.5 52.01C353.5 50.91 354.4 50.01 355.5 50.01L367.5 50.01L367.5 46.01C367.5 20.6 388.09 0.01 413.5 0.01L417.5 0.01C418.6 0.01 419.5 0.91 419.5 2.01L419.5 14.01C419.5 15.11 418.6 16.01 417.5 16.01L413.5 16.01C396.93 16.01 383.5 29.44 383.5 46.01L383.5 50.01L401.5 50.01C402.6 50.01 403.5 50.91 403.5 52.01L403.5 64.01C403.5 65.11 402.6 66.01 401.5 66.01L383.5 66.01L383.5 140.01C383.5 141.11 382.6 142.01 381.5 142.01L369.5 142.01C368.4 142.01 367.5 141.11 367.5 140.01ZM429.5 140.01L429.5 66.01L417.5 66.01C416.4 66.01 415.5 65.11 415.5 64.01L415.5 52.01C415.5 50.91 416.4 50.01 417.5 50.01L429.5 50.01L429.5 46.01C429.5 20.6 450.09 0.01 475.5 0.01L479.5 0.01C480.6 0.01 481.5 0.91 481.5 2.01L481.5 14.01C481.5 15.11 480.6 16.01 479.5 16.01L475.5 16.01C458.93 16.01 445.5 29.44 445.5 46.01L445.5 50.01L469.5 50.01C470.6 50.01 471.5 50.91 471.5 52.01L471.5 64.01C471.5 65.11 470.6 66.01 469.5 66.01L445.5 66.01L445.5 140.01C445.5 141.11 444.6 142.01 443.5 142.01L431.5 142.01C430.4 142.01 429.5 141.11 429.5 140.01Z"/><circle style="fill:var(--red)" cx="487.5" cy="126.01" r="16"/></svg></a>
+<a class="totoc" href="#toc">Contents</a>
+<a class="lang" href="../../../legal/community/" lang="ru" hreflang="ru">Русский</a>
+<a class="lang" href="./" lang="en" hreflang="en" aria-current="true">English</a>
+</div></nav>
+<main>
+<article class="doc">
+<header>
+<h1><i>tyaff</i> Community Guidelines</h1>
+<p>Last updated: December 27, 2026</p>
+<p>Pack is the part of the tyaff app where dog owners make friends, plan walks, and talk. These guidelines help keep it calm and safe for people and dogs.</p>
+<p>The guidelines are part of our <a href="../terms/">Terms of Use</a>. The <a href="../privacy/">Privacy Policy</a> explains how we handle your data.</p>
+</header>
+<details class="toc" id="toc">
+<summary>Contents</summary>
+<ul>
+<li><a href="#h1">In short</a></li>
+<li><a href="#s1">1. Who these guidelines are for and how Pack works</a></li>
+<li><a href="#s2">2. Who can see what</a></li>
+<li><a href="#s3">3. What you can do</a></li>
+<li><a href="#s4">4. What’s not allowed</a></li>
+<li><a href="#s5">5. How to report</a></li>
+<li><a href="#s6">6. How to block someone, remove a friend, or leave Pack</a></li>
+<li><a href="#s7">7. Who reviews reports and how</a></li>
+<li><a href="#s8">8. What we can do</a></li>
+<li><a href="#s9">9. False reports</a></li>
+<li><a href="#s10">10. How to appeal a decision</a></li>
+<li><a href="#s11">11. If you need urgent help</a></li>
+<li><a href="#s12">12. Changes to these guidelines</a></li>
+<li><a href="#s13">13. Contact us</a></li>
+</ul>
+</details>
+<div class="body">
+<section>
+<h2 id="h1">In short</h2>
+<ul>
+<li>Pack is for adults, 18+.</li>
+<li>Don’t sell animals, don’t ask for money, and don’t hurt people or dogs.</li>
+<li>We don’t tolerate violations. For cruelty, scams, and threats of violence, we close access to Pack right away.</li>
+<li>You can report any member and anything they write or share. You can block anyone at any time.</li>
+<li>Whatever you report disappears for you right away.</li>
+<li>A person answers every report: within 12 hours for chats, direct messages, and the feed; within 48 hours for pet cards, profiles, and meetups; for stories, before the story disappears.</li>
+<li>You can appeal a decision once, in the app or by email (<a href="#s10">Section 10</a>).</li>
+<li>Email for reports and questions: <a href="mailto:support@tyaff.com">support@tyaff.com</a>.</li>
+</ul>
+</section>
+<section>
+<h2 id="s1">1. Who these guidelines are for and how Pack works</h2>
+<p>These guidelines apply to everyone in Pack. To join, you must be 18 or older and have a tyaff account with a confirmed email. When you join, the app asks about your age, shows you the guidelines, and asks you to accept them. You can’t join without this.</p>
+<p>What’s in Pack:</p>
+<ul>
+<li>your dog’s <strong>pet card</strong> and friends;</li>
+<li><strong>your area, the neighborhood, and “I’m out walking”</strong>: friends see that you’re out walking if you turn this on;</li>
+<li><strong>meetups</strong>: invites to walk together;</li>
+<li><strong>chats</strong> for your area and your breed club;</li>
+<li><strong>direct messages</strong>, only between friends;</li>
+<li><strong>the feed and stories</strong>, with text and photos;</li>
+<li><strong>goals and weekly tables</strong>, for people who want to compete on walks.</li>
+</ul>
+<p>Areas cover only Moscow for now. Without an area, you can’t use an area chat, share “area” posts, set up meetups, or take part in the neighborhood goal or the area table. Everything else in Pack works in any city.</p>
+<p>You add friends with a 10-digit code, a link, or from a public profile. The code, the link, and the button in the profile only send a request. You become friends when the other person accepts it. You can’t search for people.</p>
+<p>You can change your code in Pack settings. The old code and link stop working right away.</p>
+<p><strong>Where to find Pack settings:</strong> the “Pack” tab → your avatar at the top right → “Pack settings.”</p>
+</section>
+<section>
+<h2 id="s2">2. Who can see what</h2>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Who’s looking</th><th role="columnheader" scope="col">What they see</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row"><strong>A friend</strong></th><td role="cell">Your pet card: your nickname, your dog’s name, age, breed, sex, and icon, how your dog meets others, your city, and your Telegram username. Optional fields show only if you’ve filled them in, and you can hide your dog’s name and age. Friends also see your walk, stories, monthly progress, and row in the weekly table, if you share them</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Someone you’ve sent a request to</strong></th><td role="cell">Your nickname, your dog’s name, age, breed, sex, and icon, and your city, if you’ve allowed this. Otherwise, only “neighbor” and the breed</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Someone who entered your code</strong></th><td role="cell">Nothing about you until you accept their request</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><strong>Other members</strong></th><td role="cell">They can’t see your pet card. They see only what you’ve shared yourself in chats, in the feed, in your public profile, at a meetup, or in the area table</td></tr>
+</tbody>
+</table>
+<p><strong>Walks.</strong> Friends see your walks only if you turn this on. They see that you’re out walking, with which dog, and until what time, plus a neighborhood spot or “in the area,” whichever you choose. All your friends in Pack can see the walk, so show the place only if you trust them. The “invisible” setting in Pack settings hides your walks from everyone. Neighbors see only how many people are out walking, with no names. If you report a friend, they can still see your walks. To stop that, block them.</p>
+<p><strong>In chats,</strong> people see the chat name you’ve chosen: “neighbor” with your dog’s breed, your nickname, or a custom name. Only friends can see your dog’s name.</p>
+<p><strong>In the feed,</strong> you choose who can see each post: “friends,” “area” (your area, the areas next to it, and your friends), or “everyone.” For “area” and “everyone” posts, you need to make your profile public. Before you do, the app shows you how you’ll appear.</p>
+<p><strong>A public profile</strong> shows your dog’s icon, name (unless you’ve hidden it), breed, city, and your “area” and “everyone” posts. You can make your profile private in Pack settings. After that, only friends can see those posts.</p>
+<p><strong>Stories</strong> disappear after 24 hours. By default, only friends can see them. You can choose “anyone who can open my profile” instead. This setting applies to all your stories right away. Only the author can see who viewed a story: friends by name, everyone else as a number.</p>
+<p><strong>Direct messages</strong> are visible to you and the other person. A moderator sees direct messages in only two cases: one of you reported them, or a single message is waiting for review (<a href="#s4">Sections 4</a> and <a href="#s7">7</a>).</p>
+<p><strong>At a meetup,</strong> people who are going see each other’s nicknames and dogs. If the meetup is an open walk, friends of friends can see it, but without the place. They see the place and who’s going once the host accepts them.</p>
+<p><strong>Neighbors in your area</strong> see your dog’s breed, icon, and results in the weekly table if you’ve turned on “and in the area.” They see your nickname only if you’ve allowed it. They don’t see your dog’s name.</p>
+<p><strong>What no other member can see:</strong> your email, account number, Pack code, or exact location, your dog’s weight and health, or your diary, documents, and tracker data. Your walk route isn’t visible either. The one exception is a post about a walk in the feed: if you turn this on yourself, friends see the line of the route, without a map and without its start and end.</p>
+<p>Other people can take a screenshot of anything you share. Don’t post what you don’t want others to see.</p>
+<p>For details on who sees what and how long it’s kept, see the <a href="../privacy/">Privacy Policy</a>, <a href="../privacy/#s2-10">Sections 2.10</a> and <a href="../privacy/#s2-12">2.12</a>–<a href="../privacy/#s2-17">2.17</a>.</p>
+</section>
+<section>
+<h2 id="s3">3. What you can do</h2>
+<ul>
+<li>Add people you know and people you walk with as friends.</li>
+<li>Send friend requests from public profiles to people you’d like to meet, but not to everyone you come across.</li>
+<li>Talk about your dog, ask questions, and share tips and photos.</li>
+<li>Plan walks and invite friends to meetups.</li>
+<li>Give away dog things for free: a carrier, toys, food.</li>
+<li>Send a friend your phone number, email, messenger username, street, and house number in direct messages. Don’t send an apartment number or an entrance number.</li>
+<li>Say no to a friend request, a meetup, or a chat without explaining why.</li>
+<li>Report and block if something’s wrong.</li>
+</ul>
+</section>
+<section>
+<h2 id="s4">4. What’s not allowed</h2>
+<p>We don’t tolerate violations of these guidelines. We remove what breaks them and restrict the people responsible, up to closing their access to Pack.</p>
+<p>The rules apply everywhere: on pet cards, in chats, direct messages, the feed, and stories, and at meetups.</p>
+<p><strong>1. Don’t sell animals or give them away for money.</strong> This includes a “symbolic” fee, “reserving” a puppy, paid mating, and “covering costs.” You can’t rehome animals for free through Pack either: “free item” posts are for things only.</p>
+<p><strong>2. Don’t be cruel to animals.</strong> Don’t show or approve of cruelty, give advice on how to harm an animal, or invite people to animal fights.</p>
+<p><strong>3. Don’t run scams or ask for money.</strong> Don’t ask people to send you money, pay in advance, or give money “for treatment,” “for food,” or “for a taxi.” Don’t trick anyone into a meetup. Don’t try to get people’s passwords or codes. The tyaff team will never ask for your password or a code from an email.</p>
+<p><strong>4. Don’t bully, threaten, or insult anyone.</strong> Don’t harass, intimidate, blackmail, or humiliate people, including because of their ethnicity, origin, religion, sex, age, appearance, health, or disability. Don’t keep writing to someone who doesn’t answer. Don’t use walks, meetups, follows, or chats to stalk someone. Knowingly false reports about a person are bullying too.</p>
+<p><strong>5. Don’t share other people’s personal data.</strong> Without a person’s consent, don’t post their first and last name, phone number, address, license plate number, documents, or private messages with them. Don’t collect data about Pack members.</p>
+<p><strong>6. Don’t post contact details or addresses where many people can see them, even your own.</strong> Phone numbers, emails, addresses, and links aren’t allowed on pet cards, in chats, the feed, or stories, or at meetups. To stay in touch with friends, use direct messages and the Telegram field on your pet card.</p>
+<p><strong>7. Don’t advertise or spam.</strong> Don’t advertise goods or services, send the same message over and over, or send friend requests to lots of people you don’t know.</p>
+<p><strong>8. Don’t pretend to be someone else.</strong> Don’t pose as another person, a vet clinic, a shelter, an organization, a moderator, or the tyaff team. Don’t pass off someone else’s dog as yours.</p>
+<p><strong>9. Don’t give dangerous advice about a dog’s health.</strong> Don’t recommend human medications: for example, ibuprofen and acetaminophen (also called paracetamol) can poison a dog. Don’t tell people to treat something serious without a vet or to feed a dog dangerous foods. Tips from owners don’t replace a vet.</p>
+<p><strong>10. Don’t post adult content or violence.</strong> Don’t post or send sexual content, intimate photos, scenes of violence, calls for violence, or anything illegal. Sexual content involving children is banned without exception: we close access and report it as described in <a href="#s8">Section 8</a>.</p>
+<p><strong>11. Don’t get around the guidelines.</strong> Don’t create a new account to get around a block, a restriction, or a ban. Don’t try to get around the automatic checks.</p>
+<h3 id="s4-p1">Photos</h3>
+<p>You can post photos of dogs, of yourself, and of other adults who have agreed to it.</p>
+<p>In the feed and stories, don’t post photos of children, license plates, documents, or contact details. Explicit photos and photos of cruelty aren’t allowed anywhere, including direct messages.</p>
+<h3 id="s4-p2">Direct messages</h3>
+<p>Write to people who want to talk to you. Don’t forward other people’s messages without their consent. If someone has blocked you, don’t try to reach them through other accounts.</p>
+<p>A reply to a story is a direct message too.</p>
+<h3 id="s4-p3">Meetups</h3>
+<p>We don’t check who members are, and we aren’t there when you meet. Take care of yourself:</p>
+<ul>
+<li>meet in public places with people around, during the day;</li>
+<li>meet a friend’s friend for the first time together with your mutual friend;</li>
+<li>tell someone close to you where you’re going;</li>
+<li>don’t write your home address;</li>
+<li>if something feels off, leave. You can report and block anyone at the meetup;</li>
+<li>keep dogs on a leash until you’ve agreed otherwise.</li>
+</ul>
+<p>The host can remove a person and their messages from the meetup.</p>
+<h3 id="s4-p4">Goals and tables</h3>
+<p>Record only real walks with your dog. Don’t record while you’re in a car or on a bike, and remember to stop the recording.</p>
+<p>Walks that look like a recording mistake don’t count, or count only in part. We don’t penalize anyone for their results, and you can’t report them. The “monthly goal” screen shows why a walk didn’t count.</p>
+<p>Apple doesn’t sponsor the goals or weekly tables and isn’t involved in them.</p>
+<p>Look after your dog: don’t chase results in hot weather, or with a puppy, a senior dog, or a sick dog.</p>
+<h3 id="s4-p5">What’s checked automatically</h3>
+<ul>
+<li><strong>Text.</strong> Before anything is posted, the app and the server look for offensive language and sales of animals and, where they aren’t allowed, for phone numbers, addresses, links, and requests for money. Text like this won’t be saved, and you’ll see a hint.</li>
+<li><strong>Messages that raise questions.</strong> If a message in a chat or in direct messages contains a link, a request for money, or advice about medications, a moderator looks at it first. Other people can’t see the message until the moderator decides. If it isn’t reviewed within 24 hours, it’s deleted. If your message isn’t approved, you’ll see that in “my reports and decisions.” A post, comment, or story caption with similar text also waits for a moderator.</li>
+<li><strong>Photos in the feed and stories.</strong> An AI model checks them. No one will see an explicit photo. A photo that shows a child, a license plate, a document, or contact details isn’t posted. If that’s a mistake, in the feed you can ask a moderator to look at the photo. A photo that shows blood, injuries, or signs of a sale waits for a moderator.</li>
+<li><strong>Photos in direct messages.</strong> The model looks only for explicit content. Photos like that aren’t delivered. A photo that shows blood or an injury arrives blurred, with a warning.</li>
+</ul>
+<p>Photos are checked only with your consent. Without it, you can write but can’t attach photos. The model gets only the photo itself, without your text or name. You can withdraw your consent in Pack settings: for the feed and stories, go to “Photos in the feed and stories” → “Photo check” → “Withdraw”; for direct messages, go to “direct messages” → “photo check in messages” → “withdraw.” If your access to Pack is closed, you won’t see these buttons. Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>, and we’ll withdraw your consent for you.</p>
+<p>Automatic checks can make mistakes or miss something. If one wrongly stops your text or photo, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. If you see a violation, report it.</p>
+</section>
+<section>
+<h2 id="s5">5. How to report</h2>
+<h3 id="s5-p1">In the app</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What you’re reporting</th><th role="columnheader" scope="col">How</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">A friend’s pet card, a friend request, or a public profile</th><td role="cell">“⋯” → “report”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A post, a comment, or an author in the feed</th><td role="cell">“⋯” → “report post,” “report comment,” or “report author”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A photo in the feed</th><td role="cell">open the post, then the photo → “report photo”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A story</th><td role="cell">“⋯” → “report”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A message or a member in a chat</th><td role="cell">press and hold the message → “report message” or “report member”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A direct message or a photo in it</th><td role="cell">press and hold the message → “report”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">The other person in direct messages</th><td role="cell">“⋯” at the top of the chat → “report”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A meetup</th><td role="cell">at the bottom of the meetup screen → “report meetup”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Someone at a meetup</th><td role="cell">tap the person → “report”</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A message in a meetup chat</th><td role="cell">press and hold the message, and the “report message” form opens</td></tr>
+</tbody>
+</table>
+<p>Choose a reason and send the report. Details are optional, up to 200 characters. Phone numbers, emails, and links in them are replaced with “…”.</p>
+<p>Answers from Tyaff and other AI features are reported in a different way: tap “report this answer” right under the answer. The Terms of Use explain how this works.</p>
+<h3 id="s5-p2">Reasons</h3>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Reason</th><th role="columnheader" scope="col">Rule</th><th role="columnheader" scope="col">Urgent</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">asking for money, looks like a scam</th><td role="cell" data-label="Rule">3</td><td role="cell" data-label="Urgent">yes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">animal cruelty</th><td role="cell" data-label="Rule">2</td><td role="cell" data-label="Urgent">yes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">threats or violence</th><td role="cell" data-label="Rule">4 and 10</td><td role="cell" data-label="Urgent">yes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">explicit photo</th><td role="cell" data-label="Rule">10</td><td role="cell" data-label="Urgent">yes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">selling animals</th><td role="cell" data-label="Rule">1</td><td role="cell" data-label="Urgent">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">rudeness, bullying, insults</th><td role="cell" data-label="Rule">4</td><td role="cell" data-label="Urgent">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">someone else’s personal data, phone, address</th><td role="cell" data-label="Rule">5 and 6</td><td role="cell" data-label="Urgent">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">spam or ads</th><td role="cell" data-label="Rule">7</td><td role="cell" data-label="Urgent">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">dangerous health advice</th><td role="cell" data-label="Rule">9</td><td role="cell" data-label="Urgent">no</td></tr>
+<tr role="row"><th role="rowheader" scope="row">something else</th><td role="cell" data-label="Rule">the moderator chooses the rule</td><td role="cell" data-label="Urgent">no</td></tr>
+</tbody>
+</table>
+<p>The reason “explicit photo” appears wherever there can be photos: in the feed, stories, and direct messages.</p>
+<h3 id="s5-p3">What happens right away</h3>
+<ul>
+<li><strong>For you,</strong> whatever you reported disappears right away. The exception is the public profile of someone who isn’t your friend: you can block that person.</li>
+<li><strong>A friend request</strong> that you reported is declined. The person can’t send you another one for at least 7 days.</li>
+<li><strong>For everyone,</strong> we hide a post, a comment, a story, a chat message, or the text on a pet card until a moderator decides, if the report is urgent or several people have reported it. We hide a message at a meetup if several people have reported it. After an urgent report about an open walk, new people can’t see the walk.</li>
+<li><strong>A direct message</strong> is hidden only for you. A moderator decides what to do with it.</li>
+</ul>
+<p>To prevent abuse, not every report hides something for everyone. A moderator receives all reports and makes the final decision.</p>
+<p>We don’t tell people who reported them. But in direct messages and at a small meetup, they may guess.</p>
+<p>You can report the same thing again once a moderator has decided on your first report.</p>
+<h3 id="s5-p4">By email</h3>
+<p>Anyone can write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>, even without a tyaff account. Use the subject line “Report” and tell us:</p>
+<ul>
+<li>who or what you’re reporting: the person’s name in Pack, their dog’s name, and where and when you saw it;</li>
+<li>what happened;</li>
+<li>the email address you use to sign in to tyaff, if you have an account.</li>
+</ul>
+<p>We’ll reply within 48 hours of receiving your email. In this case, the moderator knows the address the report came from. We won’t share it with the person you reported.</p>
+</section>
+<section>
+<h2 id="s6">6. How to block someone, remove a friend, or leave Pack</h2>
+<p><strong>Block.</strong> “⋯” on a pet card, in a profile, on a story, or in direct messages → “block.” In the feed, it’s “⋯” → “block author.” In a chat, press and hold a message. At a meetup, tap the person.</p>
+<p>After you block someone:</p>
+<ul>
+<li>you no longer see each other in Pack;</li>
+<li>your friendship, requests, and follows are deleted;</li>
+<li>your direct messages with them are closed for good;</li>
+<li>they aren’t notified, but they may guess.</li>
+</ul>
+<p>Blocking is your choice, and a moderator doesn’t review it. If you also want to report the person, do that first: once you block them, you won’t see them anymore.</p>
+<p>The list is in Pack settings, under “blocked.” You can unblock people there. That doesn’t make you friends again. A block stays in place even if you leave Pack and come back.</p>
+<p><strong>Remove a friend.</strong> “⋯” on the pet card → “remove friend.” They aren’t notified. They stay your follower and can see your “everyone” posts. You can remove a follower too. After that, they can’t send you a request from your profile for 30 days.</p>
+<p><strong>Hide a friend’s stories.</strong> “⋯” on the story → “hide stories.” Their stories disappear from the row at the top. Your friend won’t know.</p>
+<p><strong>Stop getting meetup invites.</strong> You can turn them off for everyone in Pack settings, or for one friend on their pet card.</p>
+<p><strong>Leave Pack.</strong> Pack settings → “leave Pack.” This erases your pet card, code, friends, requests, follows, area, walk, posts, and the text of your messages. Blocks and reports stay. Leaving doesn’t cancel an open report or an action that’s already been taken. While a restriction is in effect, you can’t come back to Pack. While you’re banned, you can neither come back nor leave.</p>
+<p>If you delete your tyaff account, your data in Pack is deleted too. A moderator will still review the reports you’ve made, but without the comments you added to them. The Privacy Policy explains this fully.</p>
+</section>
+<section>
+<h2 id="s7">7. Who reviews reports and how</h2>
+<p><strong>Who.</strong> A person from the tyaff team decides on every report. Right now, we have one moderator. If a report is about the moderator or someone they know, the decision may take longer.</p>
+<p><strong>Response times:</strong></p>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What the report is about</th><th role="columnheader" scope="col">Time</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Chat messages, direct messages, the feed</th><td role="cell">12 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Pet cards, friend requests, profiles, meetups</th><td role="cell">48 hours</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Stories</th><td role="cell">before the story disappears, usually at least an hour before</td></tr>
+</tbody>
+</table>
+<p>Urgent reports are marked “urgent” for the moderator. If a story disappears before there’s a decision, a regular report is closed. If the report is urgent, the moderator can still take action against the author.</p>
+<p><strong>What the moderator sees:</strong></p>
+<ul>
+<li>the reason and your details;</li>
+<li>what you reported, just as you saw it;</li>
+<li>a little context: in a chat, the three messages before the reported one; at a meetup, up to two earlier messages by the same author, the place, and the time;</li>
+<li>in direct messages, the message itself and up to 19 messages before it, yours and the other person’s. Phone numbers and card numbers in them are hidden. This excerpt is kept until there’s a decision and for another 14 days, even if the messages are deleted;</li>
+<li>how long the person has been in Pack, how many friends they have, and what decisions were made about them in the last 180 days;</li>
+<li>how many earlier reports by the same reporter were confirmed, without saying who the reporter is;</li>
+<li>a photo, only if it’s needed for the decision and only on a separate request. The moderator can’t see your own photos from direct messages;</li>
+<li>the Telegram username, only for reports about scams, selling animals, personal data, and spam.</li>
+</ul>
+<p><strong>What the moderator doesn’t see:</strong> your name and email if you reported in the app, your Pack code, friends list, diary, documents, chat with Tyaff, tracker data, or routes.</p>
+<p><strong>Where this happens.</strong> Reports are stored on the tyaff server. The moderator gets them through our bot in a private Telegram group. The bot’s messages can’t be forwarded. After a decision, the message is shortened to one line and the photo is deleted. A photo is never kept there longer than 24 hours. After 30 days, only a note with no content is left of the message. Explicit photos stopped by the model aren’t sent to Telegram. The Privacy Policy explains what data goes to Telegram.</p>
+<p><strong>How you find out about the decision:</strong></p>
+<ul>
+<li>reports about a pet card, a profile, or a request: in Pack settings, under “my reports and decisions,” and in a notification;</li>
+<li>reports about messages in chats and direct messages: in the same place. You also get a notification that a decision was made, but it doesn’t say what the decision is;</li>
+<li>reports about posts, comments, photos, and authors in the feed: in the same place, but only while you’re in Pack. There’s no notification;</li>
+<li>reports about a meetup: on the meetup screen, while it’s available. There’s no notification;</li>
+<li>reports about stories: the app doesn’t show the decision, and there’s no notification.</li>
+</ul>
+<p>To find out the decision about a story, write to <a href="mailto:support@tyaff.com">support@tyaff.com</a>. Do the same if the meetup is already gone, or if you’ve left Pack and can’t see decisions about the feed.</p>
+<p>Actions against you and decisions about your pet card, posts, comments, photos, and messages are also in “my reports and decisions.” They come with the rule number. For the feed, you see only the decision itself and the day. You get a notification if we hide the text on your pet card, give you a warning, restrict you, or close your access to Pack. There’s no notification about a hidden post, message, or story, a removed meetup, or a closed chat. If there was no violation, we don’t tell the person who was reported. Notifications don’t contain people’s or pets’ names. At night, from 10:00 PM to 9:00 AM your time, they wait until morning.</p>
+</section>
+<section>
+<h2 id="s8">8. What we can do</h2>
+<p><strong>About what was posted.</strong> A moderator can hide a post, comment, photo, story, or message from everyone. The author sees the note “hidden by a moderator.” A moderator can also remove a meetup.</p>
+<p><strong>About a person.</strong> We usually go step by step and take into account decisions from the last 180 days:</p>
+<ol>
+<li><strong>Hide the text on the pet card.</strong> Other people see only the breed, the dog’s icon, how the dog meets others, and the city. You can edit the text, and a moderator will check it again.</li>
+<li><strong>Warning.</strong> You see it in your app together with the rule number.</li>
+<li><strong>7-day restriction.</strong> You can’t send friend requests, change the text on your pet card, write in chats, the feed, or direct messages, share stories, set up meetups or write in them, or join open walks. You can still read. The text on your pet card is hidden until a moderator checks it.</li>
+<li><strong>Ban from Pack.</strong> Your access to Pack is closed, and no one can see you there. Your Pack data is kept for 14 days while you can appeal the decision, and if you do appeal, until you get an answer. If the ban is lifted, everything comes back, but your code will be new. If not, the data is erased, and only a record of the ban stays. The rest of tyaff works as usual.</li>
+</ol>
+<p><strong>We ban right away, without the steps,</strong> for cruelty to animals, scams, and threats of violence. For other serious violations, including sexual content involving children, a moderator can also close access right away.</p>
+<p><strong>In chats,</strong> a moderator can also close a chat to someone for 24 hours or 7 days. They can’t read that chat or write in it during that time. A moderator can also hide all of a person’s messages from the last 24 hours. <strong>At a meetup,</strong> a moderator can remove a person.</p>
+<p><strong>Photos.</strong> If the model finds an explicit photo with a child in it, photo uploads from that account are blocked automatically until a moderator decides.</p>
+<p><strong>Contacting the authorities.</strong> We report a violation to the police or another authority if the law requires it or if there’s a threat to people’s lives or safety. This includes sexual content involving children.</p>
+<p>We can take action even if the person left Pack after the report. If someone creates a new account to get around a ban, we can close access for that account too.</p>
+</section>
+<section>
+<h2 id="s9">9. False reports</h2>
+<p>Reports are there to protect you and others, not to harm someone. Knowingly false reports break rule 4.</p>
+<p>If a person’s urgent reports aren’t confirmed, they stop hiding other people’s posts and pet cards automatically. If someone keeps sending false reports, we can take action under <a href="#s8">Section 8</a>.</p>
+<p>If you reported something honestly but were wrong, that’s not a violation.</p>
+</section>
+<section>
+<h2 id="s10">10. How to appeal a decision</h2>
+<p>You can appeal a decision <strong>once</strong>, within <strong>14 days</strong>. Both sides can do this:</p>
+<ul>
+<li>the person we took action against or whose post was hidden;</li>
+<li>the person who made the report, if the moderator found no violation.</li>
+</ul>
+<p><strong>In the app:</strong> go to Pack settings → “my reports and decisions” → “appeal.” An explanation can be up to 300 characters. This is how you can appeal:</p>
+<ul>
+<li>a decision about a pet card, a profile, or a friend request, as well as a warning, a restriction, or a ban. Both sides can do this. An explanation is optional;</li>
+<li>the hiding of your message in a chat or in direct messages, and a closed chat. Here an explanation is required;</li>
+<li>the hiding of your post, comment, or photo in the feed. An explanation is optional. The button works only while you’re in Pack.</li>
+</ul>
+<p>You can appeal decisions about a pet card and messages even after you leave Pack and while you’re banned.</p>
+<p><strong>By email:</strong> everything that has no “appeal” button in the app:</p>
+<ul>
+<li>the moderator found no violation, and your report was about a post, comment, photo, or author in the feed, a story, a message, a person in a chat, or a meetup;</li>
+<li>we hid your story, removed your meetup, hid your message in a meetup, or removed you from one;</li>
+<li>your message wasn’t approved after a check. Its text is already erased and can’t be brought back, but we’ll explain the decision;</li>
+<li>we hid your post, comment, or photo, and you’re no longer in Pack.</li>
+</ul>
+<p>Write to <a href="mailto:support@tyaff.com">support@tyaff.com</a> with the subject line “Appeal.” Tell us what was hidden or kept, when it happened, and why you disagree. The same limits apply: once, within 14 days.</p>
+<p>A moderator looks at all the materials again. While there’s only one moderator, they review their own decision.</p>
+<p><strong>Response time:</strong> 48 hours after we receive the appeal, whether in the app or by email.</p>
+<p><strong>Where the answer is.</strong> For a pet card, a profile, a request, actions against a person, and messages, it appears in “my reports and decisions,” and you get a notification. For the feed, there’s no notification: if the decision is overturned, the content is visible again; if it’s upheld, “my reports and decisions” says the decision is final. We answer emails by email.</p>
+<p><strong>What the moderator can decide:</strong></p>
+<ul>
+<li>uphold the decision;</li>
+<li>overturn it: the action is lifted, and what was hidden comes back if we still have it. If the person who made the report appealed, we take action against the person who broke the rules;</li>
+<li>reduce a restriction or a ban to a warning.</li>
+</ul>
+<p>You can’t appeal the same decision in tyaff a second time. This doesn’t limit your right to go to court or to a government authority.</p>
+</section>
+<section>
+<h2 id="s11">11. If you need urgent help</h2>
+<p>tyaff isn’t an emergency service. Don’t wait for an answer to a report if you need help right now.</p>
+<ul>
+<li><strong>Someone’s life or health is in danger.</strong> Call the emergency services: 911 in the United States, 112 in the European Union and Russia, or your local emergency number.</li>
+<li><strong>Your dog is unwell.</strong> Call a vet clinic. “Emergency help” and the “symptom guide” in the app tell you what to do until you see a vet.</li>
+<li><strong>Cruelty to animals.</strong> Report it to the police.</li>
+</ul>
+</section>
+<section>
+<h2 id="s12">12. Changes to these guidelines</h2>
+<p>We may change these guidelines, for example when new features appear in Pack. We publish each new version at <a href="./">https://tyaff.com/en/legal/community/</a> with the date at the top.</p>
+<p>The app will show it to you and ask you to accept it. Until you do, you can’t send or accept friend requests, change your pet card, write or post in Pack, choose an area, turn on “I’m out walking,” set up meetups, or take part in goals. You can always report, block, remove a friend, appeal a decision, and leave Pack.</p>
+<p>If you don’t agree with the new version, you can leave Pack. The rest of tyaff will keep working.</p>
+</section>
+<section>
+<h2 id="s13">13. Contact us</h2>
+<p>For any questions, reports, and appeals: <strong><a href="mailto:support@tyaff.com">support@tyaff.com</a></strong>.</p>
+<p>GRAVILAT TECH LLC, Republic of Armenia. Trade name: TYAFF.</p>
+<ul>
+<li>Address: 11/5 G. Chaush str., Ajapnyak district, Yerevan 0097, Republic of Armenia</li>
+<li>Registration number: 999.110.1595129, dated July 9, 2026</li>
+<li>Tax ID (TIN): 01384211</li>
+<li>Phone: <a href="tel:+37433480610">+374 33 480 610</a></li>
+</ul>
+</section>
+</div>
+</article>
+</main>
+<footer>
+<div>
+<nav aria-label="Documents"><ul>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../terms/">Terms</a></li>
+<li><a href="./" aria-current="page">Community guidelines</a></li>
+<li><a href="../delete-account/">Delete your account</a></li>
+<li><a href="../../../support/#en">Support</a></li>
+</ul></nav>
+<p>GRAVILAT TECH LLC, Republic of Armenia</p>
+</div>
+</footer>
+</body>
+</html>
