@@ -1,0 +1,90 @@
+/* v17 — цвета бренда из Figma («TYAFF — шаблоны Instagram»: бренд-лист и кит): васильковый #93A9E2, туман #D3DCF5, белый,
+   тёмный #151517, графит #1C1D21, розовый #FF0055 (акцент: кнопки, линия под словом, точки). Слой поверх v15 + v16, раскладка не меняется. */
+:root{
+  --bg:#93A9E2; --bg2:#93A9E2; --surface:#fff; --surface2:#EEF2FC; --field:#fff;
+  --ink:#151517; --muted:#2A2F45; --dim:#555B70;
+  --hair:rgba(21,21,23,.16); --hair2:rgba(21,21,23,.22); --hair3:rgba(21,21,23,.5);
+  --red:#FF0055; --red-btn:#FF0055; --red-d:#E0004B; --red-hi:#D1003F; --glow:rgba(255,0,85,.28);
+  --hero-sat:1; color-scheme:light;
+}
+/* тёмные блоки: шапка с роликом, меню, заявка, подвал */
+.hero,#nav,.cta-band,footer{
+  --bg:#151517; --surface:#151517; --surface2:#1C1D21; --field:#1C1D21;
+  --ink:#fff; --muted:#A9B0C6; --dim:#8A91A8;
+  --hair:rgba(211,220,245,.14); --hair2:rgba(211,220,245,.24); --hair3:rgba(211,220,245,.42);
+  --red-hi:#FF5C92; color:var(--ink); color-scheme:dark;
+}
+::selection{background:#FF0055;color:#fff;}
+
+/* меню */
+nav.solid{background:rgba(21,21,23,.92);}
+.lang{background:rgba(21,21,23,.5);}
+.lang a{color:#D3DCF5;}
+.lang .sep{color:#8A91A8;}
+
+/* кнопки */
+.pill{font-weight:800;}
+.pill-red{box-shadow:0 12px 34px -12px rgba(255,0,85,.6);}
+.pill-ghost{background:transparent;}
+.pill-ghost:hover{background:rgba(21,21,23,.06);}
+.pill:focus-visible{outline-color:var(--ink);}
+
+/* шапка */
+/* играющее видео в Chrome не скругляется (углы чернеют), поэтому скруглён не низ шапки, а верх следующего листа */
+.hero{background:#151517;padding-bottom:36px;}
+#heroPP{margin-bottom:36px;}
+main{position:relative;z-index:2;margin-top:-36px;background:var(--bg);border-radius:36px 36px 0 0;}
+.hero-shade{background:
+  linear-gradient(180deg,rgba(21,21,23,.78) 0,rgba(21,21,23,.6) 64px,rgba(21,21,23,.24) 124px,rgba(21,21,23,0) 196px),
+  linear-gradient(0deg,rgba(21,21,23,.9) 0%,rgba(21,21,23,.42) 16%,rgba(21,21,23,.14) 38%,rgba(21,21,23,0) 58%),
+  linear-gradient(90deg,rgba(21,21,23,.5) 0%,rgba(21,21,23,.2) 30%,rgba(21,21,23,0) 48%);} /* мягче, чем в v15: экраны приложения теперь тёмные, заголовок читается и так */
+.hero::after{background:
+  radial-gradient(55% 42% at 100% 100%,rgba(147,169,226,.42),rgba(147,169,226,.12) 55%,rgba(147,169,226,0) 76%),
+  radial-gradient(42% 34% at 0% 100%,rgba(255,0,85,.34),rgba(255,0,85,0) 74%);}
+
+/* ошейник */
+.collar{padding-top:84px;}
+.cfg-stage{border:0;background:
+  radial-gradient(58% 13% at 50% 78%,rgba(255,255,255,.95),rgba(255,255,255,0)),
+  radial-gradient(74% 24% at 50% 80%,rgba(255,0,85,.26),rgba(255,0,85,0)),
+  linear-gradient(180deg,#C3CFF2 0%,#DDE5FA 58%,#B9C7F0 100%);}
+.cfg-tag{color:#fff;border-color:#151517;background:#151517;}
+.cfg-side{border:0;--muted:#555B70;}
+.cfg-mat[aria-checked="true"],.cfg-hw[aria-checked="true"]{border-color:#151517;background:#151517;color:#fff;}
+.cfg-sw,.cfg-sw[aria-checked="true"]{box-shadow:inset 0 0 0 1px rgba(21,21,23,.22);}
+.cfg-sw[aria-checked="true"]{box-shadow:inset 0 0 0 1px rgba(21,21,23,.22),0 0 0 3px var(--surface),0 0 0 5px #FF0055;}
+
+/* заявка: тёмный блок с васильково-розовым светом, как в постах */
+.cta{padding:24px 0 96px;}
+.cta-band{border:0;border-radius:36px;background:
+  radial-gradient(38% 30% at 0% 100%,rgba(255,0,85,.42),rgba(255,0,85,0)),
+  radial-gradient(76% 44% at 50% 0%,rgba(147,169,226,.46),rgba(147,169,226,.12) 58%,rgba(147,169,226,0) 80%),#151517;}
+.wait input:focus{box-shadow:0 0 0 3px rgba(255,0,85,.35);}
+.wait input.bad{background:rgba(255,0,85,.1);}
+.chk input.bad{box-shadow:0 0 0 3px rgba(255,0,85,.35);}
+
+/* подвал */
+footer{background:#151517;border-top:0;border-radius:36px 36px 0 0;}
+
+@media (max-width:600px) and (orientation:portrait){
+  .hero-shade{background:
+    linear-gradient(180deg,rgba(21,21,23,.74) 0,rgba(21,21,23,.3) 70px,rgba(21,21,23,0) 120px),
+    linear-gradient(0deg,#151517 0,rgba(21,21,23,.6) 36px,rgba(21,21,23,0) 90px);}
+  .hero{padding-bottom:28px;}
+  main{margin-top:-28px;border-radius:28px 28px 0 0;}
+  .cta-band{border-radius:28px;}
+  footer{border-radius:28px 28px 0 0;}
+  .collar{padding-top:56px;}
+}
+
+/* шрифты по киту из Figma (30.12.2026): Onest — всё, Lora Italic — вторая часть заголовка и цифры; бывший красный текст — розовый #FF0055 */
+:root{--sans:'Onest','Noto Sans Armenian',system-ui,-apple-system,'Segoe UI',sans-serif;--accent:'Lora',Georgia,serif;}
+.hero-title,h2{letter-spacing:-.025em;}
+.hero-title i,h2 i{font-family:var(--accent);font-style:italic;font-weight:500;font-size:1.05em;letter-spacing:-.015em;color:#FF0055;}
+.hero-title i{font-weight:600;}                                          /* поверх ролика тонкие штрихи теряются */
+.mrv .mask{padding-bottom:.2em;margin-bottom:-.13em;}                 /* хвостики курсива не срезаются */
+.mrv .in{padding-right:.06em;}
+.spec .n{font-family:var(--accent);font-style:italic;font-weight:500;letter-spacing:-.02em;}
+.spec .n i{color:#FF0055;}
+/* в Lora и Onest нет армянских букв: акцент тем же шрифтом, но розовый */
+:lang(hy) .hero-title i,:lang(hy) h2 i{font-family:inherit;font-style:normal;font-weight:inherit;font-size:1em;letter-spacing:inherit;}
